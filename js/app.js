@@ -1,4 +1,4 @@
-import { LOOP_STATES } from "./config.js";
+import { CONFIG, LOOP_STATES } from "./config.js";
 import { storage } from "./storage.js";
 import { tts } from "./tts.js";
 import { stt } from "./stt.js";
@@ -28,13 +28,128 @@ function log(message) {
   el.textContent = `${line}\n${el.textContent}`.slice(0, 1200);
 }
 
+const MASTERED_SCORE = CONFIG.FORGETTING.masteredScore;
+
 function applyView(mode) {
   const legacy = mode === "legacy";
+  const progress = mode === "progress";
   document.body.classList.toggle("view-legacy", legacy);
-  document.body.classList.toggle("view-minimal", !legacy);
+  document.body.classList.toggle("view-minimal", !legacy && !progress);
+  document.body.classList.toggle("view-progress", progress);
   $("legacy-view").hidden = !legacy;
-  $("minimal-view").hidden = legacy;
-  storage.setSettings({ uiMode: legacy ? "legacy" : "minimal" });
+  $("minimal-view").hidden = legacy || progress;
+  $("progress-view").hidden = !progress;
+  if (!progress) storage.setSettings({ uiMode: legacy ? "legacy" : "minimal" });
+  if (progress) renderProgress();
+}
+
+/** 0 is red, the step just below mastered is green. */
+function scoreColor(score) {
+  const t = MASTERED_SCORE <= 0 ? 1 : Math.max(0, Math.min(1, score / MASTERED_SCORE));
+  return `hsl(${Math.round(t * 120)} 70% 42%)`;
+}
+
+function renderScoreBadge(phrase) {
+  const badge = $("ui-score-badge");
+  if (!phrase) {
+    badge.hidden = true;
+    return;
+  }
+  const score = Math.max(0, Number(storage.getPhraseState(phrase.id).score) || 0);
+  if (score >= MASTERED_SCORE) {
+    badge.hidden = true;
+    return;
+  }
+  badge.hidden = false;
+  badge.textContent = `${score}/${MASTERED_SCORE}`;
+  badge.style.background = scoreColor(score);
+  badge.setAttribute("aria-label", `Avancement ${score} sur ${MASTERED_SCORE}`);
+}
+
+let progressFilter = MASTERED_SCORE;
+
+function escapeHtml(value) {
+  return String(value).replace(/[&<>"']/g, (ch) => ({
+    "&": "&amp;",
+    "<": "&lt;",
+    ">": "&gt;",
+    '"': "&quot;",
+    "'": "&#39;",
+  }[ch]));
+}
+
+function formatWhen(iso) {
+  if (!iso) return "";
+  const date = new Date(iso);
+  if (Number.isNaN(date.getTime())) return "";
+  return date.toLocaleString("fr-FR", {
+    day: "2-digit",
+    month: "short",
+    hour: "2-digit",
+    minute: "2-digit",
+  });
+}
+
+function phraseBuckets() {
+  const buckets = Array.from({ length: MASTERED_SCORE + 1 }, () => []);
+  for (const phrase of queue.phrases) {
+    const state = storage.getPhraseState(phrase.id);
+    const score = Math.max(0, Math.min(MASTERED_SCORE, Number(state.score) || 0));
+    buckets[score].push({ phrase, state, score });
+  }
+  for (const list of buckets) {
+    list.sort((a, b) => {
+      const left = a.state.lastReviewedAt ? Date.parse(a.state.lastReviewedAt) : 0;
+      const right = b.state.lastReviewedAt ? Date.parse(b.state.lastReviewedAt) : 0;
+      return right - left;
+    });
+  }
+  return buckets;
+}
+
+function renderProgress() {
+  const buckets = phraseBuckets();
+  const filters = $("progress-filters");
+  filters.replaceChildren();
+  for (let score = MASTERED_SCORE; score >= 0; score -= 1) {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = `progress-filter${score === progressFilter ? " is-active" : ""}`;
+    button.style.setProperty("--chip", scoreColor(score));
+    button.innerHTML = `<b>${score}</b><span>${buckets[score].length}</span>`;
+    button.setAttribute("aria-label", `Palier ${score}, ${buckets[score].length} phrases`);
+    button.addEventListener("click", () => {
+      progressFilter = score;
+      renderProgress();
+    });
+    filters.appendChild(button);
+  }
+
+  const items = buckets[progressFilter] || [];
+  const label = progressFilter >= MASTERED_SCORE ? "maîtrisé, plus de rappel" : `sur ${MASTERED_SCORE}`;
+  $("progress-summary").textContent = `Palier maximum ${MASTERED_SCORE}. Filtre : ${progressFilter} ${label}.`;
+  $("progress-count").textContent = `${items.length} phrase${items.length > 1 ? "s" : ""}`;
+  const list = $("progress-list");
+  if (!items.length) {
+    list.innerHTML = `<li class="progress-empty">Aucune phrase au palier ${progressFilter}.</li>`;
+    return;
+  }
+  list.innerHTML = items
+    .map(({ phrase, state, score }) => {
+      const due = score >= MASTERED_SCORE
+        ? "Plus de rappel"
+        : state.nextDueAt
+          ? `Échéance ${formatWhen(state.nextDueAt)}`
+          : "Jamais vue";
+      const seen = state.lastReviewedAt ? ` · vue ${formatWhen(state.lastReviewedAt)}` : "";
+      return `<li>
+        <p class="progress-fr">${escapeHtml(phrase.fr)}</p>
+        <p class="progress-en">${escapeHtml(phrase.en)}</p>
+        <p class="progress-meta">${escapeHtml(due + seen)}</p>
+      </li>`;
+    })
+    .join("");
+  list.scrollTop = 0;
 }
 
 function renderMachine(state) {
@@ -80,6 +195,7 @@ function renderPhrase(phrase, state = LOOP_STATES.IDLE) {
 
   $("ui-phrase-fr").textContent = phrase.fr;
   $("ui-phrase-en").textContent = phrase.en;
+  renderScoreBadge(phrase);
   const correction = state === LOOP_STATES.CORRECTION;
   $("ui-phrase-en-wrap").hidden = !correction;
   $("minimal-view").classList.toggle("is-correction", correction);
@@ -435,6 +551,8 @@ async function boot() {
     await importProgressFromFile(file);
   });
 
+  $("ui-progress").addEventListener("click", () => applyView("progress"));
+  $("ui-progress-back").addEventListener("click", () => applyView("minimal"));
   $("ui-legacy").addEventListener("click", () => applyView("legacy"));
   $("ui-modern").addEventListener("click", () => applyView("minimal"));
 

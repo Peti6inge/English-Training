@@ -17,6 +17,7 @@
         <button type="button" id="ui-start" class="minimal-start">Démarrer</button>
         <div class="minimal-run">
           <button type="button" id="ui-phrase-fr-wrap" class="phrase-hit">
+            <span id="ui-score-badge" class="score-badge" hidden></span>
             <p id="ui-phrase-fr"></p>
             <span class="speaker" aria-hidden="true">
               <svg viewBox="0 0 24 24" width="40" height="40">
@@ -62,9 +63,23 @@
           <button type="button" id="ui-import" class="minimal-data-btn">import</button>
           <input type="file" id="ui-import-file" accept=".json,application/json" hidden />
         </div>
+        <button type="button" id="ui-progress" class="minimal-nav">Avancement</button>
         <button type="button" id="ui-legacy" class="minimal-legacy">Mode legacy</button>
       </div>
     </main>
+
+    <div id="progress-view" class="progress-view" hidden>
+      <header class="progress-head">
+        <button type="button" id="ui-progress-back">Retour</button>
+        <div>
+          <h1>Avancement</h1>
+          <p id="progress-summary"></p>
+        </div>
+      </header>
+      <div id="progress-filters" class="progress-filters"></div>
+      <p id="progress-count" class="progress-count"></p>
+      <ul id="progress-list" class="progress-list"></ul>
+    </div>
 
     <div id="legacy-view" class="legacy-view" hidden>
       <div class="app">
