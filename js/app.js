@@ -9,6 +9,7 @@ import { wakeLock } from "./wake-lock.js";
 import { CORRECTION_COMMAND_LABELS, LISTENING_COMMAND_LABELS } from "./commands.js";
 import { initMediaSession } from "./media-session.js";
 import { initNativeCarMedia, holdNativeCarMedia, isNativeAndroid } from "./car-media.js";
+import { exportProgress as saveProgressExport, DEFAULT_PROGRESS_FILENAME } from "./progress-export.js";
 
 const $ = (id) => document.getElementById(id);
 const STATES = [
@@ -287,19 +288,21 @@ function resetProgress() {
   renderStats();
 }
 
-const PROGRESS_FILENAME = "english-training-progress.json";
+const PROGRESS_FILENAME = DEFAULT_PROGRESS_FILENAME;
 
-function exportProgress() {
+async function exportProgress() {
   if (loop.running) return;
   const doc = storage.exportProgressDocument();
-  const blob = new Blob([JSON.stringify(doc, null, 2)], { type: "application/json" });
-  const url = URL.createObjectURL(blob);
-  const a = document.createElement("a");
-  a.href = url;
-  a.download = PROGRESS_FILENAME;
-  a.click();
-  URL.revokeObjectURL(url);
-  log("Progression exportée");
+  try {
+    const { method, displayName } = await saveProgressExport({ doc, filename: PROGRESS_FILENAME });
+    if (method === "native") {
+      log(`Progression exportée vers Téléchargements (${displayName})`);
+    } else {
+      log("Progression exportée");
+    }
+  } catch (err) {
+    log(`Export échoué : ${err?.message || err}`);
+  }
 }
 
 async function importProgressFromFile(file) {

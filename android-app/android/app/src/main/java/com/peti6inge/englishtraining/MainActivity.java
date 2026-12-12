@@ -9,6 +9,7 @@ public class MainActivity extends BridgeActivity {
     registerPlugin(CarMediaPlugin.class);
     registerPlugin(NativeTtsPlugin.class);
     registerPlugin(NativeMicPlugin.class);
+    registerPlugin(ProgressExportPlugin.class);
     super.onCreate(savedInstanceState);
   }
 }
