@@ -41,6 +41,7 @@ const files = [
   "js/fuzzy.js",
   "js/loop.js",
   "js/media-session.js",
+  "js/progress-export.js",
   "js/queue.js",
   "js/storage.js",
   "js/stt.js",
