@@ -44,6 +44,7 @@ const files = [
   "css/minimal.css",
   "css/hub.css",
   "css/lexis.css",
+  "css/voicenotes.css",
   "js/hub.js",
   "js/app.js",
   "js/audio-cues.js",

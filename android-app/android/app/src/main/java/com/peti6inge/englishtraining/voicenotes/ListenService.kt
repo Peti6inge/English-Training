@@ -7,10 +7,8 @@ import android.app.PendingIntent
 import android.app.Service
 import android.content.Intent
 import android.content.pm.ServiceInfo
-import android.media.AudioAttributes
 import android.media.AudioFormat
 import android.media.AudioRecord
-import android.media.AudioTrack
 import android.media.MediaRecorder
 import android.os.Build
 import android.os.IBinder
@@ -62,6 +60,7 @@ class ListenService : Service() {
   private val capturePcm = CopyOnWriteArrayList<Short>()
   private var lastTriggerPhrase = ""
   private var captureStartedAt = 0L
+  private var ignoreMicUntilMs = 0L
 
   override fun onBind(intent: Intent?): IBinder? = null
 
@@ -201,12 +200,12 @@ class ListenService : Service() {
     val match = TriggerMatcher.matchAtEnd(text)
     if (match != null) {
       lastTriggerPhrase = match.phrase
-      playCue(RecordCue.triggerAck)
-      playCue(RecordCue.recordStart)
+      Thread({ RecordCue.playStartCue() }, "voice-notes-cue").start()
       online.reset(stream)
       micPhase = MicPhase.CAPTURE
       capturePcm.clear()
       captureStartedAt = System.currentTimeMillis()
+      ignoreMicUntilMs = captureStartedAt + RecordCue.MIC_IGNORE_MS
       VoiceNotesBridge.setPhase(VoiceNotesBridge.Phase.RECORDING)
       updateNotification(getString(R.string.voice_notes_notif_record))
     }
@@ -218,7 +217,9 @@ class ListenService : Service() {
     online: OnlineRecognizer,
     stream: com.k2fsa.sherpa.onnx.OnlineStream,
   ) {
-    for (s in chunk) capturePcm.add(s)
+    if (System.currentTimeMillis() >= ignoreMicUntilMs) {
+      for (s in chunk) capturePcm.add(s)
+    }
     feedStream(stream, chunk)
     while (online.isReady(stream)) online.decode(stream)
     val elapsed = System.currentTimeMillis() - captureStartedAt
@@ -233,7 +234,7 @@ class ListenService : Service() {
   }
 
   private fun finishCapture() {
-    playCue(RecordCue.recordStop)
+    Thread({ RecordCue.playEndCue() }, "voice-notes-cue-end").start()
     val pcm = ShortArray(capturePcm.size)
     for (i in capturePcm.indices) pcm[i] = capturePcm[i]
     capturePcm.clear()
@@ -344,40 +345,6 @@ class ListenService : Service() {
     }
     audioRecord?.release()
     audioRecord = null
-  }
-
-  private fun playCue(spec: CueSpec) {
-    val pcm = RecordCue.synthesizePcm16(spec)
-    val minBuf =
-      AudioTrack.getMinBufferSize(
-        RecordCue.SAMPLE_RATE_HZ,
-        AudioFormat.CHANNEL_OUT_MONO,
-        AudioFormat.ENCODING_PCM_16BIT,
-      )
-    val track =
-      AudioTrack.Builder()
-        .setAudioAttributes(
-          AudioAttributes.Builder()
-            .setUsage(AudioAttributes.USAGE_MEDIA)
-            .setContentType(AudioAttributes.CONTENT_TYPE_SONIFICATION)
-            .build(),
-        )
-        .setAudioFormat(
-          AudioFormat.Builder()
-            .setEncoding(AudioFormat.ENCODING_PCM_16BIT)
-            .setSampleRate(RecordCue.SAMPLE_RATE_HZ)
-            .setChannelMask(AudioFormat.CHANNEL_OUT_MONO)
-            .build(),
-        )
-        .setTransferMode(AudioTrack.MODE_STATIC)
-        .setBufferSizeInBytes(minBuf.coerceAtLeast(pcm.size * 2))
-        .build()
-    track.write(pcm, 0, pcm.size)
-    track.play()
-    val waitMs = spec.durationMs + 40L
-    Thread.sleep(waitMs)
-    track.stop()
-    track.release()
   }
 
   private fun ensureChannel() {

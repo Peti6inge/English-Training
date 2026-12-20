@@ -12,6 +12,7 @@
     <link rel="stylesheet" href="./css/minimal.css" />
     <link rel="stylesheet" href="./css/hub.css" />
     <link rel="stylesheet" href="./css/lexis.css" />
+    <link rel="stylesheet" href="./css/voicenotes.css" />
   </head>
   <body class="view-hub">
     <main id="hub-view" class="hub">
@@ -32,10 +33,10 @@
           <strong>Lexis</strong>
           <small>Cartes FR → EN, swipe +2, progression 0–5</small>
         </button>
-        <button type="button" id="hub-voice-notes" class="hub-card hub-card-muted">
-          <span class="hub-card-kicker">Étape 2</span>
+        <button type="button" id="hub-voice-notes" class="hub-card">
+          <span class="hub-card-kicker">Voix</span>
           <strong>Notes vocales</strong>
-          <small>Notes natives + sync Google Drive (bientôt)</small>
+          <small>« Take a note » · Sherpa ONNX · Google Drive</small>
         </button>
       </nav>
       <div class="hub-sync">
@@ -241,14 +242,35 @@
 
     <main id="voice-notes-view" class="voice-notes" hidden>
       <button type="button" id="voice-notes-home" class="voice-notes-home">Accueil</button>
-      <div class="voice-notes-card">
-        <p class="voice-notes-kicker">Étape 2</p>
-        <h1>Notes vocales</h1>
-        <p>
-          Ce module accueillera la capture de notes vocales et la synchronisation Google Drive.
-          Pour l'instant, continuez avec <strong>English Learning</strong> et <strong>Lexis</strong>.
-        </p>
+      <h1>Notes vocales</h1>
+      <p class="voice-notes-lead">Dites « Take a note » (variantes prises en charge), parlez, puis la transcription FR est sauvegardée sur l'appareil.</p>
+
+      <section id="vn-models-banner" class="vn-models-banner" hidden>
+        <p>Les modèles vocaux Sherpa ONNX (~88 Mo) ne sont pas encore installés sur cet appareil.</p>
+        <button type="button" id="vn-models-download">Télécharger les modèles vocaux (~88 Mo)</button>
+        <progress id="vn-models-progress" max="100" value="0" hidden></progress>
+        <p id="vn-models-progress-label"></p>
+      </section>
+
+      <div class="vn-toolbar">
+        <button type="button" id="vn-listen-toggle" class="vn-listen-toggle">Écoute « Take a note »</button>
       </div>
+      <p id="vn-status"></p>
+      <p id="vn-partial" aria-live="polite"></p>
+
+      <section class="vn-drive" aria-labelledby="vn-drive-title">
+        <h2 id="vn-drive-title">Google Drive</h2>
+        <label for="vn-drive-url">URL Web App Google Apps Script</label>
+        <input type="url" id="vn-drive-url" placeholder="https://script.google.com/macros/s/…/exec" autocomplete="off" />
+        <label><input type="checkbox" id="vn-drive-auto" /> Synchro auto vers Google Drive après chaque note</label>
+        <button type="button" id="vn-drive-sync-now">Synchroniser maintenant</button>
+        <p class="vn-drive-hint">Voir <code>scripts/README.md</code> pour déployer le script <code>google-drive-notes-sync.gs</code>.</p>
+      </section>
+
+      <section aria-labelledby="vn-list-title">
+        <h2 id="vn-list-title">Notes enregistrées</h2>
+        <div id="vn-list" class="vn-list"></div>
+      </section>
     </main>
 
     <script type="module" src="./js/hub.js"></script>

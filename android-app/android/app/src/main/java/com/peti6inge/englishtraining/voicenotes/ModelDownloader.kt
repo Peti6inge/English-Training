@@ -84,7 +84,7 @@ class ModelDownloader(private val context: Context) {
             listener?.let { removeListener(it) }
           }
         },
-        "voice-notes-models",
+        "voicenotes-models",
       )
       .start()
   }

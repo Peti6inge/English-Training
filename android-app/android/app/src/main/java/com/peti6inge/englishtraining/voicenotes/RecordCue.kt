@@ -1,55 +1,83 @@
 package com.peti6inge.englishtraining.voicenotes
 
+import android.media.AudioAttributes
+import android.media.AudioFormat
+import android.media.AudioTrack
+
 /**
- * V3 audio cue specs — aligned with web `CONFIG.AUDIO_CUES` (media-channel sine sweeps).
- * Native playback uses [android.media.AudioTrack] on STREAM_MUSIC (car Bluetooth friendly).
+ * V3 cue tones: 16-bit PCM @ 44.1 kHz, ~92 % peak, notification stream at volume 1.0.
  */
-data class CueSpec(
-  val startHz: Double,
-  val endHz: Double,
-  val durationMs: Int,
-  val volume: Double,
-) {
-  val sampleCount: Int
-    get() = (SAMPLE_RATE_HZ * durationMs / 1000.0).toInt().coerceAtLeast(1)
-}
-
 object RecordCue {
-  const val SAMPLE_RATE_HZ = 16_000
+  const val SAMPLE_RATE_HZ = 44_100
+  const val PEAK = 0.92
+  const val START_MS = 220
+  const val MIC_IGNORE_MS = 340
 
-  /** Trigger detected — short ack before capture. */
-  val triggerAck =
-    CueSpec(startHz = 660.0, endHz = 880.0, durationMs = 80, volume = 0.16)
+  /** Start beep: 1046 Hz sine, 220 ms. */
+  fun startBeepPcm(): ShortArray = sinePcm(frequencyHz = 1046.0, durationMs = START_MS)
 
-  /** Recording window open (same sweep as web micOn). */
-  val recordStart =
-    CueSpec(startHz = 880.0, endHz = 1175.0, durationMs = 120, volume = 0.18)
+  /** End: 620 Hz, 110 ms / 70 ms gap / 110 ms. */
+  fun endBeepPcm(): ShortArray {
+    val a = sinePcm(620.0, 110)
+    val gap = ShortArray((SAMPLE_RATE_HZ * 0.070).toInt())
+    val b = sinePcm(620.0, 110)
+    return a + gap + b
+  }
 
-  /** Recording closed (same sweep as web micOff). */
-  val recordStop =
-    CueSpec(startHz = 1175.0, endHz = 740.0, durationMs = 100, volume = 0.14)
+  fun playStartCue() = playPcm(startBeepPcm())
 
-  /** Generate 16-bit PCM mono for [spec] (linear frequency sweep + exponential envelope). */
-  fun synthesizePcm16(spec: CueSpec): ShortArray {
-    val n = spec.sampleCount
+  fun playEndCue() = playPcm(endBeepPcm())
+
+  internal fun sinePcm(frequencyHz: Double, durationMs: Int): ShortArray {
+    val n = (SAMPLE_RATE_HZ * durationMs / 1000.0).toInt().coerceAtLeast(1)
     val out = ShortArray(n)
-    val amp = spec.volume.coerceIn(0.0001, 1.0)
-    val durSec = spec.durationMs / 1000.0
+    val attack = (SAMPLE_RATE_HZ * 0.006).toInt().coerceAtLeast(1)
+    val release = attack
     var phase = 0.0
     for (i in 0 until n) {
-      val t = if (n <= 1) 0.0 else i.toDouble() / (n - 1)
-      val freq = spec.startHz + (spec.endHz - spec.startHz) * t
-      phase += 2.0 * Math.PI * freq / SAMPLE_RATE_HZ
-      val envT = i.toDouble() / SAMPLE_RATE_HZ
-      val attack = 0.01.coerceAtMost(durSec * 0.25)
-      val gain =
+      phase += 2.0 * Math.PI * frequencyHz / SAMPLE_RATE_HZ
+      val env =
         when {
-          envT < attack -> Math.exp(-6.0 + 6.0 * envT / attack)
-          else -> Math.exp(-6.0 * (envT - attack) / (durSec - attack + 1e-6).coerceAtLeast(attack))
-        } * amp
-      val sample = Math.sin(phase) * gain
+          i < attack -> i.toDouble() / attack
+          i > n - release -> (n - i).toDouble() / release
+          else -> 1.0
+        }
+      val sample = Math.sin(phase) * PEAK * env
       out[i] = (sample * 32767.0).toInt().coerceIn(-32768, 32767).toShort()
     }
     return out
+  }
+
+  private fun playPcm(pcm: ShortArray) {
+    val minBuf =
+      AudioTrack.getMinBufferSize(
+        SAMPLE_RATE_HZ,
+        AudioFormat.CHANNEL_OUT_MONO,
+        AudioFormat.ENCODING_PCM_16BIT,
+      )
+    val track =
+      AudioTrack.Builder()
+        .setAudioAttributes(
+          AudioAttributes.Builder()
+            .setUsage(AudioAttributes.USAGE_NOTIFICATION)
+            .setContentType(AudioAttributes.CONTENT_TYPE_SONIFICATION)
+            .build(),
+        )
+        .setAudioFormat(
+          AudioFormat.Builder()
+            .setEncoding(AudioFormat.ENCODING_PCM_16BIT)
+            .setSampleRate(SAMPLE_RATE_HZ)
+            .setChannelMask(AudioFormat.CHANNEL_OUT_MONO)
+            .build(),
+        )
+        .setTransferMode(AudioTrack.MODE_STATIC)
+        .setBufferSizeInBytes(minBuf.coerceAtLeast(pcm.size * 2))
+        .build()
+    track.setVolume(1.0f)
+    track.write(pcm, 0, pcm.size)
+    track.play()
+    Thread.sleep((pcm.size * 1000L / SAMPLE_RATE_HZ) + 30L)
+    track.stop()
+    track.release()
   }
 }

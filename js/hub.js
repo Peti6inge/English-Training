@@ -8,11 +8,13 @@ import {
   scheduleBackgroundCorpusSync,
   syncCorpusFromRemote,
 } from "./corpus-sync.js";
+import { bootVoiceNotes } from "./voicenotes-app.js";
 
 const $ = (id) => document.getElementById(id);
 
 let learningBooted = false;
 let lexisBooted = false;
+let voiceNotesBooted = false;
 let currentModule = "hub";
 
 function setBodyView(module) {
@@ -69,9 +71,18 @@ async function enterLexis() {
   }
 }
 
-function enterVoiceNotes() {
+async function enterVoiceNotes() {
+  if (isLearningRunning()) {
+    const ok = confirm("Une session English Learning est active. L'arrêter et ouvrir Notes vocales ?");
+    if (!ok) return;
+    await stopLearningSession();
+  }
   setBodyView("voice-notes");
   showPanels("voice-notes");
+  if (!voiceNotesBooted) {
+    await bootVoiceNotes({ onRequestHome: tryGoHub });
+    voiceNotesBooted = true;
+  }
 }
 
 async function hubManualPhrasesSync() {

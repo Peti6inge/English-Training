@@ -8,7 +8,7 @@ import java.util.UUID
 import org.json.JSONArray
 import org.json.JSONObject
 
-/** Persists captured PCM notes as WAV + JSON index under private storage. */
+/** Persists captured PCM notes as WAV + TXT + JSON meta under private storage. */
 class RecordingStore(context: Context) {
   data class Entry(
     val id: String,
@@ -17,6 +17,9 @@ class RecordingStore(context: Context) {
     val triggerPhrase: String,
     val durationMs: Int,
     val wavFile: File,
+    val txtFile: File,
+    val metaFile: File,
+    val driveSyncStatus: String,
   )
 
   private val root = File(context.filesDir, "voice-notes/recordings").also { it.mkdirs() }
@@ -42,9 +45,23 @@ class RecordingStore(context: Context) {
     val id = UUID.randomUUID().toString()
     val createdAtMs = System.currentTimeMillis()
     val wav = File(root, "$id.wav")
+    val txt = File(root, "$id.txt")
+    val meta = File(root, "$id.json")
     writeWav(wav, pcm16, sampleRateHz)
+    txt.writeText(transcript)
     val durationMs = (pcm16.size * 1000L / sampleRateHz).toInt()
-    val obj =
+    val driveSyncStatus = "pending"
+    val metaJson =
+      JSONObject()
+        .put("id", id)
+        .put("createdAtMs", createdAtMs)
+        .put("transcript", transcript)
+        .put("triggerPhrase", triggerPhrase)
+        .put("durationMs", durationMs)
+        .put("driveSyncStatus", driveSyncStatus)
+        .put("sampleRateHz", sampleRateHz)
+    meta.writeText(metaJson.toString(2))
+    val indexRow =
       JSONObject()
         .put("id", id)
         .put("createdAtMs", createdAtMs)
@@ -52,10 +69,37 @@ class RecordingStore(context: Context) {
         .put("triggerPhrase", triggerPhrase)
         .put("durationMs", durationMs)
         .put("wav", wav.name)
+        .put("txt", txt.name)
+        .put("meta", meta.name)
+        .put("driveSyncStatus", driveSyncStatus)
     val index = readIndex()
-    index.put(obj)
+    index.put(indexRow)
     writeIndex(index)
-    return Entry(id, createdAtMs, transcript, triggerPhrase, durationMs, wav)
+    return Entry(id, createdAtMs, transcript, triggerPhrase, durationMs, wav, txt, meta, driveSyncStatus)
+  }
+
+  fun setDriveSyncStatus(id: String, status: String): Boolean {
+    val index = readIndex()
+    var ok = false
+    for (i in 0 until index.length()) {
+      val obj = index.getJSONObject(i)
+      if (obj.getString("id") == id) {
+        obj.put("driveSyncStatus", status)
+        File(root, obj.optString("meta", "$id.json")).takeIf { it.isFile }?.let { metaFile ->
+          try {
+            val meta = JSONObject(metaFile.readText())
+            meta.put("driveSyncStatus", status)
+            metaFile.writeText(meta.toString(2))
+          } catch (_: Exception) {
+            /* ignore */
+          }
+        }
+        ok = true
+        break
+      }
+    }
+    if (ok) writeIndex(index)
+    return ok
   }
 
   fun delete(id: String): Boolean {
@@ -66,6 +110,8 @@ class RecordingStore(context: Context) {
       val obj = index.getJSONObject(i)
       if (obj.getString("id") == id) {
         File(root, obj.optString("wav", "$id.wav")).delete()
+        File(root, obj.optString("txt", "$id.txt")).delete()
+        File(root, obj.optString("meta", "$id.json")).delete()
         removed = true
       } else {
         next.put(obj)
@@ -76,7 +122,11 @@ class RecordingStore(context: Context) {
   }
 
   fun clear() {
-    list().forEach { it.wavFile.delete() }
+    list().forEach {
+      it.wavFile.delete()
+      it.txtFile.delete()
+      it.metaFile.delete()
+    }
     writeIndex(JSONArray())
   }
 
@@ -85,6 +135,9 @@ class RecordingStore(context: Context) {
       val id = obj.getString("id")
       val wav = File(root, obj.getString("wav"))
       if (!wav.isFile) return null
+      val txt = File(root, obj.optString("txt", "$id.txt"))
+      val meta = File(root, obj.optString("meta", "$id.json"))
+      val driveSyncStatus = obj.optString("driveSyncStatus", "pending")
       Entry(
         id = id,
         createdAtMs = obj.getLong("createdAtMs"),
@@ -92,6 +145,9 @@ class RecordingStore(context: Context) {
         triggerPhrase = obj.optString("triggerPhrase", ""),
         durationMs = obj.optInt("durationMs", 0),
         wavFile = wav,
+        txtFile = txt,
+        metaFile = meta,
+        driveSyncStatus = driveSyncStatus,
       )
     } catch (_: Exception) {
       null

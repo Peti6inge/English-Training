@@ -4,7 +4,7 @@ import java.io.File
 
 /** Runtime ASR assets (downloaded on device, never bundled in the APK). */
 object VoiceNotesModels {
-  const val STORAGE_DIR = "voice-notes-models"
+  const val STORAGE_DIR = "voicenotes-models"
 
   const val EN_TRIGGER_ARCHIVE_URL =
     "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-streaming-zipformer-en-2023-06-26.tar.bz2"
