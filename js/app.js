@@ -10,8 +10,15 @@ import { CORRECTION_COMMAND_LABELS, LISTENING_COMMAND_LABELS } from "./commands.
 import { initMediaSession } from "./media-session.js";
 import { initNativeCarMedia, holdNativeCarMedia, isNativeAndroid } from "./car-media.js";
 import { exportProgress as saveProgressExport, DEFAULT_PROGRESS_FILENAME } from "./progress-export.js";
+import {
+  formatCorpusMeta,
+  loadActiveCorpus,
+  scheduleBackgroundCorpusSync,
+  syncCorpusFromRemote,
+} from "./corpus-sync.js";
 
 const $ = (id) => document.getElementById(id);
+let homeNavigation = null;
 const STATES = [
   LOOP_STATES.SPEAKING_FR,
   LOOP_STATES.LISTENING,
@@ -30,6 +37,22 @@ function log(message) {
 }
 
 const MASTERED_SCORE = CONFIG.FORGETTING.masteredScore;
+
+export function isLearningRunning() {
+  return loop.running;
+}
+
+export async function stopLearningSession() {
+  if (loop.running) await loop.trigger("STOP");
+}
+
+export async function reloadLearningCorpus(phrases) {
+  if (!Array.isArray(phrases) || !phrases.length) return;
+  queue.load(phrases);
+  renderPhrase(queue.current());
+  renderStats();
+  renderCorpusSyncUi();
+}
 
 function applyView(mode) {
   const legacy = mode === "legacy";
@@ -278,6 +301,33 @@ function syncSessionUi(state = loop.state) {
   $("ui-idle-meta").hidden = running;
   $("ui-export").disabled = running;
   $("ui-import").disabled = running;
+  const homeBtn = $("ui-home");
+  if (homeBtn) {
+    homeBtn.disabled = running;
+    homeBtn.setAttribute("aria-disabled", running ? "true" : "false");
+  }
+}
+
+function renderCorpusSyncUi(extra = "") {
+  const el = $("learning-sync-status");
+  if (!el) return;
+  el.textContent = [formatCorpusMeta(storage.getCorpusMeta("phrases")), extra]
+    .filter(Boolean)
+    .join(" · ");
+}
+
+async function learningManualCorpusSync() {
+  const btn = $("learning-sync-btn");
+  if (btn) btn.disabled = true;
+  renderCorpusSyncUi("Synchronisation…");
+  const result = await syncCorpusFromRemote("phrases");
+  if (result.ok) {
+    await reloadLearningCorpus(result.data);
+    renderCorpusSyncUi("Mis à jour");
+  } else {
+    renderCorpusSyncUi(result.message || "Échec");
+  }
+  if (btn) btn.disabled = false;
 }
 
 function resetProgress() {
@@ -366,35 +416,12 @@ function onDontRemind() {
 }
 
 async function loadPhrases() {
-  try {
-    const mod = await import("./phrases-data.js");
-    if (Array.isArray(mod.PHRASES) && mod.PHRASES.length) {
-      return { data: mod.PHRASES, url: "./phrases-data.js" };
-    }
-  } catch {
-    /* generated module absent on some web deploys — try JSON next */
-  }
-
-  const urls = [
-    new URL("../phrases.json", import.meta.url).href,
-    new URL("../phrases.sample.json", import.meta.url).href,
-    "./phrases.json",
-    "./phrases.sample.json",
-  ];
-  for (const url of urls) {
-    try {
-      const res = await fetch(url, { cache: "no-store" });
-      if (!res.ok) continue;
-      const data = await res.json();
-      if (Array.isArray(data) && data.length) return { data, url };
-    } catch {
-      /* try next source */
-    }
-  }
-  throw new Error("Aucune liste de phrases disponible");
+  const { data, source, meta } = await loadActiveCorpus("phrases");
+  return { data, url: source, meta };
 }
 
-async function boot() {
+export async function bootLearning({ onRequestHome } = {}) {
+  homeNavigation = onRequestHome;
   renderMachine(LOOP_STATES.IDLE);
   renderCommandList(LOOP_STATES.IDLE);
   await storage.init();
@@ -412,6 +439,11 @@ async function boot() {
     queue.load(phrases);
     renderPhrase(queue.current());
     renderStats();
+    renderCorpusSyncUi();
+    scheduleBackgroundCorpusSync("phrases", (result) => {
+      void reloadLearningCorpus(result.data);
+      renderCorpusSyncUi("Sync auto");
+    });
     log(`${phrases.length} phrases chargées (${phrasesSource})`);
   } catch (err) {
     log(err.message || String(err));
@@ -558,6 +590,11 @@ async function boot() {
   $("ui-progress-back").addEventListener("click", () => applyView("minimal"));
   $("ui-legacy").addEventListener("click", () => applyView("legacy"));
   $("ui-modern").addEventListener("click", () => applyView("minimal"));
+  $("ui-home")?.addEventListener("click", async () => {
+    if (loop.running) return;
+    if (typeof homeNavigation === "function") await homeNavigation();
+  });
+  $("learning-sync-btn")?.addEventListener("click", () => void learningManualCorpusSync());
 
   $("setting-mic-cues").addEventListener("change", (ev) => {
     storage.setSettings({ micCues: ev.target.checked });
@@ -573,8 +610,3 @@ async function boot() {
     }
   }
 }
-
-boot().catch((err) => {
-  console.error(err);
-  log(err.message || String(err));
-});

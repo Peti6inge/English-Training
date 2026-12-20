@@ -36,9 +36,10 @@ import java.util.regex.Pattern;
 public class ProgressExportPlugin extends Plugin {
   static final String STORAGE_ALIAS = "storage";
   private static final String MIME_JSON = "application/json";
+  private static final String MIME_CSV = "text/csv";
   private static final String DEFAULT_NAME = "english-training-progress.json";
   private static final Pattern SAFE_NAME =
-      Pattern.compile("^[A-Za-z0-9._-]+\\.json$");
+      Pattern.compile("^[A-Za-z0-9._-]+\\.(json|csv)$");
 
   private PluginCall deferredSave;
 
@@ -46,6 +47,7 @@ public class ProgressExportPlugin extends Plugin {
   public void saveToDownloads(PluginCall call) {
     String fileName = call.getString("fileName", DEFAULT_NAME);
     String content = call.getString("content");
+    String mimeType = resolveMimeType(call.getString("mimeType"), fileName);
     if (content == null) {
       call.reject("Contenu manquant");
       return;
@@ -59,7 +61,7 @@ public class ProgressExportPlugin extends Plugin {
       requestPermissionForAlias(STORAGE_ALIAS, call, "saveAfterStoragePermission");
       return;
     }
-    runSave(call, fileName, content);
+    runSave(call, fileName, content, mimeType);
   }
 
   @PermissionCallback
@@ -72,21 +74,32 @@ public class ProgressExportPlugin extends Plugin {
       active.reject("Contenu manquant");
       return;
     }
+    String mimeType = resolveMimeType(active.getString("mimeType"), fileName);
     if (needsLegacyStoragePermission() && !legacyStorageGranted()) {
       active.reject("Permission stockage refusée");
       return;
     }
-    runSave(active, fileName, content);
+    runSave(active, fileName, content, mimeType);
   }
 
-  private void runSave(PluginCall call, String fileName, String content) {
+  private String resolveMimeType(String requested, String fileName) {
+    if (requested != null && !requested.isEmpty()) {
+      return requested;
+    }
+    if (fileName != null && fileName.toLowerCase(Locale.US).endsWith(".csv")) {
+      return MIME_CSV;
+    }
+    return MIME_JSON;
+  }
+
+  private void runSave(PluginCall call, String fileName, String content, String mimeType) {
     getBridge()
         .execute(
             () -> {
               try {
                 String displayName =
                     Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q
-                        ? saveViaMediaStore(fileName, content)
+                        ? saveViaMediaStore(fileName, content, mimeType)
                         : saveViaLegacyFile(fileName, content);
                 JSObject ret = new JSObject();
                 ret.put("displayName", displayName);
@@ -114,12 +127,13 @@ public class ProgressExportPlugin extends Plugin {
         == PackageManager.PERMISSION_GRANTED;
   }
 
-  private String saveViaMediaStore(String baseName, String content) throws IOException {
+  private String saveViaMediaStore(String baseName, String content, String mimeType)
+      throws IOException {
     ContentResolver resolver = getContext().getContentResolver();
     String displayName = chooseAvailableMediaStoreName(resolver, baseName);
     ContentValues values = new ContentValues();
     values.put(MediaStore.Downloads.DISPLAY_NAME, displayName);
-    values.put(MediaStore.Downloads.MIME_TYPE, MIME_JSON);
+    values.put(MediaStore.Downloads.MIME_TYPE, mimeType != null ? mimeType : MIME_JSON);
     values.put(MediaStore.Downloads.IS_PENDING, 1);
     if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
       values.put(MediaStore.Downloads.RELATIVE_PATH, Environment.DIRECTORY_DOWNLOADS);

@@ -8,6 +8,7 @@ models/*.zip
 .env.*
 
 js/phrases-data.js
+js/lexis-words-data.js
 android-app/www/
 android-app/android/.gradle/
 android-app/android/build/

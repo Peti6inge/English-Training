@@ -1,0 +1,3502 @@
+[
+  {
+    "id": "1",
+    "word": "the",
+    "rank": 1,
+    "translationFr": "le/la/les",
+    "example": "The book is on the table."
+  },
+  {
+    "id": "2",
+    "word": "be",
+    "rank": 2,
+    "translationFr": "être",
+    "example": "I want to be honest."
+  },
+  {
+    "id": "3",
+    "word": "and",
+    "rank": 3,
+    "translationFr": "et",
+    "example": "Tea and coffee are ready."
+  },
+  {
+    "id": "4",
+    "word": "of",
+    "rank": 4,
+    "translationFr": "de",
+    "example": "A cup of water."
+  },
+  {
+    "id": "5",
+    "word": "a",
+    "rank": 5,
+    "translationFr": "un/une",
+    "example": "She bought a ticket."
+  },
+  {
+    "id": "6",
+    "word": "in",
+    "rank": 6,
+    "translationFr": "dans",
+    "example": "He sat in the chair."
+  },
+  {
+    "id": "7",
+    "word": "to",
+    "rank": 7,
+    "translationFr": "à / vers",
+    "example": "We walked to school."
+  },
+  {
+    "id": "8",
+    "word": "have",
+    "rank": 8,
+    "translationFr": "avoir",
+    "example": "I have two sisters."
+  },
+  {
+    "id": "9",
+    "word": "it",
+    "rank": 9,
+    "translationFr": "il/elle (neutre)",
+    "example": "It looks fine."
+  },
+  {
+    "id": "10",
+    "word": "I",
+    "rank": 10,
+    "translationFr": "je",
+    "example": "I need a break."
+  },
+  {
+    "id": "11",
+    "word": "that",
+    "rank": 11,
+    "translationFr": "que / cela",
+    "example": "I know that song."
+  },
+  {
+    "id": "12",
+    "word": "for",
+    "rank": 12,
+    "translationFr": "pour",
+    "example": "This gift is for you."
+  },
+  {
+    "id": "13",
+    "word": "you",
+    "rank": 13,
+    "translationFr": "tu / vous",
+    "example": "You look tired."
+  },
+  {
+    "id": "14",
+    "word": "he",
+    "rank": 14,
+    "translationFr": "il",
+    "example": "He left early."
+  },
+  {
+    "id": "15",
+    "word": "with",
+    "rank": 15,
+    "translationFr": "avec",
+    "example": "Come with me."
+  },
+  {
+    "id": "16",
+    "word": "on",
+    "rank": 16,
+    "translationFr": "sur",
+    "example": "The keys are on the desk."
+  },
+  {
+    "id": "17",
+    "word": "do",
+    "rank": 17,
+    "translationFr": "faire",
+    "example": "What do you mean?"
+  },
+  {
+    "id": "18",
+    "word": "say",
+    "rank": 18,
+    "translationFr": "dire",
+    "example": "What did she say?"
+  },
+  {
+    "id": "19",
+    "word": "this",
+    "rank": 19,
+    "translationFr": "ceci / ce",
+    "example": "This idea works."
+  },
+  {
+    "id": "20",
+    "word": "they",
+    "rank": 20,
+    "translationFr": "ils / elles",
+    "example": "They arrived late."
+  },
+  {
+    "id": "21",
+    "word": "at",
+    "rank": 21,
+    "translationFr": "à",
+    "example": "Meet me at noon."
+  },
+  {
+    "id": "22",
+    "word": "but",
+    "rank": 22,
+    "translationFr": "mais",
+    "example": "I tried, but failed."
+  },
+  {
+    "id": "23",
+    "word": "we",
+    "rank": 23,
+    "translationFr": "nous",
+    "example": "We can wait."
+  },
+  {
+    "id": "24",
+    "word": "his",
+    "rank": 24,
+    "translationFr": "son / sa / ses",
+    "example": "His coat is wet."
+  },
+  {
+    "id": "25",
+    "word": "from",
+    "rank": 25,
+    "translationFr": "de / depuis",
+    "example": "A letter from home."
+  },
+  {
+    "id": "26",
+    "word": "not",
+    "rank": 26,
+    "translationFr": "ne... pas",
+    "example": "I am not ready."
+  },
+  {
+    "id": "27",
+    "word": "by",
+    "rank": 27,
+    "translationFr": "par / près de",
+    "example": "Written by hand."
+  },
+  {
+    "id": "28",
+    "word": "she",
+    "rank": 28,
+    "translationFr": "elle",
+    "example": "She smiled softly."
+  },
+  {
+    "id": "29",
+    "word": "or",
+    "rank": 29,
+    "translationFr": "ou",
+    "example": "Tea or water?"
+  },
+  {
+    "id": "30",
+    "word": "as",
+    "rank": 30,
+    "translationFr": "comme / en tant que",
+    "example": "As a rule, I walk."
+  },
+  {
+    "id": "31",
+    "word": "what",
+    "rank": 31,
+    "translationFr": "quoi / quel",
+    "example": "What is wrong?"
+  },
+  {
+    "id": "32",
+    "word": "go",
+    "rank": 32,
+    "translationFr": "aller",
+    "example": "Let us go now."
+  },
+  {
+    "id": "33",
+    "word": "their",
+    "rank": 33,
+    "translationFr": "leur / leurs",
+    "example": "Their house is quiet."
+  },
+  {
+    "id": "34",
+    "word": "can",
+    "rank": 34,
+    "translationFr": "pouvoir",
+    "example": "Can you help?"
+  },
+  {
+    "id": "35",
+    "word": "who",
+    "rank": 35,
+    "translationFr": "qui",
+    "example": "Who called you?"
+  },
+  {
+    "id": "36",
+    "word": "get",
+    "rank": 36,
+    "translationFr": "obtenir / devenir",
+    "example": "Did you get my note?"
+  },
+  {
+    "id": "37",
+    "word": "if",
+    "rank": 37,
+    "translationFr": "si",
+    "example": "Call me if you can."
+  },
+  {
+    "id": "38",
+    "word": "would",
+    "rank": 38,
+    "translationFr": "conditionnel de will",
+    "example": "I would stay longer."
+  },
+  {
+    "id": "39",
+    "word": "her",
+    "rank": 39,
+    "translationFr": "elle / son / sa",
+    "example": "I saw her yesterday."
+  },
+  {
+    "id": "40",
+    "word": "all",
+    "rank": 40,
+    "translationFr": "tout",
+    "example": "All seats are taken."
+  },
+  {
+    "id": "41",
+    "word": "my",
+    "rank": 41,
+    "translationFr": "mon / ma / mes",
+    "example": "My bag is heavy."
+  },
+  {
+    "id": "42",
+    "word": "make",
+    "rank": 42,
+    "translationFr": "faire / fabriquer",
+    "example": "Make a choice."
+  },
+  {
+    "id": "43",
+    "word": "about",
+    "rank": 43,
+    "translationFr": "à propos de",
+    "example": "Tell me about it."
+  },
+  {
+    "id": "44",
+    "word": "know",
+    "rank": 44,
+    "translationFr": "savoir / connaître",
+    "example": "I know the answer."
+  },
+  {
+    "id": "45",
+    "word": "will",
+    "rank": 45,
+    "translationFr": "vouloir / futur",
+    "example": "I will call soon."
+  },
+  {
+    "id": "46",
+    "word": "up",
+    "rank": 46,
+    "translationFr": "en haut / vers le haut",
+    "example": "Look up at the sky."
+  },
+  {
+    "id": "47",
+    "word": "one",
+    "rank": 47,
+    "translationFr": "un",
+    "example": "One more step."
+  },
+  {
+    "id": "48",
+    "word": "time",
+    "rank": 48,
+    "translationFr": "temps / fois",
+    "example": "Time moves fast."
+  },
+  {
+    "id": "49",
+    "word": "there",
+    "rank": 49,
+    "translationFr": "là / il y a",
+    "example": "There is no sound."
+  },
+  {
+    "id": "50",
+    "word": "year",
+    "rank": 50,
+    "translationFr": "année",
+    "example": "Last year was hard."
+  },
+  {
+    "id": "51",
+    "word": "so",
+    "rank": 51,
+    "translationFr": "donc / si",
+    "example": "So we left early."
+  },
+  {
+    "id": "52",
+    "word": "think",
+    "rank": 52,
+    "translationFr": "penser",
+    "example": "I think you are right."
+  },
+  {
+    "id": "53",
+    "word": "when",
+    "rank": 53,
+    "translationFr": "quand",
+    "example": "When did it start?"
+  },
+  {
+    "id": "54",
+    "word": "which",
+    "rank": 54,
+    "translationFr": "lequel / lequel",
+    "example": "Which path is shorter?"
+  },
+  {
+    "id": "55",
+    "word": "them",
+    "rank": 55,
+    "translationFr": "eux / elles",
+    "example": "I told them the news."
+  },
+  {
+    "id": "56",
+    "word": "some",
+    "rank": 56,
+    "translationFr": "quelques / du",
+    "example": "Some people left."
+  },
+  {
+    "id": "57",
+    "word": "me",
+    "rank": 57,
+    "translationFr": "moi",
+    "example": "Call me later."
+  },
+  {
+    "id": "58",
+    "word": "people",
+    "rank": 58,
+    "translationFr": "gens / personnes",
+    "example": "People were waiting."
+  },
+  {
+    "id": "59",
+    "word": "take",
+    "rank": 59,
+    "translationFr": "prendre",
+    "example": "Take a seat."
+  },
+  {
+    "id": "60",
+    "word": "out",
+    "rank": 60,
+    "translationFr": "dehors",
+    "example": "We went out."
+  },
+  {
+    "id": "61",
+    "word": "into",
+    "rank": 61,
+    "translationFr": "dans (mouvement)",
+    "example": "She walked into the room."
+  },
+  {
+    "id": "62",
+    "word": "just",
+    "rank": 62,
+    "translationFr": "juste / seulement",
+    "example": "Just wait a second."
+  },
+  {
+    "id": "63",
+    "word": "see",
+    "rank": 63,
+    "translationFr": "voir",
+    "example": "I see the problem."
+  },
+  {
+    "id": "64",
+    "word": "him",
+    "rank": 64,
+    "translationFr": "lui",
+    "example": "Give him the key."
+  },
+  {
+    "id": "65",
+    "word": "your",
+    "rank": 65,
+    "translationFr": "ton / votre",
+    "example": "Your idea is clear."
+  },
+  {
+    "id": "66",
+    "word": "come",
+    "rank": 66,
+    "translationFr": "venir",
+    "example": "Come closer."
+  },
+  {
+    "id": "67",
+    "word": "could",
+    "rank": 67,
+    "translationFr": "pouvoir (passé)",
+    "example": "Could you repeat that?"
+  },
+  {
+    "id": "68",
+    "word": "now",
+    "rank": 68,
+    "translationFr": "maintenant",
+    "example": "Do it now."
+  },
+  {
+    "id": "69",
+    "word": "than",
+    "rank": 69,
+    "translationFr": "que (comparaison)",
+    "example": "Better than yesterday."
+  },
+  {
+    "id": "70",
+    "word": "like",
+    "rank": 70,
+    "translationFr": "aimer / comme",
+    "example": "I like quiet places."
+  },
+  {
+    "id": "71",
+    "word": "other",
+    "rank": 71,
+    "translationFr": "autre",
+    "example": "The other door is locked."
+  },
+  {
+    "id": "72",
+    "word": "how",
+    "rank": 72,
+    "translationFr": "comment",
+    "example": "How did you know?"
+  },
+  {
+    "id": "73",
+    "word": "then",
+    "rank": 73,
+    "translationFr": "alors / ensuite",
+    "example": "Then we left."
+  },
+  {
+    "id": "74",
+    "word": "its",
+    "rank": 74,
+    "translationFr": "son / sa (neutre)",
+    "example": "The city and its lights."
+  },
+  {
+    "id": "75",
+    "word": "our",
+    "rank": 75,
+    "translationFr": "notre / nos",
+    "example": "Our plan is simple."
+  },
+  {
+    "id": "76",
+    "word": "two",
+    "rank": 76,
+    "translationFr": "deux",
+    "example": "Two cups of tea."
+  },
+  {
+    "id": "77",
+    "word": "more",
+    "rank": 77,
+    "translationFr": "plus",
+    "example": "I need more time."
+  },
+  {
+    "id": "78",
+    "word": "these",
+    "rank": 78,
+    "translationFr": "ces",
+    "example": "These shoes fit well."
+  },
+  {
+    "id": "79",
+    "word": "want",
+    "rank": 79,
+    "translationFr": "vouloir",
+    "example": "I want to learn."
+  },
+  {
+    "id": "80",
+    "word": "way",
+    "rank": 80,
+    "translationFr": "chemin / manière",
+    "example": "Is there another way?"
+  },
+  {
+    "id": "81",
+    "word": "look",
+    "rank": 81,
+    "translationFr": "regarder / avoir l’air",
+    "example": "Look at the map."
+  },
+  {
+    "id": "82",
+    "word": "first",
+    "rank": 82,
+    "translationFr": "premier",
+    "example": "First, open the door."
+  },
+  {
+    "id": "83",
+    "word": "also",
+    "rank": 83,
+    "translationFr": "aussi",
+    "example": "I also agree."
+  },
+  {
+    "id": "84",
+    "word": "new",
+    "rank": 84,
+    "translationFr": "nouveau",
+    "example": "A new beginning."
+  },
+  {
+    "id": "85",
+    "word": "because",
+    "rank": 85,
+    "translationFr": "parce que",
+    "example": "I stayed because it rained."
+  },
+  {
+    "id": "86",
+    "word": "day",
+    "rank": 86,
+    "translationFr": "jour",
+    "example": "Have a quiet day."
+  },
+  {
+    "id": "87",
+    "word": "use",
+    "rank": 87,
+    "translationFr": "utiliser",
+    "example": "Use the side door."
+  },
+  {
+    "id": "88",
+    "word": "no",
+    "rank": 88,
+    "translationFr": "non / aucun",
+    "example": "No noise, please."
+  },
+  {
+    "id": "89",
+    "word": "man",
+    "rank": 89,
+    "translationFr": "homme",
+    "example": "The man waved."
+  },
+  {
+    "id": "90",
+    "word": "find",
+    "rank": 90,
+    "translationFr": "trouver",
+    "example": "Find a quiet spot."
+  },
+  {
+    "id": "91",
+    "word": "here",
+    "rank": 91,
+    "translationFr": "ici",
+    "example": "Wait here a moment."
+  },
+  {
+    "id": "92",
+    "word": "thing",
+    "rank": 92,
+    "translationFr": "chose",
+    "example": "One more thing."
+  },
+  {
+    "id": "93",
+    "word": "give",
+    "rank": 93,
+    "translationFr": "donner",
+    "example": "Give me a chance."
+  },
+  {
+    "id": "94",
+    "word": "many",
+    "rank": 94,
+    "translationFr": "beaucoup de",
+    "example": "Many roads lead home."
+  },
+  {
+    "id": "95",
+    "word": "well",
+    "rank": 95,
+    "translationFr": "bien",
+    "example": "You did well."
+  },
+  {
+    "id": "96",
+    "word": "only",
+    "rank": 96,
+    "translationFr": "seulement",
+    "example": "Only one left."
+  },
+  {
+    "id": "97",
+    "word": "those",
+    "rank": 97,
+    "translationFr": "ceux / ces",
+    "example": "Those days were long."
+  },
+  {
+    "id": "98",
+    "word": "tell",
+    "rank": 98,
+    "translationFr": "dire / raconter",
+    "example": "Tell me the truth."
+  },
+  {
+    "id": "99",
+    "word": "very",
+    "rank": 99,
+    "translationFr": "très",
+    "example": "Very cold tonight."
+  },
+  {
+    "id": "100",
+    "word": "even",
+    "rank": 100,
+    "translationFr": "même",
+    "example": "Even now, I remember."
+  },
+  {
+    "id": "101",
+    "word": "back",
+    "rank": 101,
+    "translationFr": "retour / dos",
+    "example": "Come back soon."
+  },
+  {
+    "id": "102",
+    "word": "any",
+    "rank": 102,
+    "translationFr": "n’importe quel",
+    "example": "Any question is fine."
+  },
+  {
+    "id": "103",
+    "word": "good",
+    "rank": 103,
+    "translationFr": "bon",
+    "example": "A good start."
+  },
+  {
+    "id": "104",
+    "word": "woman",
+    "rank": 104,
+    "translationFr": "femme",
+    "example": "The woman nodded."
+  },
+  {
+    "id": "105",
+    "word": "through",
+    "rank": 105,
+    "translationFr": "à travers",
+    "example": "Walk through the park."
+  },
+  {
+    "id": "106",
+    "word": "us",
+    "rank": 106,
+    "translationFr": "nous",
+    "example": "Join us tonight."
+  },
+  {
+    "id": "107",
+    "word": "life",
+    "rank": 107,
+    "translationFr": "vie",
+    "example": "Life feels lighter."
+  },
+  {
+    "id": "108",
+    "word": "child",
+    "rank": 108,
+    "translationFr": "enfant",
+    "example": "The child laughed."
+  },
+  {
+    "id": "109",
+    "word": "work",
+    "rank": 109,
+    "translationFr": "travail / travailler",
+    "example": "Work starts at nine."
+  },
+  {
+    "id": "110",
+    "word": "down",
+    "rank": 110,
+    "translationFr": "en bas",
+    "example": "Sit down, please."
+  },
+  {
+    "id": "111",
+    "word": "may",
+    "rank": 111,
+    "translationFr": "pouvoir / mai",
+    "example": "May I enter?"
+  },
+  {
+    "id": "112",
+    "word": "after",
+    "rank": 112,
+    "translationFr": "après",
+    "example": "After lunch, we left."
+  },
+  {
+    "id": "113",
+    "word": "should",
+    "rank": 113,
+    "translationFr": "devoir (conseil)",
+    "example": "You should rest."
+  },
+  {
+    "id": "114",
+    "word": "call",
+    "rank": 114,
+    "translationFr": "appeler / appel",
+    "example": "Call me tomorrow."
+  },
+  {
+    "id": "115",
+    "word": "world",
+    "rank": 115,
+    "translationFr": "monde",
+    "example": "The world feels wide."
+  },
+  {
+    "id": "116",
+    "word": "over",
+    "rank": 116,
+    "translationFr": "au-dessus / terminé",
+    "example": "The storm is over."
+  },
+  {
+    "id": "117",
+    "word": "school",
+    "rank": 117,
+    "translationFr": "école",
+    "example": "School starts early."
+  },
+  {
+    "id": "118",
+    "word": "still",
+    "rank": 118,
+    "translationFr": "encore / immobile",
+    "example": "Still waiting outside."
+  },
+  {
+    "id": "119",
+    "word": "try",
+    "rank": 119,
+    "translationFr": "essayer",
+    "example": "Try again later."
+  },
+  {
+    "id": "120",
+    "word": "last",
+    "rank": 120,
+    "translationFr": "dernier",
+    "example": "Last night was quiet."
+  },
+  {
+    "id": "121",
+    "word": "ask",
+    "rank": 121,
+    "translationFr": "demander",
+    "example": "Ask a clear question."
+  },
+  {
+    "id": "122",
+    "word": "need",
+    "rank": 122,
+    "translationFr": "avoir besoin",
+    "example": "I need more light."
+  },
+  {
+    "id": "123",
+    "word": "too",
+    "rank": 123,
+    "translationFr": "aussi / trop",
+    "example": "I like it too."
+  },
+  {
+    "id": "124",
+    "word": "feel",
+    "rank": 124,
+    "translationFr": "sentir / ressentir",
+    "example": "I feel better now."
+  },
+  {
+    "id": "125",
+    "word": "three",
+    "rank": 125,
+    "translationFr": "trois",
+    "example": "Three small steps."
+  },
+  {
+    "id": "126",
+    "word": "state",
+    "rank": 126,
+    "translationFr": "état",
+    "example": "The state of the road."
+  },
+  {
+    "id": "127",
+    "word": "never",
+    "rank": 127,
+    "translationFr": "jamais",
+    "example": "Never give up hope."
+  },
+  {
+    "id": "128",
+    "word": "become",
+    "rank": 128,
+    "translationFr": "devenir",
+    "example": "Days become shorter."
+  },
+  {
+    "id": "129",
+    "word": "between",
+    "rank": 129,
+    "translationFr": "entre",
+    "example": "Between two doors."
+  },
+  {
+    "id": "130",
+    "word": "high",
+    "rank": 130,
+    "translationFr": "haut",
+    "example": "A high window."
+  },
+  {
+    "id": "131",
+    "word": "really",
+    "rank": 131,
+    "translationFr": "vraiment",
+    "example": "I really mean it."
+  },
+  {
+    "id": "132",
+    "word": "something",
+    "rank": 132,
+    "translationFr": "quelque chose",
+    "example": "Something feels off."
+  },
+  {
+    "id": "133",
+    "word": "most",
+    "rank": 133,
+    "translationFr": "la plupart / le plus",
+    "example": "Most people agree."
+  },
+  {
+    "id": "134",
+    "word": "another",
+    "rank": 134,
+    "translationFr": "un autre",
+    "example": "Try another path."
+  },
+  {
+    "id": "135",
+    "word": "much",
+    "rank": 135,
+    "translationFr": "beaucoup",
+    "example": "Too much noise."
+  },
+  {
+    "id": "136",
+    "word": "family",
+    "rank": 136,
+    "translationFr": "famille",
+    "example": "Family comes first."
+  },
+  {
+    "id": "137",
+    "word": "own",
+    "rank": 137,
+    "translationFr": "propre / posséder",
+    "example": "My own room."
+  },
+  {
+    "id": "138",
+    "word": "leave",
+    "rank": 138,
+    "translationFr": "partir / laisser",
+    "example": "Leave the light on."
+  },
+  {
+    "id": "139",
+    "word": "put",
+    "rank": 139,
+    "translationFr": "mettre",
+    "example": "Put it down gently."
+  },
+  {
+    "id": "140",
+    "word": "old",
+    "rank": 140,
+    "translationFr": "vieux / ancien",
+    "example": "An old bridge."
+  },
+  {
+    "id": "141",
+    "word": "while",
+    "rank": 141,
+    "translationFr": "pendant que",
+    "example": "Wait while I cook."
+  },
+  {
+    "id": "142",
+    "word": "mean",
+    "rank": 142,
+    "translationFr": "signifier / méchant",
+    "example": "What do you mean?"
+  },
+  {
+    "id": "143",
+    "word": "keep",
+    "rank": 143,
+    "translationFr": "garder",
+    "example": "Keep the change."
+  },
+  {
+    "id": "144",
+    "word": "student",
+    "rank": 144,
+    "translationFr": "étudiant",
+    "example": "The student listened."
+  },
+  {
+    "id": "145",
+    "word": "why",
+    "rank": 145,
+    "translationFr": "pourquoi",
+    "example": "Why so quiet?"
+  },
+  {
+    "id": "146",
+    "word": "let",
+    "rank": 146,
+    "translationFr": "laisser / permettre",
+    "example": "Let me help."
+  },
+  {
+    "id": "147",
+    "word": "great",
+    "rank": 147,
+    "translationFr": "grand / génial",
+    "example": "A great idea."
+  },
+  {
+    "id": "148",
+    "word": "same",
+    "rank": 148,
+    "translationFr": "même",
+    "example": "The same street."
+  },
+  {
+    "id": "149",
+    "word": "big",
+    "rank": 149,
+    "translationFr": "grand",
+    "example": "A big window."
+  },
+  {
+    "id": "150",
+    "word": "group",
+    "rank": 150,
+    "translationFr": "groupe",
+    "example": "A small group waited."
+  },
+  {
+    "id": "151",
+    "word": "begin",
+    "rank": 151,
+    "translationFr": "commencer",
+    "example": "Begin with this page."
+  },
+  {
+    "id": "152",
+    "word": "seem",
+    "rank": 152,
+    "translationFr": "sembler",
+    "example": "It seems quiet."
+  },
+  {
+    "id": "153",
+    "word": "country",
+    "rank": 153,
+    "translationFr": "pays / campagne",
+    "example": "A quiet country road."
+  },
+  {
+    "id": "154",
+    "word": "help",
+    "rank": 154,
+    "translationFr": "aider / aide",
+    "example": "Help is on the way."
+  },
+  {
+    "id": "155",
+    "word": "talk",
+    "rank": 155,
+    "translationFr": "parler",
+    "example": "Talk to me."
+  },
+  {
+    "id": "156",
+    "word": "where",
+    "rank": 156,
+    "translationFr": "où",
+    "example": "Where are you?"
+  },
+  {
+    "id": "157",
+    "word": "turn",
+    "rank": 157,
+    "translationFr": "tourner / tour",
+    "example": "Turn left here."
+  },
+  {
+    "id": "158",
+    "word": "problem",
+    "rank": 158,
+    "translationFr": "problème",
+    "example": "No problem at all."
+  },
+  {
+    "id": "159",
+    "word": "every",
+    "rank": 159,
+    "translationFr": "chaque",
+    "example": "Every morning I walk."
+  },
+  {
+    "id": "160",
+    "word": "start",
+    "rank": 160,
+    "translationFr": "commencer / début",
+    "example": "Start from the top."
+  },
+  {
+    "id": "161",
+    "word": "hand",
+    "rank": 161,
+    "translationFr": "main",
+    "example": "Raise your hand."
+  },
+  {
+    "id": "162",
+    "word": "might",
+    "rank": 162,
+    "translationFr": "pourrait",
+    "example": "It might rain."
+  },
+  {
+    "id": "163",
+    "word": "American",
+    "rank": 163,
+    "translationFr": "américain",
+    "example": "An American city."
+  },
+  {
+    "id": "164",
+    "word": "show",
+    "rank": 164,
+    "translationFr": "montrer / spectacle",
+    "example": "Show me the way."
+  },
+  {
+    "id": "165",
+    "word": "part",
+    "rank": 165,
+    "translationFr": "partie",
+    "example": "Part of the story."
+  },
+  {
+    "id": "166",
+    "word": "against",
+    "rank": 166,
+    "translationFr": "contre",
+    "example": "Against the wall."
+  },
+  {
+    "id": "167",
+    "word": "place",
+    "rank": 167,
+    "translationFr": "lieu / placer",
+    "example": "A quiet place."
+  },
+  {
+    "id": "168",
+    "word": "such",
+    "rank": 168,
+    "translationFr": "tel",
+    "example": "Such a long day."
+  },
+  {
+    "id": "169",
+    "word": "again",
+    "rank": 169,
+    "translationFr": "encore",
+    "example": "Try again tomorrow."
+  },
+  {
+    "id": "170",
+    "word": "few",
+    "rank": 170,
+    "translationFr": "peu de",
+    "example": "A few soft words."
+  },
+  {
+    "id": "171",
+    "word": "case",
+    "rank": 171,
+    "translationFr": "cas",
+    "example": "In that case, wait."
+  },
+  {
+    "id": "172",
+    "word": "week",
+    "rank": 172,
+    "translationFr": "semaine",
+    "example": "Next week is free."
+  },
+  {
+    "id": "173",
+    "word": "company",
+    "rank": 173,
+    "translationFr": "entreprise / compagnie",
+    "example": "The company grew."
+  },
+  {
+    "id": "174",
+    "word": "system",
+    "rank": 174,
+    "translationFr": "système",
+    "example": "The system failed."
+  },
+  {
+    "id": "175",
+    "word": "each",
+    "rank": 175,
+    "translationFr": "chaque",
+    "example": "Each person spoke."
+  },
+  {
+    "id": "176",
+    "word": "right",
+    "rank": 176,
+    "translationFr": "droit / correct / droite",
+    "example": "Turn right now."
+  },
+  {
+    "id": "177",
+    "word": "program",
+    "rank": 177,
+    "translationFr": "programme",
+    "example": "A short program."
+  },
+  {
+    "id": "178",
+    "word": "hear",
+    "rank": 178,
+    "translationFr": "entendre",
+    "example": "Did you hear that?"
+  },
+  {
+    "id": "179",
+    "word": "question",
+    "rank": 179,
+    "translationFr": "question",
+    "example": "A fair question."
+  },
+  {
+    "id": "180",
+    "word": "during",
+    "rank": 180,
+    "translationFr": "pendant",
+    "example": "During the night."
+  },
+  {
+    "id": "181",
+    "word": "play",
+    "rank": 181,
+    "translationFr": "jouer",
+    "example": "Children play outside."
+  },
+  {
+    "id": "182",
+    "word": "government",
+    "rank": 182,
+    "translationFr": "gouvernement",
+    "example": "The government met."
+  },
+  {
+    "id": "183",
+    "word": "run",
+    "rank": 183,
+    "translationFr": "courir / gérer",
+    "example": "Run toward the door."
+  },
+  {
+    "id": "184",
+    "word": "small",
+    "rank": 184,
+    "translationFr": "petit",
+    "example": "A small kitchen."
+  },
+  {
+    "id": "185",
+    "word": "number",
+    "rank": 185,
+    "translationFr": "nombre / numéro",
+    "example": "A large number."
+  },
+  {
+    "id": "186",
+    "word": "off",
+    "rank": 186,
+    "translationFr": "éteint / hors de",
+    "example": "Turn the light off."
+  },
+  {
+    "id": "187",
+    "word": "always",
+    "rank": 187,
+    "translationFr": "toujours",
+    "example": "I always walk home."
+  },
+  {
+    "id": "188",
+    "word": "move",
+    "rank": 188,
+    "translationFr": "bouger / déménager",
+    "example": "Move a bit closer."
+  },
+  {
+    "id": "189",
+    "word": "night",
+    "rank": 189,
+    "translationFr": "nuit",
+    "example": "A quiet night."
+  },
+  {
+    "id": "190",
+    "word": "live",
+    "rank": 190,
+    "translationFr": "vivre",
+    "example": "I live nearby."
+  },
+  {
+    "id": "191",
+    "word": "Mr",
+    "rank": 191,
+    "translationFr": "M.",
+    "example": "Mr Smith arrived."
+  },
+  {
+    "id": "192",
+    "word": "point",
+    "rank": 192,
+    "translationFr": "point / pointer",
+    "example": "That is the point."
+  },
+  {
+    "id": "193",
+    "word": "believe",
+    "rank": 193,
+    "translationFr": "croire",
+    "example": "I believe you."
+  },
+  {
+    "id": "194",
+    "word": "hold",
+    "rank": 194,
+    "translationFr": "tenir",
+    "example": "Hold my hand."
+  },
+  {
+    "id": "195",
+    "word": "today",
+    "rank": 195,
+    "translationFr": "aujourd’hui",
+    "example": "Today feels lighter."
+  },
+  {
+    "id": "196",
+    "word": "bring",
+    "rank": 196,
+    "translationFr": "apporter",
+    "example": "Bring your coat."
+  },
+  {
+    "id": "197",
+    "word": "happen",
+    "rank": 197,
+    "translationFr": "arriver (événement)",
+    "example": "What happened next?"
+  },
+  {
+    "id": "198",
+    "word": "next",
+    "rank": 198,
+    "translationFr": "suivant",
+    "example": "Next time, wait."
+  },
+  {
+    "id": "199",
+    "word": "without",
+    "rank": 199,
+    "translationFr": "sans",
+    "example": "Without a map."
+  },
+  {
+    "id": "200",
+    "word": "before",
+    "rank": 200,
+    "translationFr": "avant",
+    "example": "Before sunrise."
+  },
+  {
+    "id": "201",
+    "word": "large",
+    "rank": 201,
+    "translationFr": "grand",
+    "example": "A large room."
+  },
+  {
+    "id": "202",
+    "word": "million",
+    "rank": 202,
+    "translationFr": "million",
+    "example": "A million stars."
+  },
+  {
+    "id": "203",
+    "word": "must",
+    "rank": 203,
+    "translationFr": "devoir",
+    "example": "You must leave."
+  },
+  {
+    "id": "204",
+    "word": "home",
+    "rank": 204,
+    "translationFr": "maison / chez soi",
+    "example": "I am going home."
+  },
+  {
+    "id": "205",
+    "word": "under",
+    "rank": 205,
+    "translationFr": "sous",
+    "example": "Under the bridge."
+  },
+  {
+    "id": "206",
+    "word": "water",
+    "rank": 206,
+    "translationFr": "eau",
+    "example": "Cold water helps."
+  },
+  {
+    "id": "207",
+    "word": "room",
+    "rank": 207,
+    "translationFr": "pièce / espace",
+    "example": "A bright room."
+  },
+  {
+    "id": "208",
+    "word": "write",
+    "rank": 208,
+    "translationFr": "écrire",
+    "example": "Write it down."
+  },
+  {
+    "id": "209",
+    "word": "mother",
+    "rank": 209,
+    "translationFr": "mère",
+    "example": "Mother called early."
+  },
+  {
+    "id": "210",
+    "word": "area",
+    "rank": 210,
+    "translationFr": "zone / région",
+    "example": "A quiet area."
+  },
+  {
+    "id": "211",
+    "word": "national",
+    "rank": 211,
+    "translationFr": "national",
+    "example": "A national park."
+  },
+  {
+    "id": "212",
+    "word": "money",
+    "rank": 212,
+    "translationFr": "argent",
+    "example": "Save your money."
+  },
+  {
+    "id": "213",
+    "word": "story",
+    "rank": 213,
+    "translationFr": "histoire",
+    "example": "Tell a short story."
+  },
+  {
+    "id": "214",
+    "word": "young",
+    "rank": 214,
+    "translationFr": "jeune",
+    "example": "A young tree."
+  },
+  {
+    "id": "215",
+    "word": "fact",
+    "rank": 215,
+    "translationFr": "fait",
+    "example": "A simple fact."
+  },
+  {
+    "id": "216",
+    "word": "month",
+    "rank": 216,
+    "translationFr": "mois",
+    "example": "This month is cold."
+  },
+  {
+    "id": "217",
+    "word": "different",
+    "rank": 217,
+    "translationFr": "différent",
+    "example": "A different path."
+  },
+  {
+    "id": "218",
+    "word": "lot",
+    "rank": 218,
+    "translationFr": "beaucoup / lot",
+    "example": "A lot of rain."
+  },
+  {
+    "id": "219",
+    "word": "study",
+    "rank": 219,
+    "translationFr": "étudier / étude",
+    "example": "Study this page."
+  },
+  {
+    "id": "220",
+    "word": "book",
+    "rank": 220,
+    "translationFr": "livre",
+    "example": "Open the book."
+  },
+  {
+    "id": "221",
+    "word": "eye",
+    "rank": 221,
+    "translationFr": "œil",
+    "example": "Close your eyes."
+  },
+  {
+    "id": "222",
+    "word": "job",
+    "rank": 222,
+    "translationFr": "emploi / travail",
+    "example": "A hard job."
+  },
+  {
+    "id": "223",
+    "word": "word",
+    "rank": 223,
+    "translationFr": "mot",
+    "example": "One careful word."
+  },
+  {
+    "id": "224",
+    "word": "though",
+    "rank": 224,
+    "translationFr": "bien que",
+    "example": "Though tired, she smiled."
+  },
+  {
+    "id": "225",
+    "word": "business",
+    "rank": 225,
+    "translationFr": "affaires",
+    "example": "Business is slow."
+  },
+  {
+    "id": "226",
+    "word": "issue",
+    "rank": 226,
+    "translationFr": "problème / numéro",
+    "example": "A serious issue."
+  },
+  {
+    "id": "227",
+    "word": "side",
+    "rank": 227,
+    "translationFr": "côté",
+    "example": "The left side."
+  },
+  {
+    "id": "228",
+    "word": "kind",
+    "rank": 228,
+    "translationFr": "genre / gentil",
+    "example": "A kind reply."
+  },
+  {
+    "id": "229",
+    "word": "four",
+    "rank": 229,
+    "translationFr": "quatre",
+    "example": "Four small chairs."
+  },
+  {
+    "id": "230",
+    "word": "head",
+    "rank": 230,
+    "translationFr": "tête",
+    "example": "Shake your head."
+  },
+  {
+    "id": "231",
+    "word": "far",
+    "rank": 231,
+    "translationFr": "loin",
+    "example": "Not far from here."
+  },
+  {
+    "id": "232",
+    "word": "black",
+    "rank": 232,
+    "translationFr": "noir",
+    "example": "A black coat."
+  },
+  {
+    "id": "233",
+    "word": "long",
+    "rank": 233,
+    "translationFr": "long",
+    "example": "A long road."
+  },
+  {
+    "id": "234",
+    "word": "both",
+    "rank": 234,
+    "translationFr": "tous les deux",
+    "example": "Both doors opened."
+  },
+  {
+    "id": "235",
+    "word": "little",
+    "rank": 235,
+    "translationFr": "petit / un peu",
+    "example": "A little rain."
+  },
+  {
+    "id": "236",
+    "word": "house",
+    "rank": 236,
+    "translationFr": "maison",
+    "example": "A warm house."
+  },
+  {
+    "id": "237",
+    "word": "yes",
+    "rank": 237,
+    "translationFr": "oui",
+    "example": "Yes, I agree."
+  },
+  {
+    "id": "238",
+    "word": "since",
+    "rank": 238,
+    "translationFr": "depuis / puisque",
+    "example": "Since morning, quiet."
+  },
+  {
+    "id": "239",
+    "word": "provide",
+    "rank": 239,
+    "translationFr": "fournir",
+    "example": "Provide a clear answer."
+  },
+  {
+    "id": "240",
+    "word": "service",
+    "rank": 240,
+    "translationFr": "service",
+    "example": "Fast service helped."
+  },
+  {
+    "id": "241",
+    "word": "around",
+    "rank": 241,
+    "translationFr": "autour",
+    "example": "Look around carefully."
+  },
+  {
+    "id": "242",
+    "word": "friend",
+    "rank": 242,
+    "translationFr": "ami",
+    "example": "A close friend."
+  },
+  {
+    "id": "243",
+    "word": "important",
+    "rank": 243,
+    "translationFr": "important",
+    "example": "An important note."
+  },
+  {
+    "id": "244",
+    "word": "father",
+    "rank": 244,
+    "translationFr": "père",
+    "example": "Father cooked dinner."
+  },
+  {
+    "id": "245",
+    "word": "sit",
+    "rank": 245,
+    "translationFr": "s’asseoir",
+    "example": "Sit by the window."
+  },
+  {
+    "id": "246",
+    "word": "away",
+    "rank": 246,
+    "translationFr": "loin / parti",
+    "example": "Walk away slowly."
+  },
+  {
+    "id": "247",
+    "word": "until",
+    "rank": 247,
+    "translationFr": "jusqu’à",
+    "example": "Wait until noon."
+  },
+  {
+    "id": "248",
+    "word": "power",
+    "rank": 248,
+    "translationFr": "pouvoir / énergie",
+    "example": "Solar power helps."
+  },
+  {
+    "id": "249",
+    "word": "hour",
+    "rank": 249,
+    "translationFr": "heure",
+    "example": "One quiet hour."
+  },
+  {
+    "id": "250",
+    "word": "game",
+    "rank": 250,
+    "translationFr": "jeu",
+    "example": "A fair game."
+  },
+  {
+    "id": "251",
+    "word": "often",
+    "rank": 251,
+    "translationFr": "souvent",
+    "example": "I often walk alone."
+  },
+  {
+    "id": "252",
+    "word": "yet",
+    "rank": 252,
+    "translationFr": "encore / pourtant",
+    "example": "Not yet ready."
+  },
+  {
+    "id": "253",
+    "word": "line",
+    "rank": 253,
+    "translationFr": "ligne",
+    "example": "Stand in line."
+  },
+  {
+    "id": "254",
+    "word": "political",
+    "rank": 254,
+    "translationFr": "politique",
+    "example": "A political choice."
+  },
+  {
+    "id": "255",
+    "word": "end",
+    "rank": 255,
+    "translationFr": "fin / finir",
+    "example": "The end is near."
+  },
+  {
+    "id": "256",
+    "word": "among",
+    "rank": 256,
+    "translationFr": "parmi",
+    "example": "Among friends."
+  },
+  {
+    "id": "257",
+    "word": "ever",
+    "rank": 257,
+    "translationFr": "jamais / toujours",
+    "example": "Have you ever tried?"
+  },
+  {
+    "id": "258",
+    "word": "stand",
+    "rank": 258,
+    "translationFr": "se tenir debout",
+    "example": "Stand still."
+  },
+  {
+    "id": "259",
+    "word": "bad",
+    "rank": 259,
+    "translationFr": "mauvais",
+    "example": "A bad storm."
+  },
+  {
+    "id": "260",
+    "word": "lose",
+    "rank": 260,
+    "translationFr": "perdre",
+    "example": "Do not lose hope."
+  },
+  {
+    "id": "261",
+    "word": "however",
+    "rank": 261,
+    "translationFr": "cependant",
+    "example": "However, we stayed."
+  },
+  {
+    "id": "262",
+    "word": "member",
+    "rank": 262,
+    "translationFr": "membre",
+    "example": "A team member."
+  },
+  {
+    "id": "263",
+    "word": "pay",
+    "rank": 263,
+    "translationFr": "payer",
+    "example": "Pay the bill."
+  },
+  {
+    "id": "264",
+    "word": "law",
+    "rank": 264,
+    "translationFr": "loi",
+    "example": "Follow the law."
+  },
+  {
+    "id": "265",
+    "word": "meet",
+    "rank": 265,
+    "translationFr": "rencontrer",
+    "example": "Meet me outside."
+  },
+  {
+    "id": "266",
+    "word": "car",
+    "rank": 266,
+    "translationFr": "voiture",
+    "example": "The car stopped."
+  },
+  {
+    "id": "267",
+    "word": "city",
+    "rank": 267,
+    "translationFr": "ville",
+    "example": "A busy city."
+  },
+  {
+    "id": "268",
+    "word": "almost",
+    "rank": 268,
+    "translationFr": "presque",
+    "example": "Almost finished."
+  },
+  {
+    "id": "269",
+    "word": "include",
+    "rank": 269,
+    "translationFr": "inclure",
+    "example": "Include your name."
+  },
+  {
+    "id": "270",
+    "word": "continue",
+    "rank": 270,
+    "translationFr": "continuer",
+    "example": "Continue walking."
+  },
+  {
+    "id": "271",
+    "word": "set",
+    "rank": 271,
+    "translationFr": "ensemble / placer",
+    "example": "Set the table."
+  },
+  {
+    "id": "272",
+    "word": "later",
+    "rank": 272,
+    "translationFr": "plus tard",
+    "example": "See you later."
+  },
+  {
+    "id": "273",
+    "word": "community",
+    "rank": 273,
+    "translationFr": "communauté",
+    "example": "A small community."
+  },
+  {
+    "id": "274",
+    "word": "name",
+    "rank": 274,
+    "translationFr": "nom",
+    "example": "Write your name."
+  },
+  {
+    "id": "275",
+    "word": "five",
+    "rank": 275,
+    "translationFr": "cinq",
+    "example": "Five quiet minutes."
+  },
+  {
+    "id": "276",
+    "word": "once",
+    "rank": 276,
+    "translationFr": "une fois",
+    "example": "Once upon a morning."
+  },
+  {
+    "id": "277",
+    "word": "white",
+    "rank": 277,
+    "translationFr": "blanc",
+    "example": "White snow fell."
+  },
+  {
+    "id": "278",
+    "word": "least",
+    "rank": 278,
+    "translationFr": "le moins",
+    "example": "At least try."
+  },
+  {
+    "id": "279",
+    "word": "president",
+    "rank": 279,
+    "translationFr": "président",
+    "example": "The president spoke."
+  },
+  {
+    "id": "280",
+    "word": "learn",
+    "rank": 280,
+    "translationFr": "apprendre",
+    "example": "Learn one word."
+  },
+  {
+    "id": "281",
+    "word": "real",
+    "rank": 281,
+    "translationFr": "réel",
+    "example": "A real chance."
+  },
+  {
+    "id": "282",
+    "word": "change",
+    "rank": 282,
+    "translationFr": "changer / changement",
+    "example": "Change the plan."
+  },
+  {
+    "id": "283",
+    "word": "team",
+    "rank": 283,
+    "translationFr": "équipe",
+    "example": "Our team won."
+  },
+  {
+    "id": "284",
+    "word": "minute",
+    "rank": 284,
+    "translationFr": "minute",
+    "example": "Wait a minute."
+  },
+  {
+    "id": "285",
+    "word": "best",
+    "rank": 285,
+    "translationFr": "meilleur",
+    "example": "Best of luck."
+  },
+  {
+    "id": "286",
+    "word": "several",
+    "rank": 286,
+    "translationFr": "plusieurs",
+    "example": "Several soft steps."
+  },
+  {
+    "id": "287",
+    "word": "idea",
+    "rank": 287,
+    "translationFr": "idée",
+    "example": "A bright idea."
+  },
+  {
+    "id": "288",
+    "word": "kid",
+    "rank": 288,
+    "translationFr": "gamin / enfant",
+    "example": "The kid smiled."
+  },
+  {
+    "id": "289",
+    "word": "body",
+    "rank": 289,
+    "translationFr": "corps",
+    "example": "Rest your body."
+  },
+  {
+    "id": "290",
+    "word": "information",
+    "rank": 290,
+    "translationFr": "information",
+    "example": "Clear information helps."
+  },
+  {
+    "id": "291",
+    "word": "nothing",
+    "rank": 291,
+    "translationFr": "rien",
+    "example": "Nothing to fear."
+  },
+  {
+    "id": "292",
+    "word": "ago",
+    "rank": 292,
+    "translationFr": "il y a",
+    "example": "Years ago, I left."
+  },
+  {
+    "id": "293",
+    "word": "lead",
+    "rank": 293,
+    "translationFr": "mener / plomb",
+    "example": "Lead the way."
+  },
+  {
+    "id": "294",
+    "word": "social",
+    "rank": 294,
+    "translationFr": "social",
+    "example": "A social habit."
+  },
+  {
+    "id": "295",
+    "word": "understand",
+    "rank": 295,
+    "translationFr": "comprendre",
+    "example": "I understand now."
+  },
+  {
+    "id": "296",
+    "word": "whether",
+    "rank": 296,
+    "translationFr": "si (alternative)",
+    "example": "Whether rain or sun."
+  },
+  {
+    "id": "297",
+    "word": "watch",
+    "rank": 297,
+    "translationFr": "regarder / montre",
+    "example": "Watch the road."
+  },
+  {
+    "id": "298",
+    "word": "follow",
+    "rank": 298,
+    "translationFr": "suivre",
+    "example": "Follow the path."
+  },
+  {
+    "id": "299",
+    "word": "parent",
+    "rank": 299,
+    "translationFr": "parent",
+    "example": "A patient parent."
+  },
+  {
+    "id": "300",
+    "word": "stop",
+    "rank": 300,
+    "translationFr": "arrêter",
+    "example": "Stop right there."
+  },
+  {
+    "id": "301",
+    "word": "face",
+    "rank": 301,
+    "translationFr": "visage / faire face",
+    "example": "Face the truth."
+  },
+  {
+    "id": "302",
+    "word": "anything",
+    "rank": 302,
+    "translationFr": "n’importe quoi",
+    "example": "Anything is fine."
+  },
+  {
+    "id": "303",
+    "word": "create",
+    "rank": 303,
+    "translationFr": "créer",
+    "example": "Create a list."
+  },
+  {
+    "id": "304",
+    "word": "public",
+    "rank": 304,
+    "translationFr": "public",
+    "example": "A public park."
+  },
+  {
+    "id": "305",
+    "word": "already",
+    "rank": 305,
+    "translationFr": "déjà",
+    "example": "Already done."
+  },
+  {
+    "id": "306",
+    "word": "speak",
+    "rank": 306,
+    "translationFr": "parler",
+    "example": "Speak slowly."
+  },
+  {
+    "id": "307",
+    "word": "others",
+    "rank": 307,
+    "translationFr": "les autres",
+    "example": "Help the others."
+  },
+  {
+    "id": "308",
+    "word": "read",
+    "rank": 308,
+    "translationFr": "lire",
+    "example": "Read this page."
+  },
+  {
+    "id": "309",
+    "word": "level",
+    "rank": 309,
+    "translationFr": "niveau",
+    "example": "A higher level."
+  },
+  {
+    "id": "310",
+    "word": "allow",
+    "rank": 310,
+    "translationFr": "permettre",
+    "example": "Allow more time."
+  },
+  {
+    "id": "311",
+    "word": "add",
+    "rank": 311,
+    "translationFr": "ajouter",
+    "example": "Add a note."
+  },
+  {
+    "id": "312",
+    "word": "office",
+    "rank": 312,
+    "translationFr": "bureau",
+    "example": "The office is quiet."
+  },
+  {
+    "id": "313",
+    "word": "spend",
+    "rank": 313,
+    "translationFr": "dépenser / passer",
+    "example": "Spend time wisely."
+  },
+  {
+    "id": "314",
+    "word": "door",
+    "rank": 314,
+    "translationFr": "porte",
+    "example": "Close the door."
+  },
+  {
+    "id": "315",
+    "word": "health",
+    "rank": 315,
+    "translationFr": "santé",
+    "example": "Health comes first."
+  },
+  {
+    "id": "316",
+    "word": "person",
+    "rank": 316,
+    "translationFr": "personne",
+    "example": "One person waited."
+  },
+  {
+    "id": "317",
+    "word": "art",
+    "rank": 317,
+    "translationFr": "art",
+    "example": "Art can heal."
+  },
+  {
+    "id": "318",
+    "word": "sure",
+    "rank": 318,
+    "translationFr": "sûr",
+    "example": "Are you sure?"
+  },
+  {
+    "id": "319",
+    "word": "war",
+    "rank": 319,
+    "translationFr": "guerre",
+    "example": "War changes everything."
+  },
+  {
+    "id": "320",
+    "word": "history",
+    "rank": 320,
+    "translationFr": "histoire",
+    "example": "History repeats."
+  },
+  {
+    "id": "321",
+    "word": "party",
+    "rank": 321,
+    "translationFr": "fête / parti",
+    "example": "A quiet party."
+  },
+  {
+    "id": "322",
+    "word": "within",
+    "rank": 322,
+    "translationFr": "à l’intérieur de",
+    "example": "Within an hour."
+  },
+  {
+    "id": "323",
+    "word": "grow",
+    "rank": 323,
+    "translationFr": "grandir / pousser",
+    "example": "Trees grow slowly."
+  },
+  {
+    "id": "324",
+    "word": "result",
+    "rank": 324,
+    "translationFr": "résultat",
+    "example": "A clear result."
+  },
+  {
+    "id": "325",
+    "word": "open",
+    "rank": 325,
+    "translationFr": "ouvrir / ouvert",
+    "example": "Open the window."
+  },
+  {
+    "id": "326",
+    "word": "morning",
+    "rank": 326,
+    "translationFr": "matin",
+    "example": "Quiet morning light."
+  },
+  {
+    "id": "327",
+    "word": "walk",
+    "rank": 327,
+    "translationFr": "marcher / promenade",
+    "example": "Walk with me."
+  },
+  {
+    "id": "328",
+    "word": "reason",
+    "rank": 328,
+    "translationFr": "raison",
+    "example": "A fair reason."
+  },
+  {
+    "id": "329",
+    "word": "low",
+    "rank": 329,
+    "translationFr": "bas",
+    "example": "A low voice."
+  },
+  {
+    "id": "330",
+    "word": "win",
+    "rank": 330,
+    "translationFr": "gagner",
+    "example": "Win the match."
+  },
+  {
+    "id": "331",
+    "word": "research",
+    "rank": 331,
+    "translationFr": "recherche",
+    "example": "Research takes time."
+  },
+  {
+    "id": "332",
+    "word": "girl",
+    "rank": 332,
+    "translationFr": "fille",
+    "example": "The girl waved."
+  },
+  {
+    "id": "333",
+    "word": "guy",
+    "rank": 333,
+    "translationFr": "gars",
+    "example": "That guy left."
+  },
+  {
+    "id": "334",
+    "word": "early",
+    "rank": 334,
+    "translationFr": "tôt",
+    "example": "Wake up early."
+  },
+  {
+    "id": "335",
+    "word": "food",
+    "rank": 335,
+    "translationFr": "nourriture",
+    "example": "Fresh food helps."
+  },
+  {
+    "id": "336",
+    "word": "moment",
+    "rank": 336,
+    "translationFr": "moment",
+    "example": "A quiet moment."
+  },
+  {
+    "id": "337",
+    "word": "himself",
+    "rank": 337,
+    "translationFr": "lui-même",
+    "example": "He cooked himself."
+  },
+  {
+    "id": "338",
+    "word": "air",
+    "rank": 338,
+    "translationFr": "air",
+    "example": "Fresh air helps."
+  },
+  {
+    "id": "339",
+    "word": "teacher",
+    "rank": 339,
+    "translationFr": "enseignant",
+    "example": "The teacher smiled."
+  },
+  {
+    "id": "340",
+    "word": "force",
+    "rank": 340,
+    "translationFr": "force / forcer",
+    "example": "A strong force."
+  },
+  {
+    "id": "341",
+    "word": "offer",
+    "rank": 341,
+    "translationFr": "offrir / offre",
+    "example": "Offer some help."
+  },
+  {
+    "id": "342",
+    "word": "enough",
+    "rank": 342,
+    "translationFr": "assez",
+    "example": "Enough for today."
+  },
+  {
+    "id": "343",
+    "word": "education",
+    "rank": 343,
+    "translationFr": "éducation",
+    "example": "Education matters."
+  },
+  {
+    "id": "344",
+    "word": "across",
+    "rank": 344,
+    "translationFr": "à travers",
+    "example": "Across the river."
+  },
+  {
+    "id": "345",
+    "word": "although",
+    "rank": 345,
+    "translationFr": "bien que",
+    "example": "Although tired, I stayed."
+  },
+  {
+    "id": "346",
+    "word": "remember",
+    "rank": 346,
+    "translationFr": "se souvenir",
+    "example": "Remember this word."
+  },
+  {
+    "id": "347",
+    "word": "foot",
+    "rank": 347,
+    "translationFr": "pied",
+    "example": "One foot forward."
+  },
+  {
+    "id": "348",
+    "word": "second",
+    "rank": 348,
+    "translationFr": "second / seconde",
+    "example": "Wait a second."
+  },
+  {
+    "id": "349",
+    "word": "boy",
+    "rank": 349,
+    "translationFr": "garçon",
+    "example": "The boy ran."
+  },
+  {
+    "id": "350",
+    "word": "maybe",
+    "rank": 350,
+    "translationFr": "peut-être",
+    "example": "Maybe tomorrow."
+  },
+  {
+    "id": "351",
+    "word": "toward",
+    "rank": 351,
+    "translationFr": "vers",
+    "example": "Walk toward light."
+  },
+  {
+    "id": "352",
+    "word": "able",
+    "rank": 352,
+    "translationFr": "capable",
+    "example": "Able to learn."
+  },
+  {
+    "id": "353",
+    "word": "age",
+    "rank": 353,
+    "translationFr": "âge",
+    "example": "Age brings calm."
+  },
+  {
+    "id": "354",
+    "word": "policy",
+    "rank": 354,
+    "translationFr": "politique (ligne)",
+    "example": "A new policy."
+  },
+  {
+    "id": "355",
+    "word": "everything",
+    "rank": 355,
+    "translationFr": "tout",
+    "example": "Everything is fine."
+  },
+  {
+    "id": "356",
+    "word": "love",
+    "rank": 356,
+    "translationFr": "aimer / amour",
+    "example": "Love your work."
+  },
+  {
+    "id": "357",
+    "word": "process",
+    "rank": 357,
+    "translationFr": "processus",
+    "example": "A slow process."
+  },
+  {
+    "id": "358",
+    "word": "music",
+    "rank": 358,
+    "translationFr": "musique",
+    "example": "Soft music played."
+  },
+  {
+    "id": "359",
+    "word": "including",
+    "rank": 359,
+    "translationFr": "y compris",
+    "example": "Including you."
+  },
+  {
+    "id": "360",
+    "word": "consider",
+    "rank": 360,
+    "translationFr": "considérer",
+    "example": "Consider this option."
+  },
+  {
+    "id": "361",
+    "word": "appear",
+    "rank": 361,
+    "translationFr": "apparaître",
+    "example": "Stars appear at night."
+  },
+  {
+    "id": "362",
+    "word": "actually",
+    "rank": 362,
+    "translationFr": "en fait",
+    "example": "Actually, I agree."
+  },
+  {
+    "id": "363",
+    "word": "buy",
+    "rank": 363,
+    "translationFr": "acheter",
+    "example": "Buy fresh bread."
+  },
+  {
+    "id": "364",
+    "word": "probably",
+    "rank": 364,
+    "translationFr": "probablement",
+    "example": "Probably later."
+  },
+  {
+    "id": "365",
+    "word": "human",
+    "rank": 365,
+    "translationFr": "humain",
+    "example": "A human voice."
+  },
+  {
+    "id": "366",
+    "word": "wait",
+    "rank": 366,
+    "translationFr": "attendre",
+    "example": "Wait for me."
+  },
+  {
+    "id": "367",
+    "word": "serve",
+    "rank": 367,
+    "translationFr": "servir",
+    "example": "Serve the tea."
+  },
+  {
+    "id": "368",
+    "word": "market",
+    "rank": 368,
+    "translationFr": "marché",
+    "example": "A busy market."
+  },
+  {
+    "id": "369",
+    "word": "die",
+    "rank": 369,
+    "translationFr": "mourir",
+    "example": "Flowers die in frost."
+  },
+  {
+    "id": "370",
+    "word": "send",
+    "rank": 370,
+    "translationFr": "envoyer",
+    "example": "Send a message."
+  },
+  {
+    "id": "371",
+    "word": "expect",
+    "rank": 371,
+    "translationFr": "s’attendre à",
+    "example": "Expect rain tonight."
+  },
+  {
+    "id": "372",
+    "word": "sense",
+    "rank": 372,
+    "translationFr": "sens / sentir",
+    "example": "That makes sense."
+  },
+  {
+    "id": "373",
+    "word": "build",
+    "rank": 373,
+    "translationFr": "construire",
+    "example": "Build a bridge."
+  },
+  {
+    "id": "374",
+    "word": "stay",
+    "rank": 374,
+    "translationFr": "rester",
+    "example": "Stay a while."
+  },
+  {
+    "id": "375",
+    "word": "fall",
+    "rank": 375,
+    "translationFr": "tomber / automne",
+    "example": "Leaves fall softly."
+  },
+  {
+    "id": "376",
+    "word": "oh",
+    "rank": 376,
+    "translationFr": "oh",
+    "example": "Oh, I see."
+  },
+  {
+    "id": "377",
+    "word": "nation",
+    "rank": 377,
+    "translationFr": "nation",
+    "example": "A young nation."
+  },
+  {
+    "id": "378",
+    "word": "plan",
+    "rank": 378,
+    "translationFr": "plan / planifier",
+    "example": "Plan your day."
+  },
+  {
+    "id": "379",
+    "word": "cut",
+    "rank": 379,
+    "translationFr": "couper",
+    "example": "Cut the paper."
+  },
+  {
+    "id": "380",
+    "word": "college",
+    "rank": 380,
+    "translationFr": "université / collège",
+    "example": "College starts soon."
+  },
+  {
+    "id": "381",
+    "word": "interest",
+    "rank": 381,
+    "translationFr": "intérêt",
+    "example": "A shared interest."
+  },
+  {
+    "id": "382",
+    "word": "death",
+    "rank": 382,
+    "translationFr": "mort",
+    "example": "Death is quiet."
+  },
+  {
+    "id": "383",
+    "word": "course",
+    "rank": 383,
+    "translationFr": "cours / bien sûr",
+    "example": "Of course I will."
+  },
+  {
+    "id": "384",
+    "word": "someone",
+    "rank": 384,
+    "translationFr": "quelqu’un",
+    "example": "Someone is waiting."
+  },
+  {
+    "id": "385",
+    "word": "experience",
+    "rank": 385,
+    "translationFr": "expérience",
+    "example": "A new experience."
+  },
+  {
+    "id": "386",
+    "word": "behind",
+    "rank": 386,
+    "translationFr": "derrière",
+    "example": "Behind the door."
+  },
+  {
+    "id": "387",
+    "word": "reach",
+    "rank": 387,
+    "translationFr": "atteindre",
+    "example": "Reach the top."
+  },
+  {
+    "id": "388",
+    "word": "local",
+    "rank": 388,
+    "translationFr": "local",
+    "example": "A local shop."
+  },
+  {
+    "id": "389",
+    "word": "kill",
+    "rank": 389,
+    "translationFr": "tuer",
+    "example": "Do not kill hope."
+  },
+  {
+    "id": "390",
+    "word": "six",
+    "rank": 390,
+    "translationFr": "six",
+    "example": "Six quiet hours."
+  },
+  {
+    "id": "391",
+    "word": "remain",
+    "rank": 391,
+    "translationFr": "rester",
+    "example": "Remain calm."
+  },
+  {
+    "id": "392",
+    "word": "effect",
+    "rank": 392,
+    "translationFr": "effet",
+    "example": "A strong effect."
+  },
+  {
+    "id": "393",
+    "word": "yeah",
+    "rank": 393,
+    "translationFr": "ouais",
+    "example": "Yeah, that works."
+  },
+  {
+    "id": "394",
+    "word": "suggest",
+    "rank": 394,
+    "translationFr": "suggérer",
+    "example": "Suggest a plan."
+  },
+  {
+    "id": "395",
+    "word": "class",
+    "rank": 395,
+    "translationFr": "classe",
+    "example": "Class starts soon."
+  },
+  {
+    "id": "396",
+    "word": "control",
+    "rank": 396,
+    "translationFr": "contrôle / contrôler",
+    "example": "Keep control."
+  },
+  {
+    "id": "397",
+    "word": "raise",
+    "rank": 397,
+    "translationFr": "lever / élever",
+    "example": "Raise your hand."
+  },
+  {
+    "id": "398",
+    "word": "care",
+    "rank": 398,
+    "translationFr": "soin / se soucier",
+    "example": "I care about you."
+  },
+  {
+    "id": "399",
+    "word": "perhaps",
+    "rank": 399,
+    "translationFr": "peut-être",
+    "example": "Perhaps later."
+  },
+  {
+    "id": "400",
+    "word": "late",
+    "rank": 400,
+    "translationFr": "tard / en retard",
+    "example": "Too late tonight."
+  },
+  {
+    "id": "401",
+    "word": "hard",
+    "rank": 401,
+    "translationFr": "dur / difficile",
+    "example": "Hard work pays."
+  },
+  {
+    "id": "402",
+    "word": "field",
+    "rank": 402,
+    "translationFr": "champ / domaine",
+    "example": "A green field."
+  },
+  {
+    "id": "403",
+    "word": "else",
+    "rank": 403,
+    "translationFr": "autre",
+    "example": "Anything else?"
+  },
+  {
+    "id": "404",
+    "word": "pass",
+    "rank": 404,
+    "translationFr": "passer",
+    "example": "Pass the salt."
+  },
+  {
+    "id": "405",
+    "word": "former",
+    "rank": 405,
+    "translationFr": "ancien",
+    "example": "A former teacher."
+  },
+  {
+    "id": "406",
+    "word": "sell",
+    "rank": 406,
+    "translationFr": "vendre",
+    "example": "Sell the bike."
+  },
+  {
+    "id": "407",
+    "word": "major",
+    "rank": 407,
+    "translationFr": "majeur / principal",
+    "example": "A major change."
+  },
+  {
+    "id": "408",
+    "word": "sometimes",
+    "rank": 408,
+    "translationFr": "parfois",
+    "example": "Sometimes I walk."
+  },
+  {
+    "id": "409",
+    "word": "require",
+    "rank": 409,
+    "translationFr": "exiger",
+    "example": "Rules require care."
+  },
+  {
+    "id": "410",
+    "word": "along",
+    "rank": 410,
+    "translationFr": "le long de",
+    "example": "Walk along the river."
+  },
+  {
+    "id": "411",
+    "word": "development",
+    "rank": 411,
+    "translationFr": "développement",
+    "example": "Slow development."
+  },
+  {
+    "id": "412",
+    "word": "themselves",
+    "rank": 412,
+    "translationFr": "eux-mêmes",
+    "example": "They cooked themselves."
+  },
+  {
+    "id": "413",
+    "word": "report",
+    "rank": 413,
+    "translationFr": "rapport / rapporter",
+    "example": "Read the report."
+  },
+  {
+    "id": "414",
+    "word": "role",
+    "rank": 414,
+    "translationFr": "rôle",
+    "example": "A quiet role."
+  },
+  {
+    "id": "415",
+    "word": "better",
+    "rank": 415,
+    "translationFr": "meilleur / mieux",
+    "example": "Feel better soon."
+  },
+  {
+    "id": "416",
+    "word": "economic",
+    "rank": 416,
+    "translationFr": "économique",
+    "example": "Economic pressure grows."
+  },
+  {
+    "id": "417",
+    "word": "effort",
+    "rank": 417,
+    "translationFr": "effort",
+    "example": "A small effort."
+  },
+  {
+    "id": "418",
+    "word": "decide",
+    "rank": 418,
+    "translationFr": "décider",
+    "example": "Decide tomorrow."
+  },
+  {
+    "id": "419",
+    "word": "rate",
+    "rank": 419,
+    "translationFr": "taux / évaluer",
+    "example": "A high rate."
+  },
+  {
+    "id": "420",
+    "word": "strong",
+    "rank": 420,
+    "translationFr": "fort",
+    "example": "A strong wind."
+  },
+  {
+    "id": "421",
+    "word": "possible",
+    "rank": 421,
+    "translationFr": "possible",
+    "example": "Is it possible?"
+  },
+  {
+    "id": "422",
+    "word": "heart",
+    "rank": 422,
+    "translationFr": "cœur",
+    "example": "A kind heart."
+  },
+  {
+    "id": "423",
+    "word": "drug",
+    "rank": 423,
+    "translationFr": "médicament / drogue",
+    "example": "A new drug."
+  },
+  {
+    "id": "424",
+    "word": "leader",
+    "rank": 424,
+    "translationFr": "leader",
+    "example": "A calm leader."
+  },
+  {
+    "id": "425",
+    "word": "light",
+    "rank": 425,
+    "translationFr": "lumière / léger",
+    "example": "Soft morning light."
+  },
+  {
+    "id": "426",
+    "word": "voice",
+    "rank": 426,
+    "translationFr": "voix",
+    "example": "A soft voice."
+  },
+  {
+    "id": "427",
+    "word": "wife",
+    "rank": 427,
+    "translationFr": "épouse",
+    "example": "His wife smiled."
+  },
+  {
+    "id": "428",
+    "word": "whole",
+    "rank": 428,
+    "translationFr": "entier",
+    "example": "The whole story."
+  },
+  {
+    "id": "429",
+    "word": "police",
+    "rank": 429,
+    "translationFr": "police",
+    "example": "Police arrived fast."
+  },
+  {
+    "id": "430",
+    "word": "mind",
+    "rank": 430,
+    "translationFr": "esprit / déranger",
+    "example": "Keep that in mind."
+  },
+  {
+    "id": "431",
+    "word": "finally",
+    "rank": 431,
+    "translationFr": "enfin",
+    "example": "Finally, silence."
+  },
+  {
+    "id": "432",
+    "word": "pull",
+    "rank": 432,
+    "translationFr": "tirer",
+    "example": "Pull the door."
+  },
+  {
+    "id": "433",
+    "word": "return",
+    "rank": 433,
+    "translationFr": "retourner / retour",
+    "example": "Return home soon."
+  },
+  {
+    "id": "434",
+    "word": "free",
+    "rank": 434,
+    "translationFr": "libre / gratuit",
+    "example": "Feel free to ask."
+  },
+  {
+    "id": "435",
+    "word": "military",
+    "rank": 435,
+    "translationFr": "militaire",
+    "example": "Military training."
+  },
+  {
+    "id": "436",
+    "word": "price",
+    "rank": 436,
+    "translationFr": "prix",
+    "example": "A fair price."
+  },
+  {
+    "id": "437",
+    "word": "less",
+    "rank": 437,
+    "translationFr": "moins",
+    "example": "Less noise, please."
+  },
+  {
+    "id": "438",
+    "word": "according",
+    "rank": 438,
+    "translationFr": "selon",
+    "example": "According to the map."
+  },
+  {
+    "id": "439",
+    "word": "decision",
+    "rank": 439,
+    "translationFr": "décision",
+    "example": "A hard decision."
+  },
+  {
+    "id": "440",
+    "word": "explain",
+    "rank": 440,
+    "translationFr": "expliquer",
+    "example": "Explain it simply."
+  },
+  {
+    "id": "441",
+    "word": "son",
+    "rank": 441,
+    "translationFr": "fils",
+    "example": "His son waved."
+  },
+  {
+    "id": "442",
+    "word": "hope",
+    "rank": 442,
+    "translationFr": "espoir / espérer",
+    "example": "Hope remains."
+  },
+  {
+    "id": "443",
+    "word": "develop",
+    "rank": 443,
+    "translationFr": "développer",
+    "example": "Develop a habit."
+  },
+  {
+    "id": "444",
+    "word": "view",
+    "rank": 444,
+    "translationFr": "vue / avis",
+    "example": "A wide view."
+  },
+  {
+    "id": "445",
+    "word": "relationship",
+    "rank": 445,
+    "translationFr": "relation",
+    "example": "A close relationship."
+  },
+  {
+    "id": "446",
+    "word": "carry",
+    "rank": 446,
+    "translationFr": "porter",
+    "example": "Carry the bag."
+  },
+  {
+    "id": "447",
+    "word": "town",
+    "rank": 447,
+    "translationFr": "ville (petite)",
+    "example": "A quiet town."
+  },
+  {
+    "id": "448",
+    "word": "road",
+    "rank": 448,
+    "translationFr": "route",
+    "example": "A long road."
+  },
+  {
+    "id": "449",
+    "word": "drive",
+    "rank": 449,
+    "translationFr": "conduire",
+    "example": "Drive carefully."
+  },
+  {
+    "id": "450",
+    "word": "arm",
+    "rank": 450,
+    "translationFr": "bras",
+    "example": "Raise your arm."
+  },
+  {
+    "id": "451",
+    "word": "true",
+    "rank": 451,
+    "translationFr": "vrai",
+    "example": "A true friend."
+  },
+  {
+    "id": "452",
+    "word": "federal",
+    "rank": 452,
+    "translationFr": "fédéral",
+    "example": "Federal rules apply."
+  },
+  {
+    "id": "453",
+    "word": "break",
+    "rank": 453,
+    "translationFr": "casser / pause",
+    "example": "Take a break."
+  },
+  {
+    "id": "454",
+    "word": "difference",
+    "rank": 454,
+    "translationFr": "différence",
+    "example": "A small difference."
+  },
+  {
+    "id": "455",
+    "word": "thank",
+    "rank": 455,
+    "translationFr": "remercier",
+    "example": "Thank you kindly."
+  },
+  {
+    "id": "456",
+    "word": "receive",
+    "rank": 456,
+    "translationFr": "recevoir",
+    "example": "Receive the letter."
+  },
+  {
+    "id": "457",
+    "word": "value",
+    "rank": 457,
+    "translationFr": "valeur",
+    "example": "True value lasts."
+  },
+  {
+    "id": "458",
+    "word": "international",
+    "rank": 458,
+    "translationFr": "international",
+    "example": "International news."
+  },
+  {
+    "id": "459",
+    "word": "building",
+    "rank": 459,
+    "translationFr": "bâtiment",
+    "example": "A tall building."
+  },
+  {
+    "id": "460",
+    "word": "action",
+    "rank": 460,
+    "translationFr": "action",
+    "example": "Quick action helps."
+  },
+  {
+    "id": "461",
+    "word": "full",
+    "rank": 461,
+    "translationFr": "plein",
+    "example": "A full cup."
+  },
+  {
+    "id": "462",
+    "word": "model",
+    "rank": 462,
+    "translationFr": "modèle",
+    "example": "A simple model."
+  },
+  {
+    "id": "463",
+    "word": "join",
+    "rank": 463,
+    "translationFr": "rejoindre",
+    "example": "Join the group."
+  },
+  {
+    "id": "464",
+    "word": "season",
+    "rank": 464,
+    "translationFr": "saison",
+    "example": "A cold season."
+  },
+  {
+    "id": "465",
+    "word": "society",
+    "rank": 465,
+    "translationFr": "société",
+    "example": "Society changes."
+  },
+  {
+    "id": "466",
+    "word": "tax",
+    "rank": 466,
+    "translationFr": "impôt",
+    "example": "Pay the tax."
+  },
+  {
+    "id": "467",
+    "word": "director",
+    "rank": 467,
+    "translationFr": "directeur",
+    "example": "The director left."
+  },
+  {
+    "id": "468",
+    "word": "position",
+    "rank": 468,
+    "translationFr": "position",
+    "example": "A clear position."
+  },
+  {
+    "id": "469",
+    "word": "player",
+    "rank": 469,
+    "translationFr": "joueur",
+    "example": "A skilled player."
+  },
+  {
+    "id": "470",
+    "word": "agree",
+    "rank": 470,
+    "translationFr": "être d’accord",
+    "example": "I agree fully."
+  },
+  {
+    "id": "471",
+    "word": "especially",
+    "rank": 471,
+    "translationFr": "surtout",
+    "example": "Especially today."
+  },
+  {
+    "id": "472",
+    "word": "record",
+    "rank": 472,
+    "translationFr": "enregistrement / record",
+    "example": "Break the record."
+  },
+  {
+    "id": "473",
+    "word": "pick",
+    "rank": 473,
+    "translationFr": "choisir / cueillir",
+    "example": "Pick a color."
+  },
+  {
+    "id": "474",
+    "word": "wear",
+    "rank": 474,
+    "translationFr": "porter (vêtement)",
+    "example": "Wear a coat."
+  },
+  {
+    "id": "475",
+    "word": "paper",
+    "rank": 475,
+    "translationFr": "papier",
+    "example": "Write on paper."
+  },
+  {
+    "id": "476",
+    "word": "special",
+    "rank": 476,
+    "translationFr": "spécial",
+    "example": "A special day."
+  },
+  {
+    "id": "477",
+    "word": "space",
+    "rank": 477,
+    "translationFr": "espace",
+    "example": "Need more space."
+  },
+  {
+    "id": "478",
+    "word": "ground",
+    "rank": 478,
+    "translationFr": "sol / terrain",
+    "example": "On the ground."
+  },
+  {
+    "id": "479",
+    "word": "form",
+    "rank": 479,
+    "translationFr": "forme / formulaire",
+    "example": "Fill this form."
+  },
+  {
+    "id": "480",
+    "word": "support",
+    "rank": 480,
+    "translationFr": "soutien / soutenir",
+    "example": "Support your friend."
+  },
+  {
+    "id": "481",
+    "word": "event",
+    "rank": 481,
+    "translationFr": "événement",
+    "example": "A quiet event."
+  },
+  {
+    "id": "482",
+    "word": "official",
+    "rank": 482,
+    "translationFr": "officiel",
+    "example": "An official note."
+  },
+  {
+    "id": "483",
+    "word": "whose",
+    "rank": 483,
+    "translationFr": "dont / à qui",
+    "example": "Whose bag is this?"
+  },
+  {
+    "id": "484",
+    "word": "matter",
+    "rank": 484,
+    "translationFr": "affaire / importer",
+    "example": "It does not matter."
+  },
+  {
+    "id": "485",
+    "word": "everyone",
+    "rank": 485,
+    "translationFr": "tout le monde",
+    "example": "Everyone left early."
+  },
+  {
+    "id": "486",
+    "word": "center",
+    "rank": 486,
+    "translationFr": "centre",
+    "example": "In the center."
+  },
+  {
+    "id": "487",
+    "word": "couple",
+    "rank": 487,
+    "translationFr": "couple / quelques",
+    "example": "A couple of days."
+  },
+  {
+    "id": "488",
+    "word": "site",
+    "rank": 488,
+    "translationFr": "site",
+    "example": "A building site."
+  },
+  {
+    "id": "489",
+    "word": "project",
+    "rank": 489,
+    "translationFr": "projet",
+    "example": "A long project."
+  },
+  {
+    "id": "490",
+    "word": "hit",
+    "rank": 490,
+    "translationFr": "frapper",
+    "example": "Hit the ball."
+  },
+  {
+    "id": "491",
+    "word": "base",
+    "rank": 491,
+    "translationFr": "base",
+    "example": "A solid base."
+  },
+  {
+    "id": "492",
+    "word": "activity",
+    "rank": 492,
+    "translationFr": "activité",
+    "example": "Outdoor activity."
+  },
+  {
+    "id": "493",
+    "word": "star",
+    "rank": 493,
+    "translationFr": "étoile / star",
+    "example": "A bright star."
+  },
+  {
+    "id": "494",
+    "word": "table",
+    "rank": 494,
+    "translationFr": "table",
+    "example": "Clear the table."
+  },
+  {
+    "id": "495",
+    "word": "court",
+    "rank": 495,
+    "translationFr": "tribunal / cour",
+    "example": "In court today."
+  },
+  {
+    "id": "496",
+    "word": "produce",
+    "rank": 496,
+    "translationFr": "produire",
+    "example": "Produce fresh food."
+  },
+  {
+    "id": "497",
+    "word": "eat",
+    "rank": 497,
+    "translationFr": "manger",
+    "example": "Eat slowly."
+  },
+  {
+    "id": "498",
+    "word": "teach",
+    "rank": 498,
+    "translationFr": "enseigner",
+    "example": "Teach with care."
+  },
+  {
+    "id": "499",
+    "word": "oil",
+    "rank": 499,
+    "translationFr": "huile / pétrole",
+    "example": "Warm oil lamps."
+  },
+  {
+    "id": "500",
+    "word": "half",
+    "rank": 500,
+    "translationFr": "moitié",
+    "example": "Half the cake."
+  }
+]

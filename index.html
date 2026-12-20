@@ -10,9 +10,42 @@
     <link rel="apple-touch-icon" href="./icons/icon-192.png" />
     <link rel="stylesheet" href="./css/styles.css" />
     <link rel="stylesheet" href="./css/minimal.css" />
+    <link rel="stylesheet" href="./css/hub.css" />
+    <link rel="stylesheet" href="./css/lexis.css" />
   </head>
-  <body class="view-minimal">
+  <body class="view-hub">
+    <main id="hub-view" class="hub">
+      <header class="hub-head">
+        <img src="./icons/icon.svg" alt="" class="hub-icon" />
+        <p class="hub-eyebrow">English Training</p>
+        <h1 class="hub-title">Choisissez un module</h1>
+        <p id="hub-phrases-meta" class="hub-meta"></p>
+      </header>
+      <nav class="hub-nav" aria-label="Modules">
+        <button type="button" id="hub-learning" class="hub-card">
+          <span class="hub-card-kicker">Voix &amp; SRS</span>
+          <strong>English Learning</strong>
+          <small>Phrases orales, TTS, micro, volant, export/import</small>
+        </button>
+        <button type="button" id="hub-lexis" class="hub-card">
+          <span class="hub-card-kicker">Vocabulaire</span>
+          <strong>Lexis</strong>
+          <small>Cartes FR → EN, swipe +2, progression 0–5</small>
+        </button>
+        <button type="button" id="hub-voice-notes" class="hub-card hub-card-muted">
+          <span class="hub-card-kicker">Étape 2</span>
+          <strong>Notes vocales</strong>
+          <small>Notes natives + sync Google Drive (bientôt)</small>
+        </button>
+      </nav>
+      <div class="hub-sync">
+        <button type="button" id="hub-sync-phrases" class="hub-sync-btn">Mettre à jour les données</button>
+      </div>
+    </main>
+
+    <div id="learning-shell" hidden>
     <main id="minimal-view" class="minimal">
+      <button type="button" id="ui-home" class="minimal-home" aria-label="Retour à l'accueil">Accueil</button>
       <div class="minimal-stage">
         <button type="button" id="ui-start" class="minimal-start">Démarrer</button>
         <div class="minimal-run">
@@ -63,6 +96,8 @@
           <button type="button" id="ui-import" class="minimal-data-btn">import</button>
           <input type="file" id="ui-import-file" accept=".json,application/json" hidden />
         </div>
+        <p id="learning-sync-status" class="learning-sync-status"></p>
+        <button type="button" id="learning-sync-btn" class="minimal-data-btn learning-sync-btn">Mettre à jour les données</button>
         <button type="button" id="ui-progress" class="minimal-nav">Avancement</button>
         <button type="button" id="ui-legacy" class="minimal-legacy">Mode legacy</button>
       </div>
@@ -166,7 +201,56 @@
         <p id="overlay-msg">Préparation de Vosk / Whisper. Sur téléphone, le STT natif est utilisé à la place.</p>
       </div>
     </div>
+    </div>
 
-    <script type="module" src="./js/app.js"></script>
+    <main id="lexis-view" class="lexis" hidden>
+      <header class="lexis-top">
+        <button type="button" id="lexis-home" class="lexis-home">Accueil</button>
+        <span id="lexis-remaining" class="lexis-remaining"></span>
+      </header>
+      <div id="lexis-empty" class="lexis-empty" hidden>
+        <p>Bravo — file vide pour l'instant.</p>
+      </div>
+      <div id="lexis-card-wrap" class="lexis-card-wrap">
+        <article id="lexis-card" class="lexis-card" hidden>
+          <p id="lexis-rank" class="lexis-rank"></p>
+          <h2 id="lexis-word" class="lexis-word"></h2>
+          <p id="lexis-example" class="lexis-example"></p>
+          <p id="lexis-translation" class="lexis-translation" hidden></p>
+          <p id="lexis-level" class="lexis-level"></p>
+          <div class="lexis-hints">
+            <span class="lexis-hint lexis-hint-left">+ connu</span>
+            <span class="lexis-hint lexis-hint-right">− revoir</span>
+          </div>
+        </article>
+      </div>
+      <div class="lexis-actions">
+        <button type="button" id="lexis-swipe-left" class="lexis-act lexis-act-left">← Je connais</button>
+        <button type="button" id="lexis-reveal" class="lexis-act lexis-act-reveal">Révéler</button>
+        <button type="button" id="lexis-swipe-right" class="lexis-act lexis-act-right">Je ne sais pas →</button>
+        <button type="button" id="lexis-undo" class="lexis-act lexis-act-undo" hidden>Annuler le swipe</button>
+      </div>
+      <div class="lexis-tools">
+        <button type="button" id="lexis-export" class="lexis-tool">Export CSV</button>
+        <button type="button" id="lexis-import" class="lexis-tool">Import CSV</button>
+        <input type="file" id="lexis-import-file" accept=".csv,text/csv,text/plain" hidden />
+        <p id="lexis-sync-status" class="lexis-sync-status"></p>
+        <button type="button" id="lexis-sync-btn" class="lexis-tool">Mettre à jour les données</button>
+      </div>
+    </main>
+
+    <main id="voice-notes-view" class="voice-notes" hidden>
+      <button type="button" id="voice-notes-home" class="voice-notes-home">Accueil</button>
+      <div class="voice-notes-card">
+        <p class="voice-notes-kicker">Étape 2</p>
+        <h1>Notes vocales</h1>
+        <p>
+          Ce module accueillera la capture de notes vocales et la synchronisation Google Drive.
+          Pour l'instant, continuez avec <strong>English Learning</strong> et <strong>Lexis</strong>.
+        </p>
+      </div>
+    </main>
+
+    <script type="module" src="./js/hub.js"></script>
   </body>
 </html>

@@ -113,6 +113,7 @@ describe("SRS score changes", () => {
     const { tts } = await import("./tts.js");
     storage.resetProgress();
     queue.load(makePhrases(2));
+    storage.setCurrentIndex(queue.ids.indexOf("p001"));
     storage.patchPhraseState("p001", {
       score: 3,
       lastAttemptStatus: "incorrect",
@@ -129,6 +130,38 @@ describe("SRS score changes", () => {
     await mgr._dispatch({ type: "NEXT", before: "", after: "" }, { phase: "correction" });
 
     assert.equal(storage.getPhraseState("p001").score, 2);
+  });
+});
+
+describe("priority phrases", () => {
+  it("surfaces priority unseen ahead of regular flow", () => {
+    const phrases = [
+      ...makePhrases(3),
+      {
+        id: "p004",
+        fr: "Priorité",
+        en: "Priority line",
+        tags: ["voice-note"],
+        priority: true,
+      },
+    ];
+    storage.resetProgress();
+    queue.load(phrases);
+    storage.setCurrentIndex(queue.ids.indexOf("p001"));
+
+    const originalRandom = Math.random;
+    const originalNow = Date.now;
+    Math.random = () => 0.99;
+    Date.now = () => NOW;
+    try {
+      const nextPhrase = queue.next();
+      assert.equal(nextPhrase.id, "p004");
+    } finally {
+      Math.random = originalRandom;
+      Date.now = originalNow;
+      queue.clearInterlude();
+      storage.resetProgress();
+    }
   });
 });
 
