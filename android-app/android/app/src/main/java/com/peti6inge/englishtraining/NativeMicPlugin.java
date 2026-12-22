@@ -73,6 +73,11 @@ public class NativeMicPlugin extends Plugin {
     call.resolve(state());
   }
 
+  /** Releases the mic so [ListenService] can open AudioRecord without conflict. */
+  public synchronized void releaseForVoiceNotes() {
+    stopCapture();
+  }
+
   @PluginMethod
   public void state(PluginCall call) {
     call.resolve(state());

@@ -4,4 +4,10 @@
     <string name="title_activity_main">English Training</string>
     <string name="package_name">com.peti6inge.englishtraining</string>
     <string name="custom_url_scheme">com.peti6inge.englishtraining</string>
+    <string name="voice_notes_channel">Notes vocales</string>
+    <string name="voice_notes_notif_title">Notes vocales</string>
+    <string name="voice_notes_notif_listen">Écoute du déclencheur « take note »…</string>
+    <string name="voice_notes_notif_record">Enregistrement en cours…</string>
+    <string name="voice_notes_action_stop">Arrêter</string>
+    <string name="voice_notes_tile_label">Notes vocales</string>
 </resources>

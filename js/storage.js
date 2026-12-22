@@ -61,6 +61,9 @@ function openDb() {
         store.createIndex("at", "at");
         store.createIndex("phraseId", "phraseId");
       }
+      if (!db.objectStoreNames.contains("corpus")) {
+        db.createObjectStore("corpus");
+      }
     };
     req.onsuccess = () => resolve(req.result);
     req.onerror = () => reject(req.error);
@@ -395,5 +398,23 @@ export const storage = {
 
   _mirror() {
     idbPut("kv", "snapshot", this.snapshot());
+  },
+
+  async getCorpusCache(corpusId) {
+    return idbGet("corpus", corpusId);
+  },
+
+  async setCorpusCache(corpusId, payload) {
+    await idbPut("corpus", corpusId, payload);
+  },
+
+  getCorpusMeta(corpusId) {
+    const key = `${CONFIG.STORAGE_PREFIX}.corpus-meta.${corpusId}`;
+    return readJson(key, { count: 0, syncedAt: null, source: "bundled" });
+  },
+
+  setCorpusMeta(corpusId, meta) {
+    const key = `${CONFIG.STORAGE_PREFIX}.corpus-meta.${corpusId}`;
+    writeJson(key, { ...this.getCorpusMeta(corpusId), ...meta });
   },
 };

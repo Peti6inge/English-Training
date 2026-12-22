@@ -119,6 +119,23 @@ export const queue = {
     return !s.lastAttemptStatus && !s.score && !s.nextDueAt;
   },
 
+  _isPriority(phraseId) {
+    return !!this.phrases.find((p) => p.id === phraseId)?.priority;
+  },
+
+  /** Next priority unseen phrase in queue order after startIdx (wrap). */
+  _nextPriorityUnseenFrom(startIdx, excludeId) {
+    if (!this.ids.length) return null;
+    for (let step = 1; step <= this.ids.length; step++) {
+      const i = this.clampIndex(startIdx + step);
+      const id = this.ids[i];
+      if (id !== excludeId && this._isUnseen(id) && this._isPriority(id)) {
+        return i;
+      }
+    }
+    return null;
+  },
+
   /** Phrases whose ladder step is due at `now`. The Don't remind list is ignored. */
   remindPoolIds(now = Date.now()) {
     const state = storage.getPhrasesState();
@@ -173,6 +190,11 @@ export const queue = {
     const justDidId = this.current()?.id;
     this.clearInterlude();
 
+    const priorityIdx = this._nextPriorityUnseenFrom(this.indexOfCurrent(), justDidId);
+    if (priorityIdx != null) {
+      return this.goTo(priorityIdx);
+    }
+
     const pool = this.remindPoolIds().filter((id) => id !== justDidId);
     const hasUnseen = this.ids.some((id) => id !== justDidId && this._isUnseen(id));
     const pickRemind = shouldPickRemind({ eligibleCount: pool.length, hasUnseen });
@@ -186,6 +208,11 @@ export const queue = {
   },
 
   _goToNextUnseenFrom(startIdx, excludeId) {
+    const priorityIdx = this._nextPriorityUnseenFrom(startIdx, excludeId);
+    if (priorityIdx != null) {
+      return this.goTo(priorityIdx);
+    }
+
     for (let step = 1; step <= this.ids.length; step++) {
       const i = this.clampIndex(startIdx + step);
       const id = this.ids[i];

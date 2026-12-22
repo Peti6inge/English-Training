@@ -27,6 +27,51 @@ body.view-minimal {
   background: var(--min-bg, #000);
 }
 
+body.view-learning.view-minimal #learning-shell {
+  display: block;
+}
+
+body.view-learning #learning-shell[hidden] {
+  display: block !important;
+}
+
+.minimal-home {
+  position: absolute;
+  top: max(10px, env(safe-area-inset-top));
+  left: max(12px, env(safe-area-inset-left));
+  z-index: 5;
+  border: 1px solid var(--min-line);
+  background: var(--min-btn);
+  color: var(--min-text);
+  border-radius: 999px;
+  padding: 8px 14px;
+  font-size: 0.85rem;
+}
+
+.minimal-home:disabled {
+  opacity: 0.45;
+}
+
+.minimal {
+  position: relative;
+}
+
+.learning-sync-status,
+.learning-sync-btn {
+  width: 100%;
+}
+
+.learning-sync-status {
+  margin: 6px 0 0;
+  color: var(--min-muted);
+  font-size: 0.78rem;
+  text-align: center;
+}
+
+.learning-sync-btn {
+  margin-top: 4px;
+}
+
 body.view-minimal .legacy-view {
   display: none !important;
 }

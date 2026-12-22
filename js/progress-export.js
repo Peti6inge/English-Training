@@ -52,11 +52,39 @@ export async function exportProgress({
     throw new Error("Document d'export invalide");
   }
   const json = JSON.stringify(doc, null, 2);
+  return exportTextContent({ content: json, filename, plugin, mimeType: "application/json" });
+}
+
+/**
+ * @param {object} opts
+ * @param {string} opts.content
+ * @param {string} opts.filename
+ * @param {object | null} [opts.plugin]
+ * @param {string} [opts.mimeType]
+ */
+export async function exportTextContent({
+  content,
+  filename,
+  plugin = getProgressExportPlugin(),
+  mimeType = "text/plain",
+} = {}) {
+  if (typeof content !== "string") {
+    throw new Error("Contenu d'export invalide");
+  }
   if (plugin && typeof plugin.saveToDownloads === "function") {
-    const result = await plugin.saveToDownloads({ fileName: filename, content: json });
+    const result = await plugin.saveToDownloads({ fileName: filename, content, mimeType });
     const displayName = result?.displayName ?? filename;
     return { method: "native", displayName };
   }
-  downloadProgressWeb(doc, filename);
+  if (!globalThis.document?.createElement || !globalThis.URL?.createObjectURL) {
+    throw new Error("Export navigateur indisponible");
+  }
+  const blob = new Blob([content], { type: mimeType });
+  const url = globalThis.URL.createObjectURL(blob);
+  const a = globalThis.document.createElement("a");
+  a.href = url;
+  a.download = filename;
+  a.click();
+  globalThis.URL.revokeObjectURL(url);
   return { method: "web", displayName: filename };
 }

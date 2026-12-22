@@ -9,9 +9,33 @@ const VOICE_REPEAT_ENGLISH = new RegExp(`\\b${VOICE_REPEAT_TOKEN}(?:\\s+the)?\\s
 
 export const CONFIG = {
   APP_NAME: "English Training",
+  HUB_NAME: "English Training",
   STORAGE_PREFIX: "english-training",
   IDB_NAME: "english-training",
-  IDB_VERSION: 1,
+  IDB_VERSION: 2,
+
+  /** Raw GitHub corpus URLs (main branch). */
+  REMOTE: {
+    base:
+      "https://raw.githubusercontent.com/Peti6inge/English-Training/main",
+    phrasesPath: "phrases.json",
+    lexisWordsPath: "data/lexis-words.json",
+  },
+
+  CORPUS: {
+    phrases: {
+      id: "phrases",
+      bundledJson: "./phrases.json",
+      bundledModule: "./phrases-data.js",
+      exportKey: "PHRASES",
+    },
+    lexis: {
+      id: "lexis-words",
+      bundledJson: "./data/lexis-words.json",
+      bundledModule: "./lexis-words-data.js",
+      exportKey: "LEXIS_WORDS",
+    },
+  },
 
   /** Fallback fuzzy matcher when keyword-in-order matching does not pass. */
   SIMILARITY_THRESHOLD: 0.85,

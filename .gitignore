@@ -8,7 +8,9 @@ models/*.zip
 .env.*
 
 js/phrases-data.js
+js/lexis-words-data.js
 android-app/www/
+android-app/android/app/libs/sherpa-onnx-2.0.4.aar
 android-app/android/.gradle/
 android-app/android/build/
 android-app/android/app/build/
