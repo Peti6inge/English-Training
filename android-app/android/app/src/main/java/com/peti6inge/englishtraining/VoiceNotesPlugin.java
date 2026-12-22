@@ -69,24 +69,24 @@ public class VoiceNotesPlugin extends Plugin {
     super.handleOnDestroy();
   }
 
-  void emitState() {
+  public void emitState() {
     notifyListeners("state", buildStatus(), true);
   }
 
-  void emitPartial(String text) {
+  public void emitPartial(String text) {
     JSObject data = new JSObject();
     data.put("partial", text);
     notifyListeners("partial", data, true);
   }
 
-  void emitNoteSaved(String id, String transcript) {
+  public void emitNoteSaved(String id, String transcript) {
     JSObject data = new JSObject();
     data.put("id", id);
     data.put("transcript", transcript);
     notifyListeners("note", data, true);
   }
 
-  void emitModelsProgress(String phase, int percent, String message) {
+  public void emitModelsProgress(String phase, int percent, String message) {
     JSObject data = new JSObject();
     data.put("phase", phase);
     data.put("percent", percent);
@@ -94,7 +94,7 @@ public class VoiceNotesPlugin extends Plugin {
     notifyListeners("modelsProgress", data, true);
   }
 
-  void emitModelsStatus(boolean enReady, boolean frReady, boolean downloading, String error) {
+  public void emitModelsStatus(boolean enReady, boolean frReady, boolean downloading, String error) {
     JSObject data = new JSObject();
     data.put("enReady", enReady);
     data.put("frReady", frReady);
@@ -150,7 +150,7 @@ public class VoiceNotesPlugin extends Plugin {
   @PluginMethod
   public void setMiscEnabled(PluginCall call) {
     boolean enabled = call.getBoolean("enabled", false);
-    VoiceNotesBridge.INSTANCE.setMiscEnabled(enabled);
+    VoiceNotesBridge.INSTANCE.updateMiscEnabled(enabled);
     call.resolve(buildStatus());
   }
 
@@ -246,7 +246,13 @@ public class VoiceNotesPlugin extends Plugin {
       call.reject("note introuvable");
       return;
     }
-    byte[] wav = readAllBytes(e.getWavFile());
+    byte[] wav;
+    try {
+      wav = readAllBytes(e.getWavFile());
+    } catch (java.io.IOException ex) {
+      call.reject("Lecture audio échouée");
+      return;
+    }
     String b64 = Base64.encodeToString(wav, Base64.NO_WRAP);
     JSObject ret = new JSObject();
     ret.put("id", id);
@@ -254,7 +260,7 @@ public class VoiceNotesPlugin extends Plugin {
     ret.put("base64", b64);
     ret.put(
         "url",
-        getBridge().getLocalUrl("file://" + e.getWavFile().getAbsolutePath()));
+        getBridge().getLocalUrl() + "/_capacitor_file_" + e.getWavFile().getAbsolutePath());
     call.resolve(ret);
   }
 
@@ -292,7 +298,7 @@ public class VoiceNotesPlugin extends Plugin {
         .execute(
             () -> {
               try {
-                java.util.List<String> names = VoiceNotesExport.exportNoteToDownloads(getContext(), e);
+                java.util.List<String> names = VoiceNotesExport.INSTANCE.exportNoteToDownloads(getContext(), e);
                 JSArray arr = new JSArray();
                 for (String n : names) arr.put(n);
                 JSObject ret = new JSObject();
@@ -320,7 +326,7 @@ public class VoiceNotesPlugin extends Plugin {
         .execute(
             () -> {
               try {
-                VoiceNotesExport.shareNote(getContext(), e);
+                VoiceNotesExport.INSTANCE.shareNote(getContext(), e);
                 call.resolve();
               } catch (Exception ex) {
                 call.reject(ex.getMessage() != null ? ex.getMessage() : "Partage échoué");
