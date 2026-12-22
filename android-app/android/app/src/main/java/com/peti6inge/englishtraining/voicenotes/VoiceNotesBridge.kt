@@ -30,7 +30,7 @@ object VoiceNotesBridge {
     p?.emitState()
   }
 
-  fun setMiscEnabled(enabled: Boolean) {
+  fun updateMiscEnabled(enabled: Boolean) {
     miscEnabled = enabled
     TriggerMatcher.miscEnabled = enabled
   }
