@@ -19,34 +19,35 @@ class TriggerMatcherTest {
   }
 
   @Test
-  fun matchesTakeNoteAtEnd() {
-    val m = TriggerMatcher.matchAtEnd("okay take note")
+  fun matchesPrendsUneNoteAtEnd() {
+    val m = TriggerMatcher.matchAtEnd("d'accord prends une note")
     assertNotNull(m)
-    assertEquals("take note", m.phrase)
+    assertEquals("prends une note", m.phrase)
   }
 
   @Test
-  fun fuzzyTakeNoteTypo() {
-    val m = TriggerMatcher.matchAtEnd("hey tak note")
+  fun fuzzyPrendsNoteTypo() {
+    val m = TriggerMatcher.matchAtEnd("ok prend une note")
     assertNotNull(m)
-    assertEquals("take note", m.phrase)
+    assertEquals("prend une note", m.phrase)
   }
 
   @Test
   fun miscDisabledRejectsBareNote() {
-    assertNull(TriggerMatcher.matchAtEnd("just note"))
+    assertNull(TriggerMatcher.matchAtEnd("juste note"))
   }
 
   @Test
   fun miscEnabledAcceptsBareNote() {
     TriggerMatcher.miscEnabled = true
-    val m = TriggerMatcher.matchAtEnd("uh note")
+    val m = TriggerMatcher.matchAtEnd("euh note")
     assertNotNull(m)
     assertEquals("note", m.phrase)
   }
 
   @Test
-  fun normalizeStripsPunctuation() {
-    assertEquals("take note", TriggerMatcher.normalize("Take, Note!"))
+  fun normalizeStripsAccentsAndPunctuation() {
+    assertEquals("prenez une note", TriggerMatcher.normalize("Prenez, une note!"))
+    assertEquals("prendre une note", TriggerMatcher.normalize("préndre une note"))
   }
 }
