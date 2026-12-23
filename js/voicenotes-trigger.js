@@ -3,8 +3,16 @@
 export const DEFAULT_SIMILARITY_THRESHOLD = 0.85;
 export const KEYWORD_WORD_THRESHOLD = 0.72;
 
-const primaryPhrases = ["take note", "take a note"];
-const miscPhrases = ["make a note", "voice note", "new note"];
+const primaryPhrases = [
+  "prends une note",
+  "prend une note",
+  "prendre une note",
+  "prenez une note",
+  "prenons une note",
+  "prends note",
+  "prend note",
+];
+const miscPhrases = ["note vocale", "nouvelle note", "enregistre une note"];
 
 export function normalize(input) {
   if (!input) return "";

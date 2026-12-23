@@ -51,7 +51,7 @@ export async function bootVoiceNotes({ onRequestHome } = {}) {
   }
 
   function modelsReady(state) {
-    return Boolean(state?.modelsEnReady && state?.modelsFrReady);
+    return Boolean(state?.modelsFrReady);
   }
 
   function updateModelsUi(state) {
@@ -65,7 +65,7 @@ export async function bootVoiceNotes({ onRequestHome } = {}) {
     if (!listenBtn) return;
     listenBtn.textContent = listening
       ? "Arrêter l'écoute"
-      : "Écoute « Take a note »";
+      : "Écoute « Prends une note »";
     listenBtn.classList.toggle("vn-listen-on", listening);
     listenBtn.disabled =
       !native || !modelsReady(state) || Boolean(state?.modelsDownloading);

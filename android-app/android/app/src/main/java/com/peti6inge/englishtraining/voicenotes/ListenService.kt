@@ -24,13 +24,12 @@ import com.k2fsa.sherpa.onnx.OfflineRecognizerConfig
 import com.k2fsa.sherpa.onnx.OnlineModelConfig
 import com.k2fsa.sherpa.onnx.OnlineRecognizer
 import com.k2fsa.sherpa.onnx.OnlineRecognizerConfig
-import com.k2fsa.sherpa.onnx.OnlineTransducerModelConfig
 import com.peti6inge.englishtraining.MainActivity
 import com.peti6inge.englishtraining.R
 import java.io.File
 import java.util.concurrent.CopyOnWriteArrayList
 /**
- * Foreground microphone service: EN streaming trigger ASR, FR offline transcription, V3 cues.
+ * Foreground microphone service: FR Kaldi streaming trigger + offline transcription, V3 cues.
  */
 class ListenService : Service() {
   companion object {
@@ -100,7 +99,7 @@ class ListenService : Service() {
       downloader?.ensureAll(
         object : ModelDownloader.Listener {
           override fun onStatus(status: ModelDownloader.Status) {
-            if (status.enReady && status.frReady) {
+            if (status.frReady) {
               try {
                 initRecognizers()
                 startMicLoop()
@@ -300,20 +299,11 @@ class ListenService : Service() {
   }
 
   private fun buildOnlineRecognizer(): OnlineRecognizer {
-    val dir = VoiceNotesModels.enTriggerDir(filesDir)
-    check(downloader?.verifyEnTriggerDir(dir) == true) { "EN trigger model missing" }
-    fun p(name: String) = File(dir, name).absolutePath
+    val dir = VoiceNotesModels.frOfflineDir(filesDir)
+    check(downloader?.verifyFrOfflineDir(dir) == true) { "FR model missing" }
     val modelConfig =
       OnlineModelConfig(
-        transducer =
-          OnlineTransducerModelConfig(
-            encoder = p("encoder-epoch-99-avg-1-chunk-16-left-128.int8.onnx"),
-            decoder = p("decoder-epoch-99-avg-1-chunk-16-left-128.int8.onnx"),
-            joiner = p("joiner-epoch-99-avg-1-chunk-16-left-128.int8.onnx"),
-          ),
-        tokens = p("tokens.txt"),
-        bpeVocab = p("bpe.model"),
-        modelType = "zipformer2",
+        kaldi = KaldiModelConfig(modelDir = dir.absolutePath),
         numThreads = 2,
       )
     val config =

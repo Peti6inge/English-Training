@@ -5,8 +5,8 @@ import kotlin.math.max
 import kotlin.math.min
 
 /**
- * Fuzzy trailing trigger detection for English "take note" phrases (V3).
- * [miscEnabled] defaults false — only structured take/note patterns match.
+ * Fuzzy trailing trigger detection for French « prends une note » (V3).
+ * [miscEnabled] defaults false — only structured note patterns match.
  */
 object TriggerMatcher {
   const val DEFAULT_SIMILARITY_THRESHOLD = 0.85
@@ -14,8 +14,17 @@ object TriggerMatcher {
 
   @Volatile var miscEnabled: Boolean = false
 
-  private val primaryPhrases = listOf("take note", "take a note")
-  private val miscPhrases = listOf("make a note", "voice note", "new note")
+  private val primaryPhrases =
+    listOf(
+      "prends une note",
+      "prend une note",
+      "prendre une note",
+      "prenez une note",
+      "prenons une note",
+      "prends note",
+      "prend note",
+    )
+  private val miscPhrases = listOf("note vocale", "nouvelle note", "enregistre une note")
 
   data class Match(val phrase: String, val via: String, val score: Double)
 

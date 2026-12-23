@@ -4,7 +4,8 @@
   display: flex;
   flex-direction: column;
   color: #0d1320;
-  padding: env(safe-area-inset-top) 16px env(safe-area-inset-bottom);
+  padding: env(safe-area-inset-top) 16px max(28px, env(safe-area-inset-bottom));
+  overflow-y: auto;
   transition: background 600ms ease;
 }
 
@@ -119,7 +120,8 @@ body.view-lexis #voice-notes-view {
   border-radius: 14px;
   padding: 12px 10px;
   font-weight: 600;
-  background: rgba(255, 255, 255, 0.55);
+  color: #162233;
+  background: rgba(255, 255, 255, 0.78);
 }
 
 .lexis-act-reveal {
@@ -141,8 +143,10 @@ body.view-lexis #voice-notes-view {
 }
 
 .lexis-tool {
-  border: 1px solid rgba(255, 255, 255, 0.45);
-  background: rgba(255, 255, 255, 0.25);
+  border: 1px solid rgba(22, 34, 51, 0.18);
+  background: rgba(255, 255, 255, 0.72);
+  color: #162233;
+  font-weight: 500;
   border-radius: 999px;
   padding: 8px 12px;
   font-size: 0.82rem;
@@ -152,7 +156,7 @@ body.view-lexis #voice-notes-view {
   flex: 1 1 100%;
   margin: 0;
   font-size: 0.78rem;
-  color: rgba(255, 255, 255, 0.85);
+  color: rgba(22, 34, 51, 0.78);
 }
 
 .lexis-empty {

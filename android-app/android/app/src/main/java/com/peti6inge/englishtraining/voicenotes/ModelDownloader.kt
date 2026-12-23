@@ -11,8 +11,6 @@ import java.security.MessageDigest
 import java.util.concurrent.atomic.AtomicBoolean
 import java.util.zip.ZipEntry
 import java.util.zip.ZipInputStream
-import org.apache.commons.compress.archivers.tar.TarArchiveInputStream
-import org.apache.commons.compress.compressors.bzip2.BZip2CompressorInputStream
 
 /**
  * Downloads and extracts Sherpa ONNX models into app private storage.
@@ -50,19 +48,19 @@ class ModelDownloader(private val context: Context) {
 
   fun removeListener(listener: Listener) = synchronized(listeners) { listeners.remove(listener) }
 
-  fun status(): Status =
-    Status(
-      enReady = isEnTriggerReady(),
-      frReady = isFrOfflineReady(),
+  fun status(): Status {
+    val frReady = isFrOfflineReady()
+    return Status(
+      enReady = frReady,
+      frReady = frReady,
       downloading = downloading.get(),
       lastError = lastError,
     )
-
-  fun isEnTriggerReady(): Boolean = verifyEnTriggerDir(VoiceNotesModels.enTriggerDir(context.filesDir))
+  }
 
   fun isFrOfflineReady(): Boolean = verifyFrOfflineDir(VoiceNotesModels.frOfflineDir(context.filesDir))
 
-  fun areModelsReady(): Boolean = isEnTriggerReady() && isFrOfflineReady()
+  fun areModelsReady(): Boolean = isFrOfflineReady()
 
   fun ensureAll(listener: Listener? = null) {
     listener?.let { addListener(it) }
@@ -71,7 +69,7 @@ class ModelDownloader(private val context: Context) {
     Thread(
         {
           try {
-            ensureEnTrigger()
+            cleanupLegacyEnTriggerDir()
             ensureFrOffline()
             emitStatus()
           } catch (t: Throwable) {
@@ -89,42 +87,35 @@ class ModelDownloader(private val context: Context) {
       .start()
   }
 
-  private fun ensureEnTrigger() {
-    val dir = VoiceNotesModels.enTriggerDir(context.filesDir)
-    if (verifyEnTriggerDir(dir)) {
-      emitProgress("en", 100, "EN trigger model ready")
-      return
+  private fun cleanupLegacyEnTriggerDir() {
+    val legacy = VoiceNotesModels.legacyEnTriggerDir(context.filesDir)
+    if (legacy.exists()) {
+      Log.i(TAG, "Removing legacy EN trigger model dir to free space")
+      legacy.deleteRecursively()
     }
-    val root = VoiceNotesModels.modelsRoot(context.filesDir)
-    root.mkdirs()
-    val archive = File(root, "en-trigger.tar.bz2")
-    downloadWithRetry(VoiceNotesModels.EN_TRIGGER_ARCHIVE_URL, archive) { pct ->
-      emitProgress("en-download", pct, "Downloading EN trigger…")
-    }
-    emitProgress("en-extract", 0, "Extracting EN trigger…")
-    extractTarBz2(archive, root)
-    archive.delete()
-    check(verifyEnTriggerDir(dir)) { "EN trigger model incomplete after extract" }
-    emitProgress("en", 100, "EN trigger model ready")
   }
 
   private fun ensureFrOffline() {
     val dir = VoiceNotesModels.frOfflineDir(context.filesDir)
     if (verifyFrOfflineDir(dir)) {
-      emitProgress("fr", 100, "FR offline model ready")
+      emitProgress("fr", 100, "Modèle FR prêt")
       return
+    }
+    if (dir.exists()) {
+      Log.w(TAG, "Removing incomplete FR model dir before retry")
+      dir.deleteRecursively()
     }
     val root = VoiceNotesModels.modelsRoot(context.filesDir)
     root.mkdirs()
     val archive = File(root, "fr-offline.zip")
     downloadWithRetry(VoiceNotesModels.FR_OFFLINE_ARCHIVE_URL, archive) { pct ->
-      emitProgress("fr-download", pct, "Downloading FR offline…")
+      emitProgress("fr-download", pct, "Téléchargement du modèle FR…")
     }
-    emitProgress("fr-extract", 0, "Extracting FR offline…")
+    emitProgress("fr-extract", 0, "Extraction du modèle FR…")
     extractZip(archive, root)
     archive.delete()
     check(verifyFrOfflineDir(dir)) { "FR offline model incomplete after extract" }
-    emitProgress("fr", 100, "FR offline model ready")
+    emitProgress("fr", 100, "Modèle FR prêt")
   }
 
   private fun downloadWithRetry(url: String, dest: File, onPercent: (Int) -> Unit) {
@@ -178,22 +169,6 @@ class ModelDownloader(private val context: Context) {
     onPercent(100)
   }
 
-  private fun extractTarBz2(archive: File, destRoot: File) {
-    BZip2CompressorInputStream(BufferedInputStream(archive.inputStream())).use { bz ->
-      TarArchiveInputStream(bz).use { tar ->
-        var entry = tar.nextEntry
-        while (entry != null) {
-          if (!entry.isDirectory) {
-            val outFile = File(destRoot, entry.name)
-            outFile.parentFile?.mkdirs()
-            FileOutputStream(outFile).use { out -> tar.copyTo(out) }
-          }
-          entry = tar.nextEntry
-        }
-      }
-    }
-  }
-
   private fun extractZip(archive: File, destRoot: File) {
     ZipInputStream(BufferedInputStream(archive.inputStream())).use { zip ->
       var entry: ZipEntry? = zip.nextEntry
@@ -205,14 +180,6 @@ class ModelDownloader(private val context: Context) {
         }
         entry = zip.nextEntry
       }
-    }
-  }
-
-  fun verifyEnTriggerDir(dir: File): Boolean {
-    if (!dir.isDirectory) return false
-    return VoiceNotesModels.EN_TRIGGER_REQUIRED_FILES.all { name ->
-      val f = File(dir, name)
-      f.isFile && f.length() > 0L
     }
   }
 
