@@ -3498,5 +3498,12 @@
     "rank": 500,
     "translationFr": "moitié",
     "example": "Half the cake."
+  },
+  {
+    "id": "501",
+    "word": "refund",
+    "rank": 501,
+    "translationFr": "remboursement",
+    "example": "I asked for a refund."
   }
 ]

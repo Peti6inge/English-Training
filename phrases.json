@@ -19198,5 +19198,86 @@
     "tags": [
       "weather"
     ]
+  },
+  {
+    "id": "p2401",
+    "fr": "On se voit plus tard !",
+    "en": "See you later!",
+    "tags": [
+      "social"
+    ],
+    "priority": true
+  },
+  {
+    "id": "p2402",
+    "fr": "C'est ma pire musique, en dehors de mes premiers morceaux, évidemment.",
+    "en": "It's my worst track, aside from my early songs, obviously.",
+    "tags": [
+      "social"
+    ],
+    "priority": true
+  },
+  {
+    "id": "p2403",
+    "fr": "Je profite de mon temps libre pour faire quelque chose d'utile.",
+    "en": "I'm making the most of my free time to do something useful.",
+    "tags": [
+      "daily"
+    ],
+    "priority": true
+  },
+  {
+    "id": "p2404",
+    "fr": "Tout à l'heure, je pensais à un truc.",
+    "en": "Earlier, I was thinking about something.",
+    "tags": [
+      "social"
+    ],
+    "priority": true
+  },
+  {
+    "id": "p2405",
+    "fr": "Je ne suis pas de Paris même.",
+    "en": "I'm not from Paris proper.",
+    "tags": [
+      "social"
+    ],
+    "priority": true
+  },
+  {
+    "id": "p2406",
+    "fr": "Pas sur WhatsApp, justement.",
+    "en": "Not on WhatsApp, actually.",
+    "tags": [
+      "social"
+    ],
+    "priority": true
+  },
+  {
+    "id": "p2407",
+    "fr": "J'ai parlé trop vite.",
+    "en": "I spoke too soon.",
+    "tags": [
+      "social"
+    ],
+    "priority": true
+  },
+  {
+    "id": "p2408",
+    "fr": "Tu as réussi à gérer la situation ?",
+    "en": "Did you manage to handle the situation?",
+    "tags": [
+      "social"
+    ],
+    "priority": true
+  },
+  {
+    "id": "p2409",
+    "fr": "J'en profite pour écouter de la musique.",
+    "en": "I'm taking the opportunity to listen to some music.",
+    "tags": [
+      "daily"
+    ],
+    "priority": true
   }
 ]
