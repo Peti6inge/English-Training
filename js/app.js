@@ -489,6 +489,7 @@ export async function bootLearning({ onRequestHome } = {}) {
     if (ev.detail.listening) setBadge("listen", `${stt.engine} · écoute`);
   });
 
+  loop.addEventListener("log", (ev) => log(ev.detail.message));
   loop.addEventListener("state", (ev) => {
     renderMachine(ev.detail.state);
     renderPhrase(ev.detail.phrase, ev.detail.state);

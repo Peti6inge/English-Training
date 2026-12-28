@@ -28,20 +28,31 @@ import com.peti6inge.englishtraining.MainActivity
 import com.peti6inge.englishtraining.R
 import java.io.File
 import java.util.concurrent.CopyOnWriteArrayList
+import kotlin.math.sqrt
 /**
  * Foreground microphone service: FR Kaldi streaming trigger + offline transcription, V3 cues.
+ * Also supports a one-shot capture (ACTION_CAPTURE_ONCE) used by the English Learning
+ * "take a note" voice command: records immediately, without waiting for the FR trigger.
  */
 class ListenService : Service() {
   companion object {
     const val ACTION_START = "com.peti6inge.englishtraining.voicenotes.START"
     const val ACTION_STOP = "com.peti6inge.englishtraining.voicenotes.STOP"
     const val ACTION_TOGGLE = "com.peti6inge.englishtraining.voicenotes.TOGGLE"
+    const val ACTION_CAPTURE_ONCE = "com.peti6inge.englishtraining.voicenotes.CAPTURE_ONCE"
+    const val EXTRA_TRIGGER_PHRASE = "triggerPhrase"
+    const val DEFAULT_ONE_SHOT_TRIGGER = "take a note"
     private const val TAG = "ListenService"
     private const val CHANNEL_ID = "voice_notes_listen"
     private const val NOTIFICATION_ID = 87
     private const val SAMPLE_RATE = 16_000
     private const val MAX_RECORD_MS = 120_000L
     private const val CHUNK_MS = 100
+    /** One-shot without the FR model: energy-based end of speech (RMS of 16-bit PCM). */
+    private const val ENERGY_SPEECH_RMS = 700.0
+    private const val ENERGY_END_SILENCE_MS = 1_500L
+    /** One-shot without the FR model: give up if nothing is said within this delay. */
+    private const val ENERGY_NO_SPEECH_MS = 8_000L
 
     @Volatile var instance: ListenService? = null
   }
@@ -61,6 +72,13 @@ class ListenService : Service() {
   private var captureStartedAt = 0L
   private var ignoreMicUntilMs = 0L
 
+  /** True while a one-shot capture (English Learning "take a note") owns the current recording. */
+  @Volatile private var oneShotActive = false
+  /** True when the one-shot started the service itself (continuous FR listening was off). */
+  @Volatile private var oneShotStandalone = false
+  private var energySpeechSeen = false
+  private var energyLastVoiceMs = 0L
+
   override fun onBind(intent: Intent?): IBinder? = null
 
   override fun onCreate() {
@@ -73,6 +91,10 @@ class ListenService : Service() {
   }
 
   override fun onDestroy() {
+    if (oneShotActive) {
+      oneShotActive = false
+      VoiceNotesBridge.completeOneShot(null, "Service d'écoute arrêté")
+    }
     stopListeningInternal()
     releaseRecognizers()
     instance = null
@@ -81,9 +103,17 @@ class ListenService : Service() {
 
   override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
     when (intent?.action) {
-      ACTION_STOP -> stopListeningInternal()
+      ACTION_STOP -> {
+        if (oneShotActive) {
+          oneShotActive = false
+          VoiceNotesBridge.completeOneShot(null, "Enregistrement interrompu")
+        }
+        stopListeningInternal()
+      }
       ACTION_TOGGLE ->
         if (running) stopListeningInternal() else startListeningInternal()
+      ACTION_CAPTURE_ONCE ->
+        startCaptureOnce(intent.getStringExtra(EXTRA_TRIGGER_PHRASE) ?: DEFAULT_ONE_SHOT_TRIGGER)
       else -> startListeningInternal()
     }
     return START_STICKY
@@ -121,6 +151,68 @@ class ListenService : Service() {
     }
   }
 
+  /**
+   * One-shot capture: jump straight into [MicPhase.CAPTURE] (start beep, record until
+   * end of speech / max duration, end beep, save). Works with or without the FR model.
+   */
+  private fun startCaptureOnce(triggerPhrase: String) {
+    // The pending caller keeps its own callback; a concurrent request is ignored.
+    if (oneShotActive) return
+    val continuousActive = running && VoiceNotesBridge.listening && worker?.isAlive == true && audioRecord != null
+    if (running && VoiceNotesBridge.listening && micPhase == MicPhase.CAPTURE) {
+      VoiceNotesBridge.completeOneShot(null, "Un enregistrement de note est déjà en cours")
+      return
+    }
+    // Continuous listening still downloading its FR model: no mic loop yet.
+    if (running && VoiceNotesBridge.listening) {
+      VoiceNotesBridge.completeOneShot(null, "Écoute Notes vocales pas encore prête")
+      return
+    }
+    oneShotActive = true
+    lastTriggerPhrase = triggerPhrase.ifBlank { DEFAULT_ONE_SHOT_TRIGGER }
+
+    if (continuousActive) {
+      // Reuse the running continuous loop: it is waiting for the FR trigger.
+      oneShotStandalone = false
+      beginCapture()
+      return
+    }
+
+    oneShotStandalone = true
+    running = true
+    startForegroundCompat(buildNotification(getString(R.string.voice_notes_notif_record)))
+    // The FR model is optional here: it only provides endpoint detection + local transcript.
+    if (downloader?.isFrOfflineReady() == true) {
+      try {
+        initRecognizers()
+      } catch (t: Throwable) {
+        Log.w(TAG, "FR model unavailable for one-shot capture, using energy endpoint", t)
+        releaseRecognizers()
+      }
+    }
+    try {
+      beginCapture()
+      startMicLoop()
+    } catch (t: Throwable) {
+      Log.e(TAG, "One-shot capture failed to start", t)
+      oneShotActive = false
+      VoiceNotesBridge.completeOneShot(null, t.message ?: "Micro indisponible")
+      stopListeningInternal()
+    }
+  }
+
+  private fun beginCapture() {
+    Thread({ RecordCue.playStartCue() }, "voice-notes-cue").start()
+    micPhase = MicPhase.CAPTURE
+    capturePcm.clear()
+    captureStartedAt = System.currentTimeMillis()
+    ignoreMicUntilMs = captureStartedAt + RecordCue.MIC_IGNORE_MS
+    energySpeechSeen = false
+    energyLastVoiceMs = captureStartedAt
+    VoiceNotesBridge.setPhase(VoiceNotesBridge.Phase.RECORDING)
+    updateNotification(getString(R.string.voice_notes_notif_record))
+  }
+
   private fun stopListeningInternal() {
     running = false
     VoiceNotesBridge.listening = false
@@ -141,7 +233,9 @@ class ListenService : Service() {
   }
 
   private fun startMicLoop() {
-    VoiceNotesBridge.setPhase(VoiceNotesBridge.Phase.LISTENING)
+    if (!(oneShotActive && oneShotStandalone)) {
+      VoiceNotesBridge.setPhase(VoiceNotesBridge.Phase.LISTENING)
+    }
     val minBuf = AudioRecord.getMinBufferSize(
       SAMPLE_RATE,
       AudioFormat.CHANNEL_IN_MONO,
@@ -169,8 +263,8 @@ class ListenService : Service() {
   }
 
   private fun processMic(bufferSamples: Int) {
-    val online = onlineRecognizer ?: return
-    val stream = online.createStream()
+    val online = onlineRecognizer
+    val stream = online?.createStream()
     val buffer = ShortArray(bufferSamples)
     try {
       while (running && !Thread.interrupted()) {
@@ -178,12 +272,13 @@ class ListenService : Service() {
         if (read <= 0) continue
         val chunk = buffer.copyOf(read)
         when (micPhase) {
-          MicPhase.TRIGGER -> processTriggerChunk(online, stream, chunk)
+          MicPhase.TRIGGER ->
+            if (online != null && stream != null) processTriggerChunk(online, stream, chunk)
           MicPhase.CAPTURE -> processCaptureChunk(chunk, online, stream)
         }
       }
     } finally {
-      stream.release()
+      stream?.release()
     }
   }
 
@@ -199,78 +294,150 @@ class ListenService : Service() {
     val match = TriggerMatcher.matchAtEnd(text)
     if (match != null) {
       lastTriggerPhrase = match.phrase
-      Thread({ RecordCue.playStartCue() }, "voice-notes-cue").start()
+      beginCapture()
       online.reset(stream)
-      micPhase = MicPhase.CAPTURE
-      capturePcm.clear()
-      captureStartedAt = System.currentTimeMillis()
-      ignoreMicUntilMs = captureStartedAt + RecordCue.MIC_IGNORE_MS
-      VoiceNotesBridge.setPhase(VoiceNotesBridge.Phase.RECORDING)
-      updateNotification(getString(R.string.voice_notes_notif_record))
     }
     if (online.isEndpoint(stream)) online.reset(stream)
   }
 
   private fun processCaptureChunk(
     chunk: ShortArray,
-    online: OnlineRecognizer,
-    stream: com.k2fsa.sherpa.onnx.OnlineStream,
+    online: OnlineRecognizer?,
+    stream: com.k2fsa.sherpa.onnx.OnlineStream?,
   ) {
-    if (System.currentTimeMillis() >= ignoreMicUntilMs) {
+    val now = System.currentTimeMillis()
+    val keep = now >= ignoreMicUntilMs
+    if (keep) {
       for (s in chunk) capturePcm.add(s)
     }
-    feedStream(stream, chunk)
-    while (online.isReady(stream)) online.decode(stream)
-    val elapsed = System.currentTimeMillis() - captureStartedAt
-    val endpoint = online.isEndpoint(stream) && capturePcm.size > SAMPLE_RATE / 2
+    val endpoint: Boolean
+    if (online != null && stream != null) {
+      feedStream(stream, chunk)
+      while (online.isReady(stream)) online.decode(stream)
+      endpoint = online.isEndpoint(stream) && capturePcm.size > SAMPLE_RATE / 2
+    } else {
+      endpoint = energyEndpoint(chunk, now, keep)
+    }
+    val elapsed = now - captureStartedAt
     if (endpoint || elapsed >= MAX_RECORD_MS) {
-      finishCapture()
-      online.reset(stream)
-      micPhase = MicPhase.TRIGGER
-      VoiceNotesBridge.setPhase(VoiceNotesBridge.Phase.LISTENING)
-      updateNotification(getString(R.string.voice_notes_notif_listen))
+      val wasOneShot = oneShotActive
+      val standalone = wasOneShot && oneShotStandalone
+      finishCapture(wasOneShot, standalone)
+      stream?.let { online?.reset(it) }
+      if (standalone) {
+        // Free the microphone right away so English Learning can resume.
+        running = false
+        stopAudioRecord()
+        micPhase = MicPhase.TRIGGER
+      } else {
+        micPhase = MicPhase.TRIGGER
+        VoiceNotesBridge.setPhase(VoiceNotesBridge.Phase.LISTENING)
+        updateNotification(getString(R.string.voice_notes_notif_listen))
+      }
     }
   }
 
-  private fun finishCapture() {
+  /** Fallback end-of-speech detection when the FR streaming model is not loaded. */
+  private fun energyEndpoint(chunk: ShortArray, now: Long, keep: Boolean): Boolean {
+    if (keep && chunk.isNotEmpty()) {
+      var sum = 0.0
+      for (s in chunk) sum += s.toDouble() * s.toDouble()
+      val rms = sqrt(sum / chunk.size)
+      if (rms >= ENERGY_SPEECH_RMS) {
+        energySpeechSeen = true
+        energyLastVoiceMs = now
+      }
+    }
+    if (energySpeechSeen) return now - energyLastVoiceMs >= ENERGY_END_SILENCE_MS
+    return now - captureStartedAt >= ENERGY_NO_SPEECH_MS
+  }
+
+  private fun finishCapture(wasOneShot: Boolean, standalone: Boolean) {
     Thread({ RecordCue.playEndCue() }, "voice-notes-cue-end").start()
     val pcm = ShortArray(capturePcm.size)
     for (i in capturePcm.indices) pcm[i] = capturePcm[i]
     capturePcm.clear()
-    if (pcm.isEmpty()) return
+    if (pcm.isEmpty()) {
+      if (wasOneShot) {
+        oneShotActive = false
+        VoiceNotesBridge.completeOneShot(null, "Aucun audio capturé")
+        if (standalone) stopStandaloneLater()
+      }
+      return
+    }
     Thread(
         {
-          transcribeAndSave(pcm)
+          transcribeAndSave(pcm, wasOneShot, standalone)
         },
         "voice-notes-transcribe",
       )
       .start()
   }
 
-  private fun transcribeAndSave(pcm: ShortArray) {
+  private fun transcribeAndSave(pcm: ShortArray, wasOneShot: Boolean, standalone: Boolean) {
+    var saved: RecordingStore.Entry? = null
+    var error: String? = null
     try {
       VoiceNotesBridge.setPhase(VoiceNotesBridge.Phase.TRANSCRIBING)
-      val offline = offlineRecognizer ?: initOfflineRecognizer()
-      val oStream = offline.createStream()
-      val floats = FloatArray(pcm.size) { pcm[it] / 32768.0f }
-      oStream.acceptWaveform(floats, SAMPLE_RATE)
-      offline.decode(oStream)
-      val text = offline.getResult(oStream).text.trim()
-      oStream.release()
+      var text = ""
+      // Local FR transcription only if the offline model is already present; otherwise the
+      // .wav is still saved (empty transcript) and the 21h routine transcribes it.
+      if (offlineRecognizer != null || downloader?.isFrOfflineReady() == true) {
+        try {
+          val offline = offlineRecognizer ?: initOfflineRecognizer()
+          offlineRecognizer = offline
+          val oStream = offline.createStream()
+          val floats = FloatArray(pcm.size) { pcm[it] / 32768.0f }
+          oStream.acceptWaveform(floats, SAMPLE_RATE)
+          offline.decode(oStream)
+          text = offline.getResult(oStream).text.trim()
+          oStream.release()
+        } catch (t: Throwable) {
+          if (!wasOneShot) throw t
+          Log.w(TAG, "One-shot local transcription failed, saving audio only", t)
+          text = ""
+        }
+      } else if (!wasOneShot) {
+        check(false) { "FR model missing" }
+      }
       val entry =
         recordingStore?.save(
           pcm,
           SAMPLE_RATE,
           text,
           lastTriggerPhrase,
-        ) ?: return
-      VoiceNotesBridge.emitNoteSaved(entry.id, entry.transcript)
-      VoiceNotesBridge.setPhase(VoiceNotesBridge.Phase.LISTENING)
+        )
+      if (entry == null) {
+        error = "Sauvegarde impossible"
+      } else {
+        saved = entry
+        VoiceNotesBridge.emitNoteSaved(entry.id, entry.transcript)
+      }
+      VoiceNotesBridge.setPhase(
+        if (standalone) VoiceNotesBridge.Phase.IDLE else VoiceNotesBridge.Phase.LISTENING,
+      )
     } catch (t: Throwable) {
       Log.e(TAG, "Transcription failed", t)
+      error = t.message ?: "Transcription échouée"
       VoiceNotesBridge.setPhase(VoiceNotesBridge.Phase.ERROR, t.message)
-      VoiceNotesBridge.setPhase(VoiceNotesBridge.Phase.LISTENING)
+      if (!standalone) VoiceNotesBridge.setPhase(VoiceNotesBridge.Phase.LISTENING)
+    } finally {
+      if (wasOneShot) {
+        oneShotActive = false
+        VoiceNotesBridge.completeOneShot(saved, if (saved == null) error ?: "Note non enregistrée" else null)
+      }
+      if (standalone) stopStandaloneLater()
     }
+  }
+
+  /** Stops a service that was started only for a one-shot capture (continuous listening was off). */
+  private fun stopStandaloneLater() {
+    oneShotStandalone = false
+    if (VoiceNotesBridge.listening) return
+    running = false
+    stopAudioRecord()
+    stopForeground(STOP_FOREGROUND_REMOVE)
+    stopSelf()
   }
 
   private fun feedStream(stream: com.k2fsa.sherpa.onnx.OnlineStream, chunk: ShortArray) {

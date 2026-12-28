@@ -13,6 +13,20 @@ import { detectCommand, detectCommandOnPhysicalNext, stripCommands } from "./com
 import { isMatch } from "./fuzzy.js";
 import { queue, applyAttempt } from "./queue.js";
 import { storage } from "./storage.js";
+import { getVoiceNotes } from "./voicenotes-native.js";
+import { loadDriveSettings } from "./voicenotes-drive.js";
+import { isVoiceNotesAutoSyncBound } from "./voicenotes-app.js";
+
+/** Safety net: never leave the learning session stuck if the native capture never answers. */
+const TAKE_NOTE_TIMEOUT_MS = 180_000;
+
+function _withTimeout(promise, ms) {
+  let timer;
+  const timeout = new Promise((_, reject) => {
+    timer = setTimeout(() => reject(new Error("délai de prise de note dépassé")), ms);
+  });
+  return Promise.race([promise, timeout]).finally(() => clearTimeout(timer));
+}
 
 function sleep(ms) {
   return new Promise((resolve) => setTimeout(resolve, ms));
@@ -274,6 +288,7 @@ export class LoopManager extends EventTarget {
     } else if (command.type === "PREVIOUS") await this._onPrevious();
     else if (command.type === "REMIND") await this._onRemind(command);
     else if (command.type === "DONT_REMIND") await this._onDontRemind();
+    else if (command.type === "TAKE_NOTE") await this._onTakeNote();
   }
 
   async _finalizeAttempt(spokenRaw, { force = false } = {}) {
@@ -356,6 +371,66 @@ export class LoopManager extends EventTarget {
     if (!this.running) return;
     this.setState(LOOP_STATES.CORRECTION, { phrase });
     this._resumeMic();
+  }
+
+  /**
+   * "Take a note" during an English Learning session: pause the learning mic, record one
+   * note through the Notes vocales pipeline (one-shot, no FR trigger), optionally sync it
+   * to Drive, then resume the same phrase in the same phase. Never touches the SRS score.
+   */
+  async _onTakeNote() {
+    const returnState =
+      this.state === LOOP_STATES.CORRECTION ? LOOP_STATES.CORRECTION : LOOP_STATES.LISTENING;
+    const phrase = queue.current();
+    stt.clearBuffer();
+    // pause() keeps the native AudioRecord open (muted); stop() releases it for ListenService.
+    await stt.pause();
+    await stt.stop();
+    try {
+      const native = getVoiceNotes();
+      if (!native || typeof native.captureSingleNote !== "function") {
+        this._emit("log", {
+          level: "warn",
+          message: "Prise de note indisponible : application Android requise.",
+        });
+      } else {
+        this._emit("log", { level: "info", message: "Prise de note : enregistrement…" });
+        const note = await _withTimeout(native.captureSingleNote("take a note"), TAKE_NOTE_TIMEOUT_MS);
+        if (note?.id) {
+          this._emit("log", {
+            level: "info",
+            message: note.transcript ? "Note enregistrée : " + note.transcript : "Note enregistrée.",
+          });
+          this._syncCapturedNote(note.id, native);
+        } else {
+          this._emit("log", { level: "warn", message: "Note non enregistrée." });
+        }
+      }
+    } catch (err) {
+      this._emit("log", {
+        level: "warn",
+        message: "Prise de note échouée : " + (err?.message || err),
+      });
+    }
+    if (!this.running) return;
+    stt.clearBuffer();
+    this.setState(returnState, { phrase });
+    this._resumeMic();
+  }
+
+  /** Sends the note to Drive when auto-sync is enabled, unless the Notes vocales UI already does it. */
+  _syncCapturedNote(id, native) {
+    const { webhookUrl, autoSync } = loadDriveSettings();
+    if (!autoSync || !webhookUrl || isVoiceNotesAutoSyncBound()) return;
+    Promise.resolve()
+      .then(() => native.syncToDriveWebhook(id, webhookUrl, ""))
+      .then(() => this._emit("log", { level: "info", message: "Note envoyée sur Google Drive." }))
+      .catch((err) => {
+        this._emit("log", {
+          level: "warn",
+          message: "Sync Drive de la note échouée : " + (err?.message || err),
+        });
+      });
   }
 
   async _onPrevious() {
