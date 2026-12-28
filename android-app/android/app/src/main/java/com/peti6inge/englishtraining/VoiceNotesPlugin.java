@@ -188,6 +188,56 @@ public class VoiceNotesPlugin extends Plugin {
     }
   }
 
+  /**
+   * One-shot note capture for the English Learning "take a note" command: records immediately
+   * (no FR trigger), saves the note, releases the mic, then resolves with the saved entry.
+   */
+  @PluginMethod
+  public void captureSingleNote(PluginCall call) {
+    if (getPermissionState(MIC_ALIAS) != PermissionState.GRANTED) {
+      requestPermissionForAlias(MIC_ALIAS, call, "captureSingleNoteAfterPermission");
+      return;
+    }
+    captureSingleNoteGranted(call);
+  }
+
+  @PermissionCallback
+  private void captureSingleNoteAfterPermission(PluginCall call) {
+    if (getPermissionState(MIC_ALIAS) != PermissionState.GRANTED) {
+      call.reject("Micro refusé");
+      return;
+    }
+    captureSingleNoteGranted(call);
+  }
+
+  private void captureSingleNoteGranted(PluginCall call) {
+    if (VoiceNotesBridge.INSTANCE.hasOneShotListener()) {
+      call.reject("Une prise de note est déjà en cours");
+      return;
+    }
+    releaseLearningMic();
+    String trigger = call.getString("triggerPhrase", ListenService.DEFAULT_ONE_SHOT_TRIGGER);
+    VoiceNotesBridge.INSTANCE.setOneShotListener(
+        (entry, error) -> {
+          if (entry == null) {
+            call.reject(error != null ? error : "Note non enregistrée");
+            return;
+          }
+          JSObject ret = entryToJson(entry);
+          ret.put("ok", true);
+          call.resolve(ret);
+        });
+    try {
+      Intent intent = new Intent(getContext(), ListenService.class);
+      intent.setAction(ListenService.ACTION_CAPTURE_ONCE);
+      intent.putExtra(ListenService.EXTRA_TRIGGER_PHRASE, trigger);
+      ContextCompat.startForegroundService(getContext(), intent);
+    } catch (Exception e) {
+      VoiceNotesBridge.INSTANCE.clearOneShotListener();
+      call.reject(e.getMessage() != null ? e.getMessage() : "Démarrage de l'enregistrement impossible");
+    }
+  }
+
   @PluginMethod
   public void stopListening(PluginCall call) {
     Intent intent = new Intent(getContext(), ListenService.class);

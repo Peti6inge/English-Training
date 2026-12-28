@@ -29,6 +29,10 @@ export function getVoiceNotes() {
     downloadModels: () => p.downloadModels(),
     startListening: () => p.startListening(),
     stopListening: () => p.stopListening(),
+    captureSingleNote: (triggerPhrase = "take a note") =>
+      typeof p.captureSingleNote === "function"
+        ? p.captureSingleNote({ triggerPhrase })
+        : Promise.reject(new Error("captureSingleNote indisponible (APK à mettre à jour)")),
     listRecordings: () => p.listRecordings(),
     getRecordingAudio: (id) => p.getRecordingAudio({ id }),
     deleteRecording: (id) => p.deleteRecording({ id }),

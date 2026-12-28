@@ -88,7 +88,7 @@ export const CONFIG = {
 
   COMMANDS: {
     /** During answer capture: navigation / replay by voice or volant. */
-    listening: ["PREVIOUS", "REPEAT_FRENCH", "NEXT"],
+    listening: ["PREVIOUS", "REPEAT_FRENCH", "NEXT", "TAKE_NOTE"],
     /** Available after validation — correction / navigation phase. */
     correction: [
       "REPEAT_FRENCH",
@@ -98,8 +98,16 @@ export const CONFIG = {
       "REMIND",
       "DONT_REMIND",
       "STOP",
+      "TAKE_NOTE",
     ],
     aliases: {
+      /** English Learning session: record a voice note via the Notes vocales pipeline. */
+      take_note: [
+        /\btake\s+a\s+note\b/i,
+        /\btake\s+notes?\b/i,
+        /\btaking\s+(?:a\s+)?notes?\b/i,
+        /\bmake\s+a\s+note\b/i,
+      ],
       stop: [/\bstop\b/i],
       dont_remind: [/\b(?:enough|he\s+knows?|you\s+know)\b/i],
       repeat_english: [VOICE_REPEAT_ENGLISH, VOICE_REPEAT_BARE],

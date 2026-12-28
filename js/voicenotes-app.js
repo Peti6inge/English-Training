@@ -8,6 +8,12 @@ import {
 
 const $ = (id) => document.getElementById(id);
 
+/** True once the Notes vocales UI listens to note events (it then handles Drive auto-sync itself). */
+let noteAutoSyncBound = false;
+export function isVoiceNotesAutoSyncBound() {
+  return noteAutoSyncBound;
+}
+
 function fmtTime(ms) {
   if (!ms) return "";
   try {
@@ -264,6 +270,7 @@ export async function bootVoiceNotes({ onRequestHome } = {}) {
         void refreshState();
       }),
     );
+    noteAutoSyncBound = true;
     unsub.push(
       native.onNote(async (ev) => {
         await loadRecordings();

@@ -6,7 +6,7 @@
  */
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
-import { detectCommand } from "./commands.js";
+import { detectCommand, stripCommands } from "./commands.js";
 
 describe("correction voice commands (immediate dispatch)", () => {
   const cases = [
@@ -75,5 +75,43 @@ describe("correction voice commands (immediate dispatch)", () => {
       assert.equal(detectCommand(command, { phase: "listening" })?.type, "REPEAT_FRENCH", command);
       assert.equal(detectCommand(command, { phase: "correction" })?.type, "REPEAT_FRENCH", command);
     }
+  });
+});
+
+describe("take a note (English Learning session)", () => {
+  const variants = ["take a note", "take note", "take notes", "taking notes", "taking a note", "make a note"];
+
+  for (const buffer of variants) {
+    for (const phase of ["listening", "correction"]) {
+      it(`detects TAKE_NOTE for "${buffer}" in ${phase}`, () => {
+        assert.equal(detectCommand(buffer, { phase })?.type, "TAKE_NOTE");
+      });
+    }
+  }
+
+  it("detects TAKE_NOTE at the end of a longer utterance and keeps the text before", () => {
+    const command = detectCommand("the weather is nice take a note", { phase: "listening" });
+    assert.equal(command?.type, "TAKE_NOTE");
+    assert.equal(command?.before, "the weather is nice");
+  });
+
+  it("ignores take a note in the middle of an utterance", () => {
+    assert.equal(detectCommand("take a note please", { phase: "listening" }), null);
+  });
+
+  it("does not treat note alone as TAKE_NOTE", () => {
+    assert.equal(detectCommand("note", { phase: "correction" }), null);
+  });
+
+  it("keeps existing commands unchanged", () => {
+    assert.equal(detectCommand("next", { phase: "listening" })?.type, "NEXT");
+    assert.equal(detectCommand("previous", { phase: "correction" })?.type, "PREVIOUS");
+    assert.equal(detectCommand("enough", { phase: "correction" })?.type, "DONT_REMIND");
+  });
+
+  it("stripCommands removes a trailing take-a-note variant", () => {
+    assert.equal(stripCommands("hello there take a note"), "hello there");
+    assert.equal(stripCommands("hello there make a note"), "hello there");
+    assert.equal(stripCommands("take notes"), "");
   });
 });

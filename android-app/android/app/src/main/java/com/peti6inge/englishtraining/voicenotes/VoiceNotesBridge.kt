@@ -23,6 +23,13 @@ object VoiceNotesBridge {
   @Volatile var lastError: String? = null
 
   @Volatile private var plugin: VoiceNotesPlugin? = null
+
+  /** Completion callback for a one-shot capture (English Learning "take a note"). */
+  fun interface OneShotListener {
+    fun onOneShotComplete(entry: RecordingStore.Entry?, error: String?)
+  }
+
+  private var oneShotListener: OneShotListener? = null
   private val serviceListeners = CopyOnWriteArrayList<(Phase) -> Unit>()
 
   fun attachPlugin(p: VoiceNotesPlugin?) {
@@ -48,6 +55,33 @@ object VoiceNotesBridge {
     if (error != null) lastError = error
     serviceListeners.forEach { it.invoke(next) }
     plugin?.emitState()
+  }
+
+  /** Registers the callback; a previous pending callback is failed first. */
+  @Synchronized
+  fun setOneShotListener(listener: OneShotListener?) {
+    val previous = oneShotListener
+    oneShotListener = listener
+    previous?.onOneShotComplete(null, "Prise de note remplacée")
+  }
+
+  /** Drops the pending callback without notifying it. */
+  @Synchronized
+  fun clearOneShotListener() {
+    oneShotListener = null
+  }
+
+  fun hasOneShotListener(): Boolean = synchronized(this) { oneShotListener != null }
+
+  /** Delivers the one-shot result once (saved entry, or null + error). */
+  fun completeOneShot(entry: RecordingStore.Entry?, error: String?) {
+    val listener =
+      synchronized(this) {
+        val l = oneShotListener
+        oneShotListener = null
+        l
+      }
+    listener?.onOneShotComplete(entry, error)
   }
 
   fun emitPartial(text: String) {

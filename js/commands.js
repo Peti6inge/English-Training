@@ -5,9 +5,10 @@
 
 import { CONFIG } from "./config.js";
 
-const ORDER = ["dont_remind", "repeat_english", "repeat_french", "previous", "next", "remind", "stop"];
+const ORDER = ["take_note", "dont_remind", "repeat_english", "repeat_french", "previous", "next", "remind", "stop"];
 
 const TYPE_MAP = {
+  take_note: "TAKE_NOTE",
   dont_remind: "DONT_REMIND",
   repeat_english: "REPEAT_ENGLISH",
   repeat_french: "REPEAT_FRENCH",
