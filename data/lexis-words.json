@@ -3505,5 +3505,3505 @@
     "rank": 501,
     "translationFr": "remboursement",
     "example": "I asked for a refund."
+  },
+  {
+    "id": "502",
+    "word": "abroad",
+    "rank": 502,
+    "translationFr": "à l'étranger",
+    "example": "She studied abroad for a year."
+  },
+  {
+    "id": "503",
+    "word": "luggage",
+    "rank": 503,
+    "translationFr": "bagages",
+    "example": "Our luggage arrived late."
+  },
+  {
+    "id": "504",
+    "word": "departure",
+    "rank": 504,
+    "translationFr": "départ",
+    "example": "The departure was delayed by an hour."
+  },
+  {
+    "id": "505",
+    "word": "passport",
+    "rank": 505,
+    "translationFr": "passeport",
+    "example": "Don't forget your passport."
+  },
+  {
+    "id": "506",
+    "word": "visa",
+    "rank": 506,
+    "translationFr": "visa",
+    "example": "You need a visa to enter."
+  },
+  {
+    "id": "507",
+    "word": "customs",
+    "rank": 507,
+    "translationFr": "douane",
+    "example": "We went through customs quickly."
+  },
+  {
+    "id": "508",
+    "word": "border",
+    "rank": 508,
+    "translationFr": "frontière",
+    "example": "They crossed the border at dawn."
+  },
+  {
+    "id": "509",
+    "word": "journey",
+    "rank": 509,
+    "translationFr": "voyage / trajet",
+    "example": "The journey took three hours."
+  },
+  {
+    "id": "510",
+    "word": "sightseeing",
+    "rank": 510,
+    "translationFr": "visite touristique",
+    "example": "We went sightseeing in the morning."
+  },
+  {
+    "id": "511",
+    "word": "landmark",
+    "rank": 511,
+    "translationFr": "monument / point de repère",
+    "example": "The tower is a famous landmark."
+  },
+  {
+    "id": "512",
+    "word": "itinerary",
+    "rank": 512,
+    "translationFr": "itinéraire",
+    "example": "Our itinerary includes two cities."
+  },
+  {
+    "id": "513",
+    "word": "destination",
+    "rank": 513,
+    "translationFr": "destination",
+    "example": "Paris is a popular destination."
+  },
+  {
+    "id": "514",
+    "word": "accommodation",
+    "rank": 514,
+    "translationFr": "hébergement",
+    "example": "We booked accommodation near the beach."
+  },
+  {
+    "id": "515",
+    "word": "check-in",
+    "rank": 515,
+    "translationFr": "enregistrement",
+    "example": "Check-in opens two hours before departure."
+  },
+  {
+    "id": "516",
+    "word": "cruise",
+    "rank": 516,
+    "translationFr": "croisière",
+    "example": "They went on a cruise in the Mediterranean."
+  },
+  {
+    "id": "517",
+    "word": "commute",
+    "rank": 517,
+    "translationFr": "trajet domicile-travail",
+    "example": "My commute takes forty minutes."
+  },
+  {
+    "id": "518",
+    "word": "roundabout",
+    "rank": 518,
+    "translationFr": "rond-point",
+    "example": "Take the second exit at the roundabout."
+  },
+  {
+    "id": "519",
+    "word": "pedestrian",
+    "rank": 519,
+    "translationFr": "piéton",
+    "example": "This street is for pedestrians only."
+  },
+  {
+    "id": "520",
+    "word": "fare",
+    "rank": 520,
+    "translationFr": "tarif / prix du billet",
+    "example": "The bus fare went up."
+  },
+  {
+    "id": "521",
+    "word": "currency",
+    "rank": 521,
+    "translationFr": "devise / monnaie",
+    "example": "You can exchange currency at the airport."
+  },
+  {
+    "id": "522",
+    "word": "exchange rate",
+    "rank": 522,
+    "translationFr": "taux de change",
+    "example": "The exchange rate is better downtown."
+  },
+  {
+    "id": "523",
+    "word": "overseas",
+    "rank": 523,
+    "translationFr": "à l'étranger / outre-mer",
+    "example": "He works overseas most of the year."
+  },
+  {
+    "id": "524",
+    "word": "layover",
+    "rank": 524,
+    "translationFr": "escale",
+    "example": "We had a short layover in Lisbon."
+  },
+  {
+    "id": "525",
+    "word": "jet lag",
+    "rank": 525,
+    "translationFr": "décalage horaire",
+    "example": "Jet lag made me tired all day."
+  },
+  {
+    "id": "526",
+    "word": "scenic",
+    "rank": 526,
+    "translationFr": "pittoresque",
+    "example": "We took the scenic route."
+  },
+  {
+    "id": "527",
+    "word": "remote",
+    "rank": 527,
+    "translationFr": "isolé / éloigné",
+    "example": "They live in a remote village."
+  },
+  {
+    "id": "528",
+    "word": "shore",
+    "rank": 528,
+    "translationFr": "rivage",
+    "example": "Waves broke on the shore."
+  },
+  {
+    "id": "529",
+    "word": "tide",
+    "rank": 529,
+    "translationFr": "marée",
+    "example": "The tide comes in twice a day."
+  },
+  {
+    "id": "530",
+    "word": "forecast",
+    "rank": 530,
+    "translationFr": "prévision",
+    "example": "The forecast says it will rain."
+  },
+  {
+    "id": "531",
+    "word": "frost",
+    "rank": 531,
+    "translationFr": "gel / givre",
+    "example": "Frost covered the windows."
+  },
+  {
+    "id": "532",
+    "word": "drought",
+    "rank": 532,
+    "translationFr": "sécheresse",
+    "example": "The drought lasted three months."
+  },
+  {
+    "id": "533",
+    "word": "flood",
+    "rank": 533,
+    "translationFr": "inondation",
+    "example": "The flood destroyed the bridge."
+  },
+  {
+    "id": "534",
+    "word": "heatwave",
+    "rank": 534,
+    "translationFr": "canicule",
+    "example": "The heatwave lasted a week."
+  },
+  {
+    "id": "535",
+    "word": "breeze",
+    "rank": 535,
+    "translationFr": "brise",
+    "example": "A cool breeze came from the sea."
+  },
+  {
+    "id": "536",
+    "word": "humidity",
+    "rank": 536,
+    "translationFr": "humidité",
+    "example": "Humidity makes the heat worse."
+  },
+  {
+    "id": "537",
+    "word": "climate",
+    "rank": 537,
+    "translationFr": "climat",
+    "example": "The climate is mild here."
+  },
+  {
+    "id": "538",
+    "word": "colleague",
+    "rank": 538,
+    "translationFr": "collègue",
+    "example": "I discussed the plan with a colleague."
+  },
+  {
+    "id": "539",
+    "word": "supervisor",
+    "rank": 539,
+    "translationFr": "superviseur",
+    "example": "Ask your supervisor before you leave."
+  },
+  {
+    "id": "540",
+    "word": "workforce",
+    "rank": 540,
+    "translationFr": "main-d'œuvre",
+    "example": "The workforce grew by ten percent."
+  },
+  {
+    "id": "541",
+    "word": "recruitment",
+    "rank": 541,
+    "translationFr": "recrutement",
+    "example": "Recruitment starts in January."
+  },
+  {
+    "id": "542",
+    "word": "applicant",
+    "rank": 542,
+    "translationFr": "candidat",
+    "example": "Each applicant had an interview."
+  },
+  {
+    "id": "543",
+    "word": "wage",
+    "rank": 543,
+    "translationFr": "salaire / paie",
+    "example": "The minimum wage was raised."
+  },
+  {
+    "id": "544",
+    "word": "promotion",
+    "rank": 544,
+    "translationFr": "promotion",
+    "example": "She got a promotion last month."
+  },
+  {
+    "id": "545",
+    "word": "profession",
+    "rank": 545,
+    "translationFr": "profession",
+    "example": "Teaching is a demanding profession."
+  },
+  {
+    "id": "546",
+    "word": "deadline",
+    "rank": 546,
+    "translationFr": "date limite",
+    "example": "The deadline is next Friday."
+  },
+  {
+    "id": "547",
+    "word": "agenda",
+    "rank": 547,
+    "translationFr": "ordre du jour",
+    "example": "The budget is first on the agenda."
+  },
+  {
+    "id": "548",
+    "word": "proposal",
+    "rank": 548,
+    "translationFr": "proposition",
+    "example": "The board accepted our proposal."
+  },
+  {
+    "id": "549",
+    "word": "negotiation",
+    "rank": 549,
+    "translationFr": "négociation",
+    "example": "The negotiation lasted all afternoon."
+  },
+  {
+    "id": "550",
+    "word": "supplier",
+    "rank": 550,
+    "translationFr": "fournisseur",
+    "example": "Our supplier delivers on Mondays."
+  },
+  {
+    "id": "551",
+    "word": "shareholder",
+    "rank": 551,
+    "translationFr": "actionnaire",
+    "example": "Shareholders voted on the plan."
+  },
+  {
+    "id": "552",
+    "word": "investor",
+    "rank": 552,
+    "translationFr": "investisseur",
+    "example": "Investors expect steady growth."
+  },
+  {
+    "id": "553",
+    "word": "expense",
+    "rank": 553,
+    "translationFr": "dépense",
+    "example": "Travel expenses are covered."
+  },
+  {
+    "id": "554",
+    "word": "revenue",
+    "rank": 554,
+    "translationFr": "chiffre d'affaires / recettes",
+    "example": "Revenue rose by five percent."
+  },
+  {
+    "id": "555",
+    "word": "invoice",
+    "rank": 555,
+    "translationFr": "facture",
+    "example": "Please pay the invoice this week."
+  },
+  {
+    "id": "556",
+    "word": "receipt",
+    "rank": 556,
+    "translationFr": "reçu",
+    "example": "Keep the receipt for your records."
+  },
+  {
+    "id": "557",
+    "word": "savings",
+    "rank": 557,
+    "translationFr": "économies",
+    "example": "She used her savings for the trip."
+  },
+  {
+    "id": "558",
+    "word": "investment",
+    "rank": 558,
+    "translationFr": "investissement",
+    "example": "The investment paid off."
+  },
+  {
+    "id": "559",
+    "word": "interest rate",
+    "rank": 559,
+    "translationFr": "taux d'intérêt",
+    "example": "The interest rate fell slightly."
+  },
+  {
+    "id": "560",
+    "word": "workplace",
+    "rank": 560,
+    "translationFr": "lieu de travail",
+    "example": "The workplace is quiet in the morning."
+  },
+  {
+    "id": "561",
+    "word": "overtime",
+    "rank": 561,
+    "translationFr": "heures supplémentaires",
+    "example": "She worked overtime to finish."
+  },
+  {
+    "id": "562",
+    "word": "workload",
+    "rank": 562,
+    "translationFr": "charge de travail",
+    "example": "My workload doubled this month."
+  },
+  {
+    "id": "563",
+    "word": "productivity",
+    "rank": 563,
+    "translationFr": "productivité",
+    "example": "New tools improved productivity."
+  },
+  {
+    "id": "564",
+    "word": "efficiency",
+    "rank": 564,
+    "translationFr": "efficacité",
+    "example": "The new process increased efficiency."
+  },
+  {
+    "id": "565",
+    "word": "feedback",
+    "rank": 565,
+    "translationFr": "retour / commentaires",
+    "example": "We welcome your feedback."
+  },
+  {
+    "id": "566",
+    "word": "strategy",
+    "rank": 566,
+    "translationFr": "stratégie",
+    "example": "The strategy focuses on quality."
+  },
+  {
+    "id": "567",
+    "word": "leadership",
+    "rank": 567,
+    "translationFr": "leadership / direction",
+    "example": "Good leadership builds trust."
+  },
+  {
+    "id": "568",
+    "word": "headquarters",
+    "rank": 568,
+    "translationFr": "siège social",
+    "example": "The headquarters moved to Lyon."
+  },
+  {
+    "id": "569",
+    "word": "entrepreneur",
+    "rank": 569,
+    "translationFr": "entrepreneur",
+    "example": "The entrepreneur launched a new brand."
+  },
+  {
+    "id": "570",
+    "word": "freelance",
+    "rank": 570,
+    "translationFr": "indépendant / freelance",
+    "example": "She works freelance from home."
+  },
+  {
+    "id": "571",
+    "word": "resignation",
+    "rank": 571,
+    "translationFr": "démission",
+    "example": "He handed in his resignation."
+  },
+  {
+    "id": "572",
+    "word": "dismissal",
+    "rank": 572,
+    "translationFr": "licenciement",
+    "example": "The dismissal was challenged in court."
+  },
+  {
+    "id": "573",
+    "word": "retirement",
+    "rank": 573,
+    "translationFr": "retraite",
+    "example": "She is planning her retirement."
+  },
+  {
+    "id": "574",
+    "word": "unemployment",
+    "rank": 574,
+    "translationFr": "chômage",
+    "example": "Unemployment fell this quarter."
+  },
+  {
+    "id": "575",
+    "word": "vacancy",
+    "rank": 575,
+    "translationFr": "poste vacant",
+    "example": "There is a vacancy in marketing."
+  },
+  {
+    "id": "576",
+    "word": "qualification",
+    "rank": 576,
+    "translationFr": "qualification / diplôme",
+    "example": "The job requires a teaching qualification."
+  },
+  {
+    "id": "577",
+    "word": "internship",
+    "rank": 577,
+    "translationFr": "stage",
+    "example": "She did an internship in publishing."
+  },
+  {
+    "id": "578",
+    "word": "apprenticeship",
+    "rank": 578,
+    "translationFr": "apprentissage",
+    "example": "He started an apprenticeship at sixteen."
+  },
+  {
+    "id": "579",
+    "word": "anxiety",
+    "rank": 579,
+    "translationFr": "anxiété",
+    "example": "Breathing slowly can ease anxiety."
+  },
+  {
+    "id": "580",
+    "word": "grief",
+    "rank": 580,
+    "translationFr": "chagrin / deuil",
+    "example": "They shared their grief quietly."
+  },
+  {
+    "id": "581",
+    "word": "loneliness",
+    "rank": 581,
+    "translationFr": "solitude",
+    "example": "Loneliness can affect anyone."
+  },
+  {
+    "id": "582",
+    "word": "disappointment",
+    "rank": 582,
+    "translationFr": "déception",
+    "example": "He hid his disappointment."
+  },
+  {
+    "id": "583",
+    "word": "frustration",
+    "rank": 583,
+    "translationFr": "frustration",
+    "example": "She sighed in frustration."
+  },
+  {
+    "id": "584",
+    "word": "embarrassment",
+    "rank": 584,
+    "translationFr": "gêne / embarras",
+    "example": "He blushed with embarrassment."
+  },
+  {
+    "id": "585",
+    "word": "guilt",
+    "rank": 585,
+    "translationFr": "culpabilité",
+    "example": "She felt guilt about the mistake."
+  },
+  {
+    "id": "586",
+    "word": "envy",
+    "rank": 586,
+    "translationFr": "envie / jalousie",
+    "example": "She felt a pang of envy."
+  },
+  {
+    "id": "587",
+    "word": "jealousy",
+    "rank": 587,
+    "translationFr": "jalousie",
+    "example": "Jealousy damaged their friendship."
+  },
+  {
+    "id": "588",
+    "word": "generosity",
+    "rank": 588,
+    "translationFr": "générosité",
+    "example": "Their generosity helped the shelter."
+  },
+  {
+    "id": "589",
+    "word": "gratitude",
+    "rank": 589,
+    "translationFr": "gratitude",
+    "example": "She expressed her gratitude."
+  },
+  {
+    "id": "590",
+    "word": "empathy",
+    "rank": 590,
+    "translationFr": "empathie",
+    "example": "Empathy helps you understand others."
+  },
+  {
+    "id": "591",
+    "word": "compassion",
+    "rank": 591,
+    "translationFr": "compassion",
+    "example": "He showed compassion to the victims."
+  },
+  {
+    "id": "592",
+    "word": "affection",
+    "rank": 592,
+    "translationFr": "affection",
+    "example": "She spoke of him with affection."
+  },
+  {
+    "id": "593",
+    "word": "enthusiasm",
+    "rank": 593,
+    "translationFr": "enthousiasme",
+    "example": "She started the project with enthusiasm."
+  },
+  {
+    "id": "594",
+    "word": "curiosity",
+    "rank": 594,
+    "translationFr": "curiosité",
+    "example": "Curiosity drives good research."
+  },
+  {
+    "id": "595",
+    "word": "boredom",
+    "rank": 595,
+    "translationFr": "ennui",
+    "example": "Boredom made the afternoon feel long."
+  },
+  {
+    "id": "596",
+    "word": "anxious",
+    "rank": 596,
+    "translationFr": "anxieux",
+    "example": "He felt anxious before the exam."
+  },
+  {
+    "id": "597",
+    "word": "furious",
+    "rank": 597,
+    "translationFr": "furieux",
+    "example": "She was furious about the delay."
+  },
+  {
+    "id": "598",
+    "word": "delighted",
+    "rank": 598,
+    "translationFr": "ravi",
+    "example": "We were delighted to see you."
+  },
+  {
+    "id": "599",
+    "word": "grateful",
+    "rank": 599,
+    "translationFr": "reconnaissant",
+    "example": "I am grateful for your help."
+  },
+  {
+    "id": "600",
+    "word": "ashamed",
+    "rank": 600,
+    "translationFr": "honteux",
+    "example": "He felt ashamed of his behaviour."
+  },
+  {
+    "id": "601",
+    "word": "homesick",
+    "rank": 601,
+    "translationFr": "nostalgique de chez soi",
+    "example": "She felt homesick during the trip."
+  },
+  {
+    "id": "602",
+    "word": "overwhelmed",
+    "rank": 602,
+    "translationFr": "dépassé / submergé",
+    "example": "I felt overwhelmed by the workload."
+  },
+  {
+    "id": "603",
+    "word": "relieved",
+    "rank": 603,
+    "translationFr": "soulagé",
+    "example": "We were relieved to find the keys."
+  },
+  {
+    "id": "604",
+    "word": "frustrated",
+    "rank": 604,
+    "translationFr": "frustré",
+    "example": "He grew frustrated with the delays."
+  },
+  {
+    "id": "605",
+    "word": "cheerful",
+    "rank": 605,
+    "translationFr": "joyeux / enjoué",
+    "example": "He greeted us with a cheerful smile."
+  },
+  {
+    "id": "606",
+    "word": "gloomy",
+    "rank": 606,
+    "translationFr": "morose / sombre",
+    "example": "The weather made everyone gloomy."
+  },
+  {
+    "id": "607",
+    "word": "stubborn",
+    "rank": 607,
+    "translationFr": "têtu",
+    "example": "He is too stubborn to apologize."
+  },
+  {
+    "id": "608",
+    "word": "generous",
+    "rank": 608,
+    "translationFr": "généreux",
+    "example": "They were generous with their time."
+  },
+  {
+    "id": "609",
+    "word": "selfish",
+    "rank": 609,
+    "translationFr": "égoïste",
+    "example": "It was selfish to keep everything."
+  },
+  {
+    "id": "610",
+    "word": "sincere",
+    "rank": 610,
+    "translationFr": "sincère",
+    "example": "Please accept my sincere apologies."
+  },
+  {
+    "id": "611",
+    "word": "loyal",
+    "rank": 611,
+    "translationFr": "fidèle / loyal",
+    "example": "The dog remained loyal."
+  },
+  {
+    "id": "612",
+    "word": "reliable",
+    "rank": 612,
+    "translationFr": "fiable",
+    "example": "She is a reliable friend."
+  },
+  {
+    "id": "613",
+    "word": "thoughtful",
+    "rank": 613,
+    "translationFr": "attentionné / réfléchi",
+    "example": "It was thoughtful of you to call."
+  },
+  {
+    "id": "614",
+    "word": "considerate",
+    "rank": 614,
+    "translationFr": "prévenant",
+    "example": "Be considerate of your neighbours."
+  },
+  {
+    "id": "615",
+    "word": "humble",
+    "rank": 615,
+    "translationFr": "humble",
+    "example": "She stayed humble despite success."
+  },
+  {
+    "id": "616",
+    "word": "arrogant",
+    "rank": 616,
+    "translationFr": "arrogant",
+    "example": "His arrogant tone annoyed us."
+  },
+  {
+    "id": "617",
+    "word": "ambitious",
+    "rank": 617,
+    "translationFr": "ambitieux",
+    "example": "She is ambitious and hardworking."
+  },
+  {
+    "id": "618",
+    "word": "determined",
+    "rank": 618,
+    "translationFr": "déterminé",
+    "example": "He is determined to finish."
+  },
+  {
+    "id": "619",
+    "word": "citizenship",
+    "rank": 619,
+    "translationFr": "citoyenneté",
+    "example": "She applied for citizenship."
+  },
+  {
+    "id": "620",
+    "word": "neighbourhood",
+    "rank": 620,
+    "translationFr": "quartier",
+    "example": "Our neighbourhood is quiet."
+  },
+  {
+    "id": "621",
+    "word": "inequality",
+    "rank": 621,
+    "translationFr": "inégalité",
+    "example": "The report examines inequality."
+  },
+  {
+    "id": "622",
+    "word": "welfare",
+    "rank": 622,
+    "translationFr": "aide sociale / bien-être",
+    "example": "The welfare system supports families."
+  },
+  {
+    "id": "623",
+    "word": "donation",
+    "rank": 623,
+    "translationFr": "don",
+    "example": "Every donation helps."
+  },
+  {
+    "id": "624",
+    "word": "union",
+    "rank": 624,
+    "translationFr": "syndicat",
+    "example": "The union negotiated better pay."
+  },
+  {
+    "id": "625",
+    "word": "ballot",
+    "rank": 625,
+    "translationFr": "bulletin de vote",
+    "example": "She cast her ballot early."
+  },
+  {
+    "id": "626",
+    "word": "parliament",
+    "rank": 626,
+    "translationFr": "parlement",
+    "example": "Parliament debated the bill."
+  },
+  {
+    "id": "627",
+    "word": "democracy",
+    "rank": 627,
+    "translationFr": "démocratie",
+    "example": "Democracy depends on free debate."
+  },
+  {
+    "id": "628",
+    "word": "monarchy",
+    "rank": 628,
+    "translationFr": "monarchie",
+    "example": "The monarchy has a long history."
+  },
+  {
+    "id": "629",
+    "word": "dictatorship",
+    "rank": 629,
+    "translationFr": "dictature",
+    "example": "The dictatorship banned the press."
+  },
+  {
+    "id": "630",
+    "word": "equality",
+    "rank": 630,
+    "translationFr": "égalité",
+    "example": "The law promotes equality."
+  },
+  {
+    "id": "631",
+    "word": "legislation",
+    "rank": 631,
+    "translationFr": "législation",
+    "example": "New legislation was introduced."
+  },
+  {
+    "id": "632",
+    "word": "regulation",
+    "rank": 632,
+    "translationFr": "réglementation",
+    "example": "New regulations limit pollution."
+  },
+  {
+    "id": "633",
+    "word": "reform",
+    "rank": 633,
+    "translationFr": "réforme",
+    "example": "The reform will take effect next year."
+  },
+  {
+    "id": "634",
+    "word": "corruption",
+    "rank": 634,
+    "translationFr": "corruption",
+    "example": "The inquiry exposed corruption."
+  },
+  {
+    "id": "635",
+    "word": "scandal",
+    "rank": 635,
+    "translationFr": "scandale",
+    "example": "The scandal forced him to resign."
+  },
+  {
+    "id": "636",
+    "word": "diplomacy",
+    "rank": 636,
+    "translationFr": "diplomatie",
+    "example": "Diplomacy helped avoid conflict."
+  },
+  {
+    "id": "637",
+    "word": "treaty",
+    "rank": 637,
+    "translationFr": "traité",
+    "example": "The two countries signed a treaty."
+  },
+  {
+    "id": "638",
+    "word": "alliance",
+    "rank": 638,
+    "translationFr": "alliance",
+    "example": "The alliance was formed after the war."
+  },
+  {
+    "id": "639",
+    "word": "ceasefire",
+    "rank": 639,
+    "translationFr": "cessez-le-feu",
+    "example": "A ceasefire was agreed overnight."
+  },
+  {
+    "id": "640",
+    "word": "refugee",
+    "rank": 640,
+    "translationFr": "réfugié",
+    "example": "The refugee family found shelter."
+  },
+  {
+    "id": "641",
+    "word": "asylum",
+    "rank": 641,
+    "translationFr": "asile",
+    "example": "She applied for asylum."
+  },
+  {
+    "id": "642",
+    "word": "immigration",
+    "rank": 642,
+    "translationFr": "immigration",
+    "example": "Immigration policy is under debate."
+  },
+  {
+    "id": "643",
+    "word": "diversity",
+    "rank": 643,
+    "translationFr": "diversité",
+    "example": "The city celebrates its diversity."
+  },
+  {
+    "id": "644",
+    "word": "discrimination",
+    "rank": 644,
+    "translationFr": "discrimination",
+    "example": "The law bans discrimination."
+  },
+  {
+    "id": "645",
+    "word": "prejudice",
+    "rank": 645,
+    "translationFr": "préjugé",
+    "example": "Education can reduce prejudice."
+  },
+  {
+    "id": "646",
+    "word": "stereotype",
+    "rank": 646,
+    "translationFr": "stéréotype",
+    "example": "The film challenges stereotypes."
+  },
+  {
+    "id": "647",
+    "word": "heritage",
+    "rank": 647,
+    "translationFr": "patrimoine",
+    "example": "The castle is part of our heritage."
+  },
+  {
+    "id": "648",
+    "word": "journalism",
+    "rank": 648,
+    "translationFr": "journalisme",
+    "example": "She studied journalism."
+  },
+  {
+    "id": "649",
+    "word": "broadcast",
+    "rank": 649,
+    "translationFr": "diffusion / diffuser",
+    "example": "The match will be broadcast live."
+  },
+  {
+    "id": "650",
+    "word": "censorship",
+    "rank": 650,
+    "translationFr": "censure",
+    "example": "Censorship limited the debate."
+  },
+  {
+    "id": "651",
+    "word": "propaganda",
+    "rank": 651,
+    "translationFr": "propagande",
+    "example": "The regime spread propaganda."
+  },
+  {
+    "id": "652",
+    "word": "survey",
+    "rank": 652,
+    "translationFr": "enquête / sondage",
+    "example": "The survey included a thousand people."
+  },
+  {
+    "id": "653",
+    "word": "statistics",
+    "rank": 653,
+    "translationFr": "statistiques",
+    "example": "The statistics are surprising."
+  },
+  {
+    "id": "654",
+    "word": "census",
+    "rank": 654,
+    "translationFr": "recensement",
+    "example": "The census is held every ten years."
+  },
+  {
+    "id": "655",
+    "word": "evidence",
+    "rank": 655,
+    "translationFr": "preuve / données",
+    "example": "There is strong evidence for this."
+  },
+  {
+    "id": "656",
+    "word": "hypothesis",
+    "rank": 656,
+    "translationFr": "hypothèse",
+    "example": "We tested the hypothesis."
+  },
+  {
+    "id": "657",
+    "word": "innovation",
+    "rank": 657,
+    "translationFr": "innovation",
+    "example": "Innovation drives the industry."
+  },
+  {
+    "id": "658",
+    "word": "database",
+    "rank": 658,
+    "translationFr": "base de données",
+    "example": "The database stores customer records."
+  },
+  {
+    "id": "659",
+    "word": "algorithm",
+    "rank": 659,
+    "translationFr": "algorithme",
+    "example": "The algorithm sorts the results."
+  },
+  {
+    "id": "660",
+    "word": "privacy",
+    "rank": 660,
+    "translationFr": "vie privée / confidentialité",
+    "example": "Protect your privacy online."
+  },
+  {
+    "id": "661",
+    "word": "cybersecurity",
+    "rank": 661,
+    "translationFr": "cybersécurité",
+    "example": "Cybersecurity protects online systems."
+  },
+  {
+    "id": "662",
+    "word": "automation",
+    "rank": 662,
+    "translationFr": "automatisation",
+    "example": "Automation reduced manual work."
+  },
+  {
+    "id": "663",
+    "word": "satellite",
+    "rank": 663,
+    "translationFr": "satellite",
+    "example": "The satellite orbits the earth."
+  },
+  {
+    "id": "664",
+    "word": "gravity",
+    "rank": 664,
+    "translationFr": "gravité",
+    "example": "Gravity keeps us on the ground."
+  },
+  {
+    "id": "665",
+    "word": "orbit",
+    "rank": 665,
+    "translationFr": "orbite",
+    "example": "The moon is in orbit around Earth."
+  },
+  {
+    "id": "666",
+    "word": "laboratory",
+    "rank": 666,
+    "translationFr": "laboratoire",
+    "example": "The samples are in the laboratory."
+  },
+  {
+    "id": "667",
+    "word": "molecule",
+    "rank": 667,
+    "translationFr": "molécule",
+    "example": "A water molecule has three atoms."
+  },
+  {
+    "id": "668",
+    "word": "gene",
+    "rank": 668,
+    "translationFr": "gène",
+    "example": "The gene affects eye colour."
+  },
+  {
+    "id": "669",
+    "word": "evolution",
+    "rank": 669,
+    "translationFr": "évolution",
+    "example": "Evolution happens over long periods."
+  },
+  {
+    "id": "670",
+    "word": "species",
+    "rank": 670,
+    "translationFr": "espèce",
+    "example": "This species is endangered."
+  },
+  {
+    "id": "671",
+    "word": "bacteria",
+    "rank": 671,
+    "translationFr": "bactéries",
+    "example": "Some bacteria cause illness."
+  },
+  {
+    "id": "672",
+    "word": "vaccine",
+    "rank": 672,
+    "translationFr": "vaccin",
+    "example": "The vaccine prevents the disease."
+  },
+  {
+    "id": "673",
+    "word": "infection",
+    "rank": 673,
+    "translationFr": "infection",
+    "example": "Wash the wound to avoid infection."
+  },
+  {
+    "id": "674",
+    "word": "symptom",
+    "rank": 674,
+    "translationFr": "symptôme",
+    "example": "Fever is a common symptom."
+  },
+  {
+    "id": "675",
+    "word": "diagnosis",
+    "rank": 675,
+    "translationFr": "diagnostic",
+    "example": "The diagnosis came quickly."
+  },
+  {
+    "id": "676",
+    "word": "therapy",
+    "rank": 676,
+    "translationFr": "thérapie",
+    "example": "Physical therapy helped her recover."
+  },
+  {
+    "id": "677",
+    "word": "prescription",
+    "rank": 677,
+    "translationFr": "ordonnance",
+    "example": "The doctor wrote a prescription."
+  },
+  {
+    "id": "678",
+    "word": "dose",
+    "rank": 678,
+    "translationFr": "dose",
+    "example": "Do not exceed the recommended dose."
+  },
+  {
+    "id": "679",
+    "word": "surgeon",
+    "rank": 679,
+    "translationFr": "chirurgien",
+    "example": "The surgeon explained the procedure."
+  },
+  {
+    "id": "680",
+    "word": "wound",
+    "rank": 680,
+    "translationFr": "plaie / blessure",
+    "example": "Clean the wound carefully."
+  },
+  {
+    "id": "681",
+    "word": "allergy",
+    "rank": 681,
+    "translationFr": "allergie",
+    "example": "He has a nut allergy."
+  },
+  {
+    "id": "682",
+    "word": "asthma",
+    "rank": 682,
+    "translationFr": "asthme",
+    "example": "Asthma can make breathing difficult."
+  },
+  {
+    "id": "683",
+    "word": "diabetes",
+    "rank": 683,
+    "translationFr": "diabète",
+    "example": "Diabetes requires regular checks."
+  },
+  {
+    "id": "684",
+    "word": "stroke",
+    "rank": 684,
+    "translationFr": "AVC / attaque",
+    "example": "A stroke needs urgent care."
+  },
+  {
+    "id": "685",
+    "word": "liver",
+    "rank": 685,
+    "translationFr": "foie",
+    "example": "The liver filters the blood."
+  },
+  {
+    "id": "686",
+    "word": "kidney",
+    "rank": 686,
+    "translationFr": "rein",
+    "example": "The kidney removes waste."
+  },
+  {
+    "id": "687",
+    "word": "immune system",
+    "rank": 687,
+    "translationFr": "système immunitaire",
+    "example": "Sleep supports the immune system."
+  },
+  {
+    "id": "688",
+    "word": "nutrition",
+    "rank": 688,
+    "translationFr": "nutrition",
+    "example": "Good nutrition supports health."
+  },
+  {
+    "id": "689",
+    "word": "vitamin",
+    "rank": 689,
+    "translationFr": "vitamine",
+    "example": "Citrus fruit contains vitamin C."
+  },
+  {
+    "id": "690",
+    "word": "protein",
+    "rank": 690,
+    "translationFr": "protéine",
+    "example": "Beans are rich in protein."
+  },
+  {
+    "id": "691",
+    "word": "recovery",
+    "rank": 691,
+    "translationFr": "rétablissement / récupération",
+    "example": "His recovery was faster than expected."
+  },
+  {
+    "id": "692",
+    "word": "prevention",
+    "rank": 692,
+    "translationFr": "prévention",
+    "example": "Prevention is better than cure."
+  },
+  {
+    "id": "693",
+    "word": "hygiene",
+    "rank": 693,
+    "translationFr": "hygiène",
+    "example": "Good hygiene prevents illness."
+  },
+  {
+    "id": "694",
+    "word": "wellbeing",
+    "rank": 694,
+    "translationFr": "bien-être",
+    "example": "The programme supports student wellbeing."
+  },
+  {
+    "id": "695",
+    "word": "pollution",
+    "rank": 695,
+    "translationFr": "pollution",
+    "example": "Air pollution affects health."
+  },
+  {
+    "id": "696",
+    "word": "recycling",
+    "rank": 696,
+    "translationFr": "recyclage",
+    "example": "Recycling saves raw materials."
+  },
+  {
+    "id": "697",
+    "word": "renewable",
+    "rank": 697,
+    "translationFr": "renouvelable",
+    "example": "Solar power is renewable."
+  },
+  {
+    "id": "698",
+    "word": "emission",
+    "rank": 698,
+    "translationFr": "émission",
+    "example": "The plan aims to cut emissions."
+  },
+  {
+    "id": "699",
+    "word": "ecosystem",
+    "rank": 699,
+    "translationFr": "écosystème",
+    "example": "The wetland is a fragile ecosystem."
+  },
+  {
+    "id": "700",
+    "word": "habitat",
+    "rank": 700,
+    "translationFr": "habitat",
+    "example": "The forest is a habitat for birds."
+  },
+  {
+    "id": "701",
+    "word": "wildlife",
+    "rank": 701,
+    "translationFr": "faune sauvage",
+    "example": "The park protects wildlife."
+  },
+  {
+    "id": "702",
+    "word": "endangered",
+    "rank": 702,
+    "translationFr": "en voie de disparition",
+    "example": "The tiger is an endangered species."
+  },
+  {
+    "id": "703",
+    "word": "extinction",
+    "rank": 703,
+    "translationFr": "extinction",
+    "example": "Some species face extinction."
+  },
+  {
+    "id": "704",
+    "word": "conservation",
+    "rank": 704,
+    "translationFr": "protection / conservation",
+    "example": "Conservation protects natural areas."
+  },
+  {
+    "id": "705",
+    "word": "biodiversity",
+    "rank": 705,
+    "translationFr": "biodiversité",
+    "example": "Biodiversity supports healthy ecosystems."
+  },
+  {
+    "id": "706",
+    "word": "livestock",
+    "rank": 706,
+    "translationFr": "bétail",
+    "example": "The livestock grazed in the field."
+  },
+  {
+    "id": "707",
+    "word": "blossom",
+    "rank": 707,
+    "translationFr": "fleur / floraison",
+    "example": "The cherry trees are in blossom."
+  },
+  {
+    "id": "708",
+    "word": "predator",
+    "rank": 708,
+    "translationFr": "prédateur",
+    "example": "The owl is a night predator."
+  },
+  {
+    "id": "709",
+    "word": "prey",
+    "rank": 709,
+    "translationFr": "proie",
+    "example": "The fox searched for prey."
+  },
+  {
+    "id": "710",
+    "word": "achieve",
+    "rank": 710,
+    "translationFr": "atteindre / réaliser",
+    "example": "She worked hard to achieve her goal."
+  },
+  {
+    "id": "711",
+    "word": "accomplish",
+    "rank": 711,
+    "translationFr": "accomplir",
+    "example": "They accomplished the task on time."
+  },
+  {
+    "id": "712",
+    "word": "behave",
+    "rank": 712,
+    "translationFr": "se comporter",
+    "example": "The children behaved well."
+  },
+  {
+    "id": "713",
+    "word": "collapse",
+    "rank": 713,
+    "translationFr": "s'effondrer",
+    "example": "The old wall collapsed."
+  },
+  {
+    "id": "714",
+    "word": "combine",
+    "rank": 714,
+    "translationFr": "combiner",
+    "example": "Combine the ingredients slowly."
+  },
+  {
+    "id": "715",
+    "word": "commit",
+    "rank": 715,
+    "translationFr": "s'engager / commettre",
+    "example": "They committed to the project."
+  },
+  {
+    "id": "716",
+    "word": "compete",
+    "rank": 716,
+    "translationFr": "rivaliser / concourir",
+    "example": "Several teams will compete."
+  },
+  {
+    "id": "717",
+    "word": "concentrate",
+    "rank": 717,
+    "translationFr": "se concentrer",
+    "example": "I can't concentrate with this noise."
+  },
+  {
+    "id": "718",
+    "word": "conclude",
+    "rank": 718,
+    "translationFr": "conclure",
+    "example": "We concluded that the plan works."
+  },
+  {
+    "id": "719",
+    "word": "contribute",
+    "rank": 719,
+    "translationFr": "contribuer",
+    "example": "Everyone can contribute an idea."
+  },
+  {
+    "id": "720",
+    "word": "convince",
+    "rank": 720,
+    "translationFr": "convaincre",
+    "example": "She convinced me to stay."
+  },
+  {
+    "id": "721",
+    "word": "cope",
+    "rank": 721,
+    "translationFr": "faire face / gérer",
+    "example": "He learned to cope with stress."
+  },
+  {
+    "id": "722",
+    "word": "criticize",
+    "rank": 722,
+    "translationFr": "critiquer",
+    "example": "It is easy to criticize others."
+  },
+  {
+    "id": "723",
+    "word": "dare",
+    "rank": 723,
+    "translationFr": "oser",
+    "example": "I didn't dare to ask."
+  },
+  {
+    "id": "724",
+    "word": "decline",
+    "rank": 724,
+    "translationFr": "décliner / baisser",
+    "example": "Sales declined last quarter."
+  },
+  {
+    "id": "725",
+    "word": "decrease",
+    "rank": 725,
+    "translationFr": "diminuer",
+    "example": "The temperature decreased overnight."
+  },
+  {
+    "id": "726",
+    "word": "defeat",
+    "rank": 726,
+    "translationFr": "vaincre / défaite",
+    "example": "The team suffered a defeat."
+  },
+  {
+    "id": "727",
+    "word": "defend",
+    "rank": 727,
+    "translationFr": "défendre",
+    "example": "She defended her opinion calmly."
+  },
+  {
+    "id": "728",
+    "word": "demand",
+    "rank": 728,
+    "translationFr": "exiger / demande",
+    "example": "Customers demand better service."
+  },
+  {
+    "id": "729",
+    "word": "deny",
+    "rank": 729,
+    "translationFr": "nier",
+    "example": "He denied the accusation."
+  },
+  {
+    "id": "730",
+    "word": "deserve",
+    "rank": 730,
+    "translationFr": "mériter",
+    "example": "You deserve a break."
+  },
+  {
+    "id": "731",
+    "word": "detect",
+    "rank": 731,
+    "translationFr": "détecter",
+    "example": "The sensor can detect smoke."
+  },
+  {
+    "id": "732",
+    "word": "disappoint",
+    "rank": 732,
+    "translationFr": "décevoir",
+    "example": "I don't want to disappoint you."
+  },
+  {
+    "id": "733",
+    "word": "distinguish",
+    "rank": 733,
+    "translationFr": "distinguer",
+    "example": "It's hard to distinguish the twins."
+  },
+  {
+    "id": "734",
+    "word": "distribute",
+    "rank": 734,
+    "translationFr": "distribuer",
+    "example": "They distributed food to families."
+  },
+  {
+    "id": "735",
+    "word": "disturb",
+    "rank": 735,
+    "translationFr": "déranger / perturber",
+    "example": "Please do not disturb."
+  },
+  {
+    "id": "736",
+    "word": "embarrass",
+    "rank": 736,
+    "translationFr": "gêner / embarrasser",
+    "example": "His joke embarrassed her."
+  },
+  {
+    "id": "737",
+    "word": "emphasize",
+    "rank": 737,
+    "translationFr": "souligner / insister sur",
+    "example": "The report emphasizes safety."
+  },
+  {
+    "id": "738",
+    "word": "enable",
+    "rank": 738,
+    "translationFr": "permettre",
+    "example": "The app enables offline study."
+  },
+  {
+    "id": "739",
+    "word": "encourage",
+    "rank": 739,
+    "translationFr": "encourager",
+    "example": "Teachers encourage students to read."
+  },
+  {
+    "id": "740",
+    "word": "enhance",
+    "rank": 740,
+    "translationFr": "améliorer / renforcer",
+    "example": "Spices enhance the flavour."
+  },
+  {
+    "id": "741",
+    "word": "ensure",
+    "rank": 741,
+    "translationFr": "s'assurer / garantir",
+    "example": "Ensure the door is locked."
+  },
+  {
+    "id": "742",
+    "word": "establish",
+    "rank": 742,
+    "translationFr": "établir / fonder",
+    "example": "The company was established in 1990."
+  },
+  {
+    "id": "743",
+    "word": "estimate",
+    "rank": 743,
+    "translationFr": "estimer / estimation",
+    "example": "We estimate the cost at two hundred euros."
+  },
+  {
+    "id": "744",
+    "word": "evaluate",
+    "rank": 744,
+    "translationFr": "évaluer",
+    "example": "The teacher will evaluate your work."
+  },
+  {
+    "id": "745",
+    "word": "examine",
+    "rank": 745,
+    "translationFr": "examiner",
+    "example": "The doctor examined the patient."
+  },
+  {
+    "id": "746",
+    "word": "expand",
+    "rank": 746,
+    "translationFr": "étendre / se développer",
+    "example": "The business plans to expand."
+  },
+  {
+    "id": "747",
+    "word": "explore",
+    "rank": 747,
+    "translationFr": "explorer",
+    "example": "We explored the old town."
+  },
+  {
+    "id": "748",
+    "word": "extend",
+    "rank": 748,
+    "translationFr": "prolonger / étendre",
+    "example": "They extended the deadline."
+  },
+  {
+    "id": "749",
+    "word": "fascinate",
+    "rank": 749,
+    "translationFr": "fasciner",
+    "example": "Space has always fascinated me."
+  },
+  {
+    "id": "750",
+    "word": "flee",
+    "rank": 750,
+    "translationFr": "fuir",
+    "example": "People fled the burning building."
+  },
+  {
+    "id": "751",
+    "word": "forbid",
+    "rank": 751,
+    "translationFr": "interdire",
+    "example": "Smoking is forbidden here."
+  },
+  {
+    "id": "752",
+    "word": "forgive",
+    "rank": 752,
+    "translationFr": "pardonner",
+    "example": "She found it hard to forgive him."
+  },
+  {
+    "id": "753",
+    "word": "fulfil",
+    "rank": 753,
+    "translationFr": "accomplir / remplir",
+    "example": "He fulfilled his promise."
+  },
+  {
+    "id": "754",
+    "word": "glance",
+    "rank": 754,
+    "translationFr": "jeter un coup d'œil",
+    "example": "She glanced at her watch."
+  },
+  {
+    "id": "755",
+    "word": "guarantee",
+    "rank": 755,
+    "translationFr": "garantir / garantie",
+    "example": "We guarantee delivery within a week."
+  },
+  {
+    "id": "756",
+    "word": "hesitate",
+    "rank": 756,
+    "translationFr": "hésiter",
+    "example": "Don't hesitate to call me."
+  },
+  {
+    "id": "757",
+    "word": "highlight",
+    "rank": 757,
+    "translationFr": "mettre en évidence",
+    "example": "The article highlights the main risks."
+  },
+  {
+    "id": "758",
+    "word": "identify",
+    "rank": 758,
+    "translationFr": "identifier",
+    "example": "Can you identify this bird?"
+  },
+  {
+    "id": "759",
+    "word": "ignore",
+    "rank": 759,
+    "translationFr": "ignorer",
+    "example": "Don't ignore the warning."
+  },
+  {
+    "id": "760",
+    "word": "illustrate",
+    "rank": 760,
+    "translationFr": "illustrer",
+    "example": "The diagram illustrates the process."
+  },
+  {
+    "id": "761",
+    "word": "imitate",
+    "rank": 761,
+    "translationFr": "imiter",
+    "example": "Children imitate adults."
+  },
+  {
+    "id": "762",
+    "word": "imply",
+    "rank": 762,
+    "translationFr": "sous-entendre",
+    "example": "What are you implying?"
+  },
+  {
+    "id": "763",
+    "word": "impress",
+    "rank": 763,
+    "translationFr": "impressionner",
+    "example": "Her speech impressed the audience."
+  },
+  {
+    "id": "764",
+    "word": "indicate",
+    "rank": 764,
+    "translationFr": "indiquer",
+    "example": "The sign indicates the exit."
+  },
+  {
+    "id": "765",
+    "word": "influence",
+    "rank": 765,
+    "translationFr": "influencer / influence",
+    "example": "Friends can influence our choices."
+  },
+  {
+    "id": "766",
+    "word": "insist",
+    "rank": 766,
+    "translationFr": "insister",
+    "example": "She insisted on paying."
+  },
+  {
+    "id": "767",
+    "word": "inspire",
+    "rank": 767,
+    "translationFr": "inspirer",
+    "example": "His story inspired many people."
+  },
+  {
+    "id": "768",
+    "word": "intend",
+    "rank": 768,
+    "translationFr": "avoir l'intention",
+    "example": "I intend to finish tonight."
+  },
+  {
+    "id": "769",
+    "word": "interrupt",
+    "rank": 769,
+    "translationFr": "interrompre",
+    "example": "Sorry to interrupt."
+  },
+  {
+    "id": "770",
+    "word": "investigate",
+    "rank": 770,
+    "translationFr": "enquêter / examiner",
+    "example": "Police are investigating the theft."
+  },
+  {
+    "id": "771",
+    "word": "involve",
+    "rank": 771,
+    "translationFr": "impliquer",
+    "example": "The job involves a lot of travel."
+  },
+  {
+    "id": "772",
+    "word": "launch",
+    "rank": 772,
+    "translationFr": "lancer",
+    "example": "They launched a new product."
+  },
+  {
+    "id": "773",
+    "word": "maintain",
+    "rank": 773,
+    "translationFr": "maintenir / entretenir",
+    "example": "Maintain a healthy routine."
+  },
+  {
+    "id": "774",
+    "word": "merge",
+    "rank": 774,
+    "translationFr": "fusionner",
+    "example": "The two companies merged."
+  },
+  {
+    "id": "775",
+    "word": "obtain",
+    "rank": 775,
+    "translationFr": "obtenir",
+    "example": "You need a permit to obtain access."
+  },
+  {
+    "id": "776",
+    "word": "occur",
+    "rank": 776,
+    "translationFr": "se produire",
+    "example": "The accident occurred at night."
+  },
+  {
+    "id": "777",
+    "word": "oppose",
+    "rank": 777,
+    "translationFr": "s'opposer",
+    "example": "Many residents oppose the plan."
+  },
+  {
+    "id": "778",
+    "word": "overcome",
+    "rank": 778,
+    "translationFr": "surmonter",
+    "example": "He overcame his fear."
+  },
+  {
+    "id": "779",
+    "word": "participate",
+    "rank": 779,
+    "translationFr": "participer",
+    "example": "All students can participate."
+  },
+  {
+    "id": "780",
+    "word": "persuade",
+    "rank": 780,
+    "translationFr": "persuader",
+    "example": "They persuaded him to join."
+  },
+  {
+    "id": "781",
+    "word": "postpone",
+    "rank": 781,
+    "translationFr": "reporter",
+    "example": "The match was postponed."
+  },
+  {
+    "id": "782",
+    "word": "praise",
+    "rank": 782,
+    "translationFr": "féliciter / éloge",
+    "example": "The coach praised the team."
+  },
+  {
+    "id": "783",
+    "word": "predict",
+    "rank": 783,
+    "translationFr": "prédire",
+    "example": "It's hard to predict the weather."
+  },
+  {
+    "id": "784",
+    "word": "preserve",
+    "rank": 784,
+    "translationFr": "préserver / conserver",
+    "example": "We should preserve old buildings."
+  },
+  {
+    "id": "785",
+    "word": "pretend",
+    "rank": 785,
+    "translationFr": "faire semblant",
+    "example": "He pretended not to hear."
+  },
+  {
+    "id": "786",
+    "word": "prevent",
+    "rank": 786,
+    "translationFr": "empêcher / prévenir",
+    "example": "Vaccines prevent disease."
+  },
+  {
+    "id": "787",
+    "word": "pursue",
+    "rank": 787,
+    "translationFr": "poursuivre",
+    "example": "He decided to pursue a new career."
+  },
+  {
+    "id": "788",
+    "word": "react",
+    "rank": 788,
+    "translationFr": "réagir",
+    "example": "How did she react to the news?"
+  },
+  {
+    "id": "789",
+    "word": "realize",
+    "rank": 789,
+    "translationFr": "se rendre compte",
+    "example": "I didn't realize it was so late."
+  },
+  {
+    "id": "790",
+    "word": "recognize",
+    "rank": 790,
+    "translationFr": "reconnaître",
+    "example": "I didn't recognize you with glasses."
+  },
+  {
+    "id": "791",
+    "word": "recommend",
+    "rank": 791,
+    "translationFr": "recommander",
+    "example": "I recommend this restaurant."
+  },
+  {
+    "id": "792",
+    "word": "recover",
+    "rank": 792,
+    "translationFr": "se rétablir / récupérer",
+    "example": "She recovered from the flu."
+  },
+  {
+    "id": "793",
+    "word": "reduce",
+    "rank": 793,
+    "translationFr": "réduire",
+    "example": "Reduce the heat and simmer."
+  },
+  {
+    "id": "794",
+    "word": "reflect",
+    "rank": 794,
+    "translationFr": "refléter / réfléchir",
+    "example": "The lake reflects the mountains."
+  },
+  {
+    "id": "795",
+    "word": "regret",
+    "rank": 795,
+    "translationFr": "regretter / regret",
+    "example": "I regret saying that."
+  },
+  {
+    "id": "796",
+    "word": "reject",
+    "rank": 796,
+    "translationFr": "rejeter",
+    "example": "They rejected the offer."
+  },
+  {
+    "id": "797",
+    "word": "rely",
+    "rank": 797,
+    "translationFr": "compter sur",
+    "example": "You can rely on her."
+  },
+  {
+    "id": "798",
+    "word": "rescue",
+    "rank": 798,
+    "translationFr": "secourir / sauvetage",
+    "example": "Firefighters rescued the cat."
+  },
+  {
+    "id": "799",
+    "word": "resist",
+    "rank": 799,
+    "translationFr": "résister",
+    "example": "It's hard to resist chocolate."
+  },
+  {
+    "id": "800",
+    "word": "resolve",
+    "rank": 800,
+    "translationFr": "résoudre",
+    "example": "They resolved the dispute."
+  },
+  {
+    "id": "801",
+    "word": "restore",
+    "rank": 801,
+    "translationFr": "restaurer / rétablir",
+    "example": "They restored the old painting."
+  },
+  {
+    "id": "802",
+    "word": "restrict",
+    "rank": 802,
+    "translationFr": "restreindre",
+    "example": "Access is restricted to staff."
+  },
+  {
+    "id": "803",
+    "word": "reveal",
+    "rank": 803,
+    "translationFr": "révéler",
+    "example": "The card reveals the answer."
+  },
+  {
+    "id": "804",
+    "word": "reward",
+    "rank": 804,
+    "translationFr": "récompenser / récompense",
+    "example": "Good work deserves a reward."
+  },
+  {
+    "id": "805",
+    "word": "ruin",
+    "rank": 805,
+    "translationFr": "gâcher / ruine",
+    "example": "The rain ruined the picnic."
+  },
+  {
+    "id": "806",
+    "word": "satisfy",
+    "rank": 806,
+    "translationFr": "satisfaire",
+    "example": "The result satisfied everyone."
+  },
+  {
+    "id": "807",
+    "word": "seek",
+    "rank": 807,
+    "translationFr": "chercher",
+    "example": "She sought advice from a friend."
+  },
+  {
+    "id": "808",
+    "word": "seize",
+    "rank": 808,
+    "translationFr": "saisir",
+    "example": "Seize the opportunity."
+  },
+  {
+    "id": "809",
+    "word": "settle",
+    "rank": 809,
+    "translationFr": "régler / s'installer",
+    "example": "They settled the bill."
+  },
+  {
+    "id": "810",
+    "word": "shrink",
+    "rank": 810,
+    "translationFr": "rétrécir",
+    "example": "The sweater shrank in the wash."
+  },
+  {
+    "id": "811",
+    "word": "spoil",
+    "rank": 811,
+    "translationFr": "gâter / gâcher",
+    "example": "Don't spoil the surprise."
+  },
+  {
+    "id": "812",
+    "word": "stimulate",
+    "rank": 812,
+    "translationFr": "stimuler",
+    "example": "Reading stimulates the imagination."
+  },
+  {
+    "id": "813",
+    "word": "strengthen",
+    "rank": 813,
+    "translationFr": "renforcer",
+    "example": "Exercise strengthens your muscles."
+  },
+  {
+    "id": "814",
+    "word": "struggle",
+    "rank": 814,
+    "translationFr": "lutter / difficulté",
+    "example": "She struggled with the heavy bag."
+  },
+  {
+    "id": "815",
+    "word": "submit",
+    "rank": 815,
+    "translationFr": "soumettre / rendre",
+    "example": "Submit your homework online."
+  },
+  {
+    "id": "816",
+    "word": "suffer",
+    "rank": 816,
+    "translationFr": "souffrir",
+    "example": "He suffered from back pain."
+  },
+  {
+    "id": "817",
+    "word": "summarize",
+    "rank": 817,
+    "translationFr": "résumer",
+    "example": "Summarize the text in five lines."
+  },
+  {
+    "id": "818",
+    "word": "supply",
+    "rank": 818,
+    "translationFr": "fournir / approvisionnement",
+    "example": "The farm supplies local shops."
+  },
+  {
+    "id": "819",
+    "word": "survive",
+    "rank": 819,
+    "translationFr": "survivre",
+    "example": "Few plants survive the frost."
+  },
+  {
+    "id": "820",
+    "word": "suspect",
+    "rank": 820,
+    "translationFr": "soupçonner",
+    "example": "I suspect he forgot."
+  },
+  {
+    "id": "821",
+    "word": "tackle",
+    "rank": 821,
+    "translationFr": "s'attaquer à",
+    "example": "We need to tackle this problem."
+  },
+  {
+    "id": "822",
+    "word": "threaten",
+    "rank": 822,
+    "translationFr": "menacer",
+    "example": "The storm threatened the coast."
+  },
+  {
+    "id": "823",
+    "word": "tolerate",
+    "rank": 823,
+    "translationFr": "tolérer",
+    "example": "I can't tolerate loud noise."
+  },
+  {
+    "id": "824",
+    "word": "trace",
+    "rank": 824,
+    "translationFr": "retracer / trace",
+    "example": "They traced the source of the leak."
+  },
+  {
+    "id": "825",
+    "word": "transform",
+    "rank": 825,
+    "translationFr": "transformer",
+    "example": "The renovation transformed the house."
+  },
+  {
+    "id": "826",
+    "word": "translate",
+    "rank": 826,
+    "translationFr": "traduire",
+    "example": "Translate this sentence into French."
+  },
+  {
+    "id": "827",
+    "word": "tremble",
+    "rank": 827,
+    "translationFr": "trembler",
+    "example": "Her hands trembled."
+  },
+  {
+    "id": "828",
+    "word": "trigger",
+    "rank": 828,
+    "translationFr": "déclencher",
+    "example": "The alarm was triggered by smoke."
+  },
+  {
+    "id": "829",
+    "word": "undergo",
+    "rank": 829,
+    "translationFr": "subir",
+    "example": "The building underwent repairs."
+  },
+  {
+    "id": "830",
+    "word": "undertake",
+    "rank": 830,
+    "translationFr": "entreprendre",
+    "example": "They undertook a long journey."
+  },
+  {
+    "id": "831",
+    "word": "urge",
+    "rank": 831,
+    "translationFr": "inciter / exhorter",
+    "example": "I urge you to be careful."
+  },
+  {
+    "id": "832",
+    "word": "vanish",
+    "rank": 832,
+    "translationFr": "disparaître",
+    "example": "The fog vanished by noon."
+  },
+  {
+    "id": "833",
+    "word": "verify",
+    "rank": 833,
+    "translationFr": "vérifier",
+    "example": "Please verify your email address."
+  },
+  {
+    "id": "834",
+    "word": "violate",
+    "rank": 834,
+    "translationFr": "violer / enfreindre",
+    "example": "They violated the rules."
+  },
+  {
+    "id": "835",
+    "word": "whisper",
+    "rank": 835,
+    "translationFr": "chuchoter",
+    "example": "She whispered the answer."
+  },
+  {
+    "id": "836",
+    "word": "withdraw",
+    "rank": 836,
+    "translationFr": "retirer / se retirer",
+    "example": "He withdrew some cash."
+  },
+  {
+    "id": "837",
+    "word": "witness",
+    "rank": 837,
+    "translationFr": "témoin / être témoin",
+    "example": "She witnessed the accident."
+  },
+  {
+    "id": "838",
+    "word": "yield",
+    "rank": 838,
+    "translationFr": "céder / rendement",
+    "example": "Yield to traffic on the right."
+  },
+  {
+    "id": "839",
+    "word": "accurate",
+    "rank": 839,
+    "translationFr": "exact / précis",
+    "example": "The measurement was accurate."
+  },
+  {
+    "id": "840",
+    "word": "adequate",
+    "rank": 840,
+    "translationFr": "adéquat / suffisant",
+    "example": "The lighting is adequate."
+  },
+  {
+    "id": "841",
+    "word": "affordable",
+    "rank": 841,
+    "translationFr": "abordable",
+    "example": "We found an affordable hotel."
+  },
+  {
+    "id": "842",
+    "word": "annual",
+    "rank": 842,
+    "translationFr": "annuel",
+    "example": "The annual meeting is in March."
+  },
+  {
+    "id": "843",
+    "word": "apparent",
+    "rank": 843,
+    "translationFr": "apparent / évident",
+    "example": "The reason was apparent."
+  },
+  {
+    "id": "844",
+    "word": "appropriate",
+    "rank": 844,
+    "translationFr": "approprié",
+    "example": "Wear appropriate shoes."
+  },
+  {
+    "id": "845",
+    "word": "artificial",
+    "rank": 845,
+    "translationFr": "artificiel",
+    "example": "The flowers are artificial."
+  },
+  {
+    "id": "846",
+    "word": "aware",
+    "rank": 846,
+    "translationFr": "conscient",
+    "example": "I wasn't aware of the problem."
+  },
+  {
+    "id": "847",
+    "word": "awkward",
+    "rank": 847,
+    "translationFr": "gênant / maladroit",
+    "example": "There was an awkward silence."
+  },
+  {
+    "id": "848",
+    "word": "bold",
+    "rank": 848,
+    "translationFr": "audacieux / gras",
+    "example": "It was a bold decision."
+  },
+  {
+    "id": "849",
+    "word": "casual",
+    "rank": 849,
+    "translationFr": "décontracté",
+    "example": "The dress code is casual."
+  },
+  {
+    "id": "850",
+    "word": "conscious",
+    "rank": 850,
+    "translationFr": "conscient",
+    "example": "He was conscious of the risk."
+  },
+  {
+    "id": "851",
+    "word": "constant",
+    "rank": 851,
+    "translationFr": "constant",
+    "example": "There was a constant noise."
+  },
+  {
+    "id": "852",
+    "word": "contemporary",
+    "rank": 852,
+    "translationFr": "contemporain",
+    "example": "She likes contemporary art."
+  },
+  {
+    "id": "853",
+    "word": "convenient",
+    "rank": 853,
+    "translationFr": "pratique",
+    "example": "The location is convenient."
+  },
+  {
+    "id": "854",
+    "word": "convincing",
+    "rank": 854,
+    "translationFr": "convaincant",
+    "example": "His argument was convincing."
+  },
+  {
+    "id": "855",
+    "word": "crucial",
+    "rank": 855,
+    "translationFr": "crucial",
+    "example": "Timing is crucial."
+  },
+  {
+    "id": "856",
+    "word": "delicate",
+    "rank": 856,
+    "translationFr": "délicat",
+    "example": "Handle the glass carefully, it is delicate."
+  },
+  {
+    "id": "857",
+    "word": "desperate",
+    "rank": 857,
+    "translationFr": "désespéré",
+    "example": "They made a desperate attempt."
+  },
+  {
+    "id": "858",
+    "word": "distinct",
+    "rank": 858,
+    "translationFr": "distinct",
+    "example": "There are two distinct groups."
+  },
+  {
+    "id": "859",
+    "word": "eager",
+    "rank": 859,
+    "translationFr": "impatient / désireux",
+    "example": "She is eager to start."
+  },
+  {
+    "id": "860",
+    "word": "efficient",
+    "rank": 860,
+    "translationFr": "efficace / efficient",
+    "example": "The new engine is more efficient."
+  },
+  {
+    "id": "861",
+    "word": "elaborate",
+    "rank": 861,
+    "translationFr": "élaboré / détaillé",
+    "example": "She gave an elaborate explanation."
+  },
+  {
+    "id": "862",
+    "word": "elegant",
+    "rank": 862,
+    "translationFr": "élégant",
+    "example": "She wore an elegant dress."
+  },
+  {
+    "id": "863",
+    "word": "equivalent",
+    "rank": 863,
+    "translationFr": "équivalent",
+    "example": "This amount is equivalent to ten euros."
+  },
+  {
+    "id": "864",
+    "word": "essential",
+    "rank": 864,
+    "translationFr": "essentiel",
+    "example": "Water is essential for life."
+  },
+  {
+    "id": "865",
+    "word": "evident",
+    "rank": 865,
+    "translationFr": "évident",
+    "example": "It was evident that she was tired."
+  },
+  {
+    "id": "866",
+    "word": "excessive",
+    "rank": 866,
+    "translationFr": "excessif",
+    "example": "Excessive speed is dangerous."
+  },
+  {
+    "id": "867",
+    "word": "exhausting",
+    "rank": 867,
+    "translationFr": "épuisant",
+    "example": "The hike was exhausting."
+  },
+  {
+    "id": "868",
+    "word": "experienced",
+    "rank": 868,
+    "translationFr": "expérimenté",
+    "example": "She is an experienced nurse."
+  },
+  {
+    "id": "869",
+    "word": "explicit",
+    "rank": 869,
+    "translationFr": "explicite",
+    "example": "The instructions are explicit."
+  },
+  {
+    "id": "870",
+    "word": "faint",
+    "rank": 870,
+    "translationFr": "faible / léger",
+    "example": "I heard a faint sound."
+  },
+  {
+    "id": "871",
+    "word": "faithful",
+    "rank": 871,
+    "translationFr": "fidèle",
+    "example": "He gave a faithful translation."
+  },
+  {
+    "id": "872",
+    "word": "feasible",
+    "rank": 872,
+    "translationFr": "faisable",
+    "example": "The plan is feasible."
+  },
+  {
+    "id": "873",
+    "word": "fierce",
+    "rank": 873,
+    "translationFr": "féroce / intense",
+    "example": "There was fierce competition."
+  },
+  {
+    "id": "874",
+    "word": "flexible",
+    "rank": 874,
+    "translationFr": "flexible",
+    "example": "My schedule is flexible."
+  },
+  {
+    "id": "875",
+    "word": "fluent",
+    "rank": 875,
+    "translationFr": "courant / fluide",
+    "example": "She is fluent in English."
+  },
+  {
+    "id": "876",
+    "word": "fragile",
+    "rank": 876,
+    "translationFr": "fragile",
+    "example": "This parcel is fragile."
+  },
+  {
+    "id": "877",
+    "word": "fundamental",
+    "rank": 877,
+    "translationFr": "fondamental",
+    "example": "Trust is fundamental."
+  },
+  {
+    "id": "878",
+    "word": "genuine",
+    "rank": 878,
+    "translationFr": "authentique / sincère",
+    "example": "It was a genuine mistake."
+  },
+  {
+    "id": "879",
+    "word": "gradual",
+    "rank": 879,
+    "translationFr": "progressif",
+    "example": "There was a gradual improvement."
+  },
+  {
+    "id": "880",
+    "word": "harsh",
+    "rank": 880,
+    "translationFr": "dur / rude",
+    "example": "The winter was harsh."
+  },
+  {
+    "id": "881",
+    "word": "hesitant",
+    "rank": 881,
+    "translationFr": "hésitant",
+    "example": "She sounded hesitant."
+  },
+  {
+    "id": "882",
+    "word": "hilarious",
+    "rank": 882,
+    "translationFr": "hilarant",
+    "example": "The film was hilarious."
+  },
+  {
+    "id": "883",
+    "word": "hostile",
+    "rank": 883,
+    "translationFr": "hostile",
+    "example": "The crowd became hostile."
+  },
+  {
+    "id": "884",
+    "word": "identical",
+    "rank": 884,
+    "translationFr": "identique",
+    "example": "The twins wore identical coats."
+  },
+  {
+    "id": "885",
+    "word": "immense",
+    "rank": 885,
+    "translationFr": "immense",
+    "example": "The task was immense."
+  },
+  {
+    "id": "886",
+    "word": "inevitable",
+    "rank": 886,
+    "translationFr": "inévitable",
+    "example": "Change is inevitable."
+  },
+  {
+    "id": "887",
+    "word": "influential",
+    "rank": 887,
+    "translationFr": "influent",
+    "example": "She is an influential writer."
+  },
+  {
+    "id": "888",
+    "word": "innocent",
+    "rank": 888,
+    "translationFr": "innocent",
+    "example": "The court declared him innocent."
+  },
+  {
+    "id": "889",
+    "word": "innovative",
+    "rank": 889,
+    "translationFr": "innovant",
+    "example": "They launched an innovative product."
+  },
+  {
+    "id": "890",
+    "word": "insightful",
+    "rank": 890,
+    "translationFr": "perspicace",
+    "example": "Her comments were insightful."
+  },
+  {
+    "id": "891",
+    "word": "intense",
+    "rank": 891,
+    "translationFr": "intense",
+    "example": "The heat was intense."
+  },
+  {
+    "id": "892",
+    "word": "ironic",
+    "rank": 892,
+    "translationFr": "ironique",
+    "example": "It is ironic that the umbrella broke."
+  },
+  {
+    "id": "893",
+    "word": "irrelevant",
+    "rank": 893,
+    "translationFr": "hors sujet / sans rapport",
+    "example": "That detail is irrelevant."
+  },
+  {
+    "id": "894",
+    "word": "keen",
+    "rank": 894,
+    "translationFr": "passionné / vif",
+    "example": "He is keen on photography."
+  },
+  {
+    "id": "895",
+    "word": "leisure",
+    "rank": 895,
+    "translationFr": "loisir",
+    "example": "I read in my leisure time."
+  },
+  {
+    "id": "896",
+    "word": "logical",
+    "rank": 896,
+    "translationFr": "logique",
+    "example": "That is a logical conclusion."
+  },
+  {
+    "id": "897",
+    "word": "magnificent",
+    "rank": 897,
+    "translationFr": "magnifique",
+    "example": "The palace is magnificent."
+  },
+  {
+    "id": "898",
+    "word": "mature",
+    "rank": 898,
+    "translationFr": "mature / mûr",
+    "example": "She is mature for her age."
+  },
+  {
+    "id": "899",
+    "word": "memorable",
+    "rank": 899,
+    "translationFr": "mémorable",
+    "example": "It was a memorable trip."
+  },
+  {
+    "id": "900",
+    "word": "misleading",
+    "rank": 900,
+    "translationFr": "trompeur",
+    "example": "The advert was misleading."
+  },
+  {
+    "id": "901",
+    "word": "modest",
+    "rank": 901,
+    "translationFr": "modeste",
+    "example": "He lives in a modest flat."
+  },
+  {
+    "id": "902",
+    "word": "mutual",
+    "rank": 902,
+    "translationFr": "mutuel",
+    "example": "It was a mutual agreement."
+  },
+  {
+    "id": "903",
+    "word": "mysterious",
+    "rank": 903,
+    "translationFr": "mystérieux",
+    "example": "We heard a mysterious noise."
+  },
+  {
+    "id": "904",
+    "word": "native",
+    "rank": 904,
+    "translationFr": "natal / originaire",
+    "example": "Her native language is French."
+  },
+  {
+    "id": "905",
+    "word": "notable",
+    "rank": 905,
+    "translationFr": "notable / remarquable",
+    "example": "There was a notable improvement."
+  },
+  {
+    "id": "906",
+    "word": "obvious",
+    "rank": 906,
+    "translationFr": "évident",
+    "example": "The answer is obvious."
+  },
+  {
+    "id": "907",
+    "word": "occasional",
+    "rank": 907,
+    "translationFr": "occasionnel",
+    "example": "There is occasional rain."
+  },
+  {
+    "id": "908",
+    "word": "optimistic",
+    "rank": 908,
+    "translationFr": "optimiste",
+    "example": "She is optimistic about the future."
+  },
+  {
+    "id": "909",
+    "word": "outstanding",
+    "rank": 909,
+    "translationFr": "exceptionnel",
+    "example": "She did an outstanding job."
+  },
+  {
+    "id": "910",
+    "word": "peculiar",
+    "rank": 910,
+    "translationFr": "particulier / étrange",
+    "example": "There was a peculiar smell."
+  },
+  {
+    "id": "911",
+    "word": "permanent",
+    "rank": 911,
+    "translationFr": "permanent",
+    "example": "She found a permanent job."
+  },
+  {
+    "id": "912",
+    "word": "persuasive",
+    "rank": 912,
+    "translationFr": "persuasif",
+    "example": "His speech was persuasive."
+  },
+  {
+    "id": "913",
+    "word": "precise",
+    "rank": 913,
+    "translationFr": "précis",
+    "example": "Give me the precise address."
+  },
+  {
+    "id": "914",
+    "word": "preliminary",
+    "rank": 914,
+    "translationFr": "préliminaire",
+    "example": "These are preliminary results."
+  },
+  {
+    "id": "915",
+    "word": "prior",
+    "rank": 915,
+    "translationFr": "antérieur / préalable",
+    "example": "No prior experience is needed."
+  },
+  {
+    "id": "916",
+    "word": "profitable",
+    "rank": 916,
+    "translationFr": "rentable",
+    "example": "The shop became profitable."
+  },
+  {
+    "id": "917",
+    "word": "profound",
+    "rank": 917,
+    "translationFr": "profond",
+    "example": "The book had a profound effect."
+  },
+  {
+    "id": "918",
+    "word": "prominent",
+    "rank": 918,
+    "translationFr": "éminent / bien visible",
+    "example": "He is a prominent scientist."
+  },
+  {
+    "id": "919",
+    "word": "punctual",
+    "rank": 919,
+    "translationFr": "ponctuel",
+    "example": "She is always punctual."
+  },
+  {
+    "id": "920",
+    "word": "reluctant",
+    "rank": 920,
+    "translationFr": "réticent",
+    "example": "She was reluctant to leave."
+  },
+  {
+    "id": "921",
+    "word": "remarkable",
+    "rank": 921,
+    "translationFr": "remarquable",
+    "example": "It was a remarkable achievement."
+  },
+  {
+    "id": "922",
+    "word": "relevant",
+    "rank": 922,
+    "translationFr": "pertinent",
+    "example": "Please include relevant details."
+  },
+  {
+    "id": "923",
+    "word": "rural",
+    "rank": 923,
+    "translationFr": "rural",
+    "example": "They live in a rural area."
+  },
+  {
+    "id": "924",
+    "word": "simultaneous",
+    "rank": 924,
+    "translationFr": "simultané",
+    "example": "There were simultaneous translations."
+  },
+  {
+    "id": "925",
+    "word": "sophisticated",
+    "rank": 925,
+    "translationFr": "sophistiqué",
+    "example": "The system is sophisticated."
+  },
+  {
+    "id": "926",
+    "word": "spontaneous",
+    "rank": 926,
+    "translationFr": "spontané",
+    "example": "Her reaction was spontaneous."
+  },
+  {
+    "id": "927",
+    "word": "steady",
+    "rank": 927,
+    "translationFr": "régulier / stable",
+    "example": "Keep a steady pace."
+  },
+  {
+    "id": "928",
+    "word": "straightforward",
+    "rank": 928,
+    "translationFr": "simple / direct",
+    "example": "The instructions are straightforward."
+  },
+  {
+    "id": "929",
+    "word": "strategic",
+    "rank": 929,
+    "translationFr": "stratégique",
+    "example": "They made a strategic choice."
+  },
+  {
+    "id": "930",
+    "word": "striking",
+    "rank": 930,
+    "translationFr": "frappant",
+    "example": "There is a striking resemblance."
+  },
+  {
+    "id": "931",
+    "word": "subsequent",
+    "rank": 931,
+    "translationFr": "ultérieur / suivant",
+    "example": "Subsequent tests confirmed it."
+  },
+  {
+    "id": "932",
+    "word": "substantial",
+    "rank": 932,
+    "translationFr": "substantiel / important",
+    "example": "They made a substantial donation."
+  },
+  {
+    "id": "933",
+    "word": "subtle",
+    "rank": 933,
+    "translationFr": "subtil",
+    "example": "There is a subtle difference."
+  },
+  {
+    "id": "934",
+    "word": "sufficient",
+    "rank": 934,
+    "translationFr": "suffisant",
+    "example": "We have sufficient time."
+  },
+  {
+    "id": "935",
+    "word": "superficial",
+    "rank": 935,
+    "translationFr": "superficiel",
+    "example": "The wound is superficial."
+  },
+  {
+    "id": "936",
+    "word": "suspicious",
+    "rank": 936,
+    "translationFr": "suspect / méfiant",
+    "example": "His behaviour seemed suspicious."
+  },
+  {
+    "id": "937",
+    "word": "sustainable",
+    "rank": 937,
+    "translationFr": "durable",
+    "example": "We need sustainable energy."
+  },
+  {
+    "id": "938",
+    "word": "thorough",
+    "rank": 938,
+    "translationFr": "minutieux / approfondi",
+    "example": "They did a thorough check."
+  },
+  {
+    "id": "939",
+    "word": "tremendous",
+    "rank": 939,
+    "translationFr": "énorme / formidable",
+    "example": "They made a tremendous effort."
+  },
+  {
+    "id": "940",
+    "word": "ultimate",
+    "rank": 940,
+    "translationFr": "ultime / final",
+    "example": "Our ultimate goal is peace."
+  },
+  {
+    "id": "941",
+    "word": "unacceptable",
+    "rank": 941,
+    "translationFr": "inacceptable",
+    "example": "This behaviour is unacceptable."
+  },
+  {
+    "id": "942",
+    "word": "unaware",
+    "rank": 942,
+    "translationFr": "ignorant / pas au courant",
+    "example": "I was unaware of the change."
+  },
+  {
+    "id": "943",
+    "word": "uncertain",
+    "rank": 943,
+    "translationFr": "incertain",
+    "example": "The future is uncertain."
+  },
+  {
+    "id": "944",
+    "word": "unlikely",
+    "rank": 944,
+    "translationFr": "peu probable",
+    "example": "Snow is unlikely today."
+  },
+  {
+    "id": "945",
+    "word": "unprecedented",
+    "rank": 945,
+    "translationFr": "sans précédent",
+    "example": "The heat was unprecedented."
+  },
+  {
+    "id": "946",
+    "word": "vague",
+    "rank": 946,
+    "translationFr": "vague",
+    "example": "He gave a vague answer."
+  },
+  {
+    "id": "947",
+    "word": "valid",
+    "rank": 947,
+    "translationFr": "valable",
+    "example": "The ticket is valid for one day."
+  },
+  {
+    "id": "948",
+    "word": "vast",
+    "rank": 948,
+    "translationFr": "vaste",
+    "example": "They crossed a vast desert."
+  },
+  {
+    "id": "949",
+    "word": "viable",
+    "rank": 949,
+    "translationFr": "viable",
+    "example": "We need a viable plan."
+  },
+  {
+    "id": "950",
+    "word": "vivid",
+    "rank": 950,
+    "translationFr": "vif / vivant",
+    "example": "I have a vivid memory of that day."
+  },
+  {
+    "id": "951",
+    "word": "vulnerable",
+    "rank": 951,
+    "translationFr": "vulnérable",
+    "example": "Children are vulnerable."
+  },
+  {
+    "id": "952",
+    "word": "widespread",
+    "rank": 952,
+    "translationFr": "répandu",
+    "example": "The practice is widespread."
+  },
+  {
+    "id": "953",
+    "word": "worthwhile",
+    "rank": 953,
+    "translationFr": "qui en vaut la peine",
+    "example": "The visit was worthwhile."
+  },
+  {
+    "id": "954",
+    "word": "zealous",
+    "rank": 954,
+    "translationFr": "zélé",
+    "example": "He is a zealous supporter."
+  },
+  {
+    "id": "955",
+    "word": "arrival",
+    "rank": 955,
+    "translationFr": "arrivée",
+    "example": "We waited for their arrival."
+  },
+  {
+    "id": "956",
+    "word": "boarding",
+    "rank": 956,
+    "translationFr": "embarquement",
+    "example": "Boarding starts at gate twelve."
+  },
+  {
+    "id": "957",
+    "word": "tourism",
+    "rank": 957,
+    "translationFr": "tourisme",
+    "example": "Tourism supports the local economy."
+  },
+  {
+    "id": "958",
+    "word": "reservation",
+    "rank": 958,
+    "translationFr": "réservation",
+    "example": "We have a reservation for two."
+  },
+  {
+    "id": "959",
+    "word": "ferry",
+    "rank": 959,
+    "translationFr": "ferry",
+    "example": "The ferry crosses the channel twice a day."
+  },
+  {
+    "id": "960",
+    "word": "harbour",
+    "rank": 960,
+    "translationFr": "port",
+    "example": "Fishing boats filled the harbour."
+  },
+  {
+    "id": "961",
+    "word": "timetable",
+    "rank": 961,
+    "translationFr": "horaire",
+    "example": "Check the timetable before you leave."
+  },
+  {
+    "id": "962",
+    "word": "delay",
+    "rank": 962,
+    "translationFr": "retard",
+    "example": "Sorry for the delay."
+  },
+  {
+    "id": "963",
+    "word": "traffic",
+    "rank": 963,
+    "translationFr": "circulation",
+    "example": "Traffic was heavy this morning."
+  },
+  {
+    "id": "964",
+    "word": "employee",
+    "rank": 964,
+    "translationFr": "employé",
+    "example": "Every employee received a bonus."
+  },
+  {
+    "id": "965",
+    "word": "employer",
+    "rank": 965,
+    "translationFr": "employeur",
+    "example": "Her employer offered flexible hours."
+  },
+  {
+    "id": "966",
+    "word": "interview",
+    "rank": 966,
+    "translationFr": "entretien",
+    "example": "The interview lasted thirty minutes."
+  },
+  {
+    "id": "967",
+    "word": "salary",
+    "rank": 967,
+    "translationFr": "salaire",
+    "example": "Her salary increased this year."
+  },
+  {
+    "id": "968",
+    "word": "career",
+    "rank": 968,
+    "translationFr": "carrière",
+    "example": "He changed career at forty."
+  },
+  {
+    "id": "969",
+    "word": "skill",
+    "rank": 969,
+    "translationFr": "compétence",
+    "example": "Communication is a useful skill."
+  },
+  {
+    "id": "970",
+    "word": "schedule",
+    "rank": 970,
+    "translationFr": "emploi du temps / planning",
+    "example": "My schedule is full this week."
+  },
+  {
+    "id": "971",
+    "word": "appointment",
+    "rank": 971,
+    "translationFr": "rendez-vous",
+    "example": "I have an appointment at three."
+  },
+  {
+    "id": "972",
+    "word": "contract",
+    "rank": 972,
+    "translationFr": "contrat",
+    "example": "They signed a two-year contract."
+  },
+  {
+    "id": "973",
+    "word": "budget",
+    "rank": 973,
+    "translationFr": "budget",
+    "example": "We stayed within the budget."
+  },
+  {
+    "id": "974",
+    "word": "profit",
+    "rank": 974,
+    "translationFr": "bénéfice",
+    "example": "The company made a profit."
+  },
+  {
+    "id": "975",
+    "word": "insurance",
+    "rank": 975,
+    "translationFr": "assurance",
+    "example": "Travel insurance covers delays."
+  },
+  {
+    "id": "976",
+    "word": "confidence",
+    "rank": 976,
+    "translationFr": "confiance en soi",
+    "example": "Practice gave her confidence."
+  },
+  {
+    "id": "977",
+    "word": "courage",
+    "rank": 977,
+    "translationFr": "courage",
+    "example": "It took courage to speak up."
+  },
+  {
+    "id": "978",
+    "word": "patience",
+    "rank": 978,
+    "translationFr": "patience",
+    "example": "Teaching requires patience."
+  },
+  {
+    "id": "979",
+    "word": "election",
+    "rank": 979,
+    "translationFr": "élection",
+    "example": "The election takes place in May."
+  },
+  {
+    "id": "980",
+    "word": "campaign",
+    "rank": 980,
+    "translationFr": "campagne",
+    "example": "The campaign focused on housing."
+  },
+  {
+    "id": "981",
+    "word": "freedom",
+    "rank": 981,
+    "translationFr": "liberté",
+    "example": "Freedom of speech is essential."
+  },
+  {
+    "id": "982",
+    "word": "justice",
+    "rank": 982,
+    "translationFr": "justice",
+    "example": "They demanded justice."
+  },
+  {
+    "id": "983",
+    "word": "experiment",
+    "rank": 983,
+    "translationFr": "expérience",
+    "example": "The experiment confirmed the theory."
+  },
+  {
+    "id": "984",
+    "word": "theory",
+    "rank": 984,
+    "translationFr": "théorie",
+    "example": "The theory needs more evidence."
+  },
+  {
+    "id": "985",
+    "word": "discovery",
+    "rank": 985,
+    "translationFr": "découverte",
+    "example": "The discovery changed medicine."
+  },
+  {
+    "id": "986",
+    "word": "treatment",
+    "rank": 986,
+    "translationFr": "traitement",
+    "example": "The treatment lasted six weeks."
+  },
+  {
+    "id": "987",
+    "word": "environment",
+    "rank": 987,
+    "translationFr": "environnement",
+    "example": "We must protect the environment."
+  },
+  {
+    "id": "988",
+    "word": "attempt",
+    "rank": 988,
+    "translationFr": "tentative / essayer",
+    "example": "This is my second attempt."
+  },
+  {
+    "id": "989",
+    "word": "avoid",
+    "rank": 989,
+    "translationFr": "éviter",
+    "example": "Try to avoid rush hour."
+  },
+  {
+    "id": "990",
+    "word": "challenge",
+    "rank": 990,
+    "translationFr": "défi / remettre en question",
+    "example": "The new job is a real challenge."
+  },
+  {
+    "id": "991",
+    "word": "compare",
+    "rank": 991,
+    "translationFr": "comparer",
+    "example": "Compare the two prices."
+  },
+  {
+    "id": "992",
+    "word": "discover",
+    "rank": 992,
+    "translationFr": "découvrir",
+    "example": "They discovered a hidden path."
+  },
+  {
+    "id": "993",
+    "word": "improve",
+    "rank": 993,
+    "translationFr": "améliorer",
+    "example": "Practice will improve your accent."
+  },
+  {
+    "id": "994",
+    "word": "complex",
+    "rank": 994,
+    "translationFr": "complexe",
+    "example": "The instructions are complex."
+  },
+  {
+    "id": "995",
+    "word": "significant",
+    "rank": 995,
+    "translationFr": "significatif / important",
+    "example": "There was a significant change."
+  },
+  {
+    "id": "996",
+    "word": "unique",
+    "rank": 996,
+    "translationFr": "unique",
+    "example": "Each snowflake is unique."
+  },
+  {
+    "id": "997",
+    "word": "valuable",
+    "rank": 997,
+    "translationFr": "précieux / de valeur",
+    "example": "She gave valuable advice."
+  },
+  {
+    "id": "998",
+    "word": "various",
+    "rank": 998,
+    "translationFr": "divers",
+    "example": "We discussed various options."
+  },
+  {
+    "id": "999",
+    "word": "ancient",
+    "rank": 999,
+    "translationFr": "ancien / antique",
+    "example": "They visited an ancient temple."
+  },
+  {
+    "id": "1000",
+    "word": "available",
+    "rank": 1000,
+    "translationFr": "disponible",
+    "example": "Is this seat available?"
+  },
+  {
+    "id": "1001",
+    "word": "wary",
+    "rank": 1001,
+    "translationFr": "méfiant / prudent",
+    "example": "Be wary of cheap offers."
   }
 ]
