@@ -19279,5 +19279,50 @@
       "daily"
     ],
     "priority": true
+  },
+  {
+    "id": "p2410",
+    "fr": "Je l'ai bien pris.",
+    "en": "I took it well.",
+    "tags": [
+      "social"
+    ],
+    "priority": true
+  },
+  {
+    "id": "p2411",
+    "fr": "Le prends pas mal.",
+    "en": "Don't take it the wrong way.",
+    "tags": [
+      "social"
+    ],
+    "priority": true
+  },
+  {
+    "id": "p2412",
+    "fr": "Il est intolérant.",
+    "en": "He's intolerant.",
+    "tags": [
+      "social"
+    ],
+    "priority": true
+  },
+  {
+    "id": "p2413",
+    "fr": "Il est prétentieux.",
+    "en": "He's pretentious.",
+    "tags": [
+      "social"
+    ],
+    "priority": true
+  },
+  {
+    "id": "p2414",
+    "fr": "Il fait chaud, allume le ventilateur.",
+    "en": "It's hot, turn on the fan.",
+    "tags": [
+      "daily"
+    ],
+    "priority": true
   }
 ]
