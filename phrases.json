@@ -19351,5 +19351,68 @@
       "health"
     ],
     "priority": true
+  },
+  {
+    "id": "p2418",
+    "fr": "Profite de tes parents.",
+    "en": "Make the most of your time with your parents.",
+    "tags": [
+      "family"
+    ],
+    "priority": true
+  },
+  {
+    "id": "p2419",
+    "fr": "Je confonds avec autre chose.",
+    "en": "I'm confusing it with something else.",
+    "tags": [
+      "daily"
+    ],
+    "priority": true
+  },
+  {
+    "id": "p2420",
+    "fr": "Ce sera rapide à faire.",
+    "en": "It'll be quick to do.",
+    "tags": [
+      "work"
+    ],
+    "priority": true
+  },
+  {
+    "id": "p2421",
+    "fr": "Ce sera long à faire.",
+    "en": "It'll take a long time to do.",
+    "tags": [
+      "work"
+    ],
+    "priority": true
+  },
+  {
+    "id": "p2422",
+    "fr": "Mon nouveau chef est très exigeant.",
+    "en": "My new boss is very demanding.",
+    "tags": [
+      "work"
+    ],
+    "priority": true
+  },
+  {
+    "id": "p2423",
+    "fr": "Ce site est concerné par la nouvelle loi.",
+    "en": "This website is affected by the new law.",
+    "tags": [
+      "tech"
+    ],
+    "priority": true
+  },
+  {
+    "id": "p2424",
+    "fr": "Ça dépend de ma fatigue.",
+    "en": "It depends on how tired I am.",
+    "tags": [
+      "daily"
+    ],
+    "priority": true
   }
 ]
